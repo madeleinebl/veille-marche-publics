@@ -1055,5 +1055,54 @@
   "status": "ok",
   "finished_at": "2026-11-29T06:54:23.172+00:00",
   "duration_s": 54.0
+ },
+ {
+  "run_id": "2026-11-30T07:14:51.976+00:00",
+  "started_at": "2026-11-30T07:14:51.976+00:00",
+  "mode": "collect",
+  "since": "2026-11-20",
+  "lookback_days": 10,
+  "sources": {
+   "BOAMP": {
+    "status": "ok",
+    "records": 61,
+    "kept": 38,
+    "new": 5,
+    "updated": 0,
+    "merged": 2,
+    "corrigenda": 0,
+    "filtered_low_score": 23,
+    "errors": [],
+    "queries": 19,
+    "raw_rows": 76,
+    "duration_s": 11.8
+   },
+   "TED": {
+    "status": "ok",
+    "records": 60,
+    "kept": 43,
+    "new": 4,
+    "updated": 0,
+    "merged": 2,
+    "corrigenda": 0,
+    "filtered_low_score": 17,
+    "errors": [],
+    "queries": 13,
+    "raw_rows": 122,
+    "duration_s": 26.0
+   },
+   "Saisie manuelle": {
+    "status": "ok",
+    "records": 22
+   }
+  },
+  "totals": {
+   "notices": 1100,
+   "new": 9,
+   "high": 9
+  },
+  "status": "ok",
+  "finished_at": "2026-11-30T07:15:41.178+00:00",
+  "duration_s": 49.2
  }
 ]
