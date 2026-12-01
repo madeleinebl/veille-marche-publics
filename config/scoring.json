@@ -43,8 +43,7 @@
         "financement de projet": 15, "project finance": 15, "project financing": 15,
         "societe de projet": 12, "spv": 10, "infrastructure": 8, "infrastructures": 8,
         "grands projets": 8, "major project": 8, "concedant": 8, "bancabilite": 12, "bankability": 12,
-        "transport": 3, "autoroute": 6, "ferroviaire": 6, "aeroport": 6, "reseau": 3,
-        "data center": 6, "fibre": 4, "tres haut debit": 6
+        "transport": 3, "autoroute": 6, "ferroviaire": 6, "aeroport": 6, "data center": 6, "fibre": 4, "tres haut debit": 6
       }
     },
     "Energie, Nucleaire & Renouvelables": {
@@ -53,7 +52,7 @@
         "renouvelable": 10, "renouvelables": 10, "renewable": 10, "renewables": 10,
         "photovoltaique": 8, "solaire": 6, "eolien": 8, "offshore": 8, "hydrogene": 8, "hydrogen": 8,
         "bess": 12, "stockage d'energie": 12, "battery storage": 12, "batteries": 4,
-        "biomethane": 8, "geothermie": 8, "chaleur": 3, "ppa": 10,
+        "biomethane": 8, "geothermie": 8, "ppa": 10,
         "power purchase agreement": 12, "corporate ppa": 12
       }
     },
@@ -94,9 +93,7 @@
     },
     "PPP & Concessions": {
       "keywords": {
-        "ppp": 12, "partenariat public-prive": 15, "partenariat public prive": 15,
-        "public-private partnership": 15, "marche de partenariat": 15, "contrat de partenariat": 12,
-        "concession": 10, "delegation de service public": 12,
+        "ppp": 12, "public-private partnership": 15, "marche de partenariat": 15, "contrat de partenariat": 12,
         "montage contractuel": 10, "montage concessif": 12, "bail emphyteotique": 10,
         "beh": 6, "sem a operation unique": 12
       }

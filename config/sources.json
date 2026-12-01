@@ -15,8 +15,7 @@
       "conseil juridique", "assistance juridique", "prestations juridiques",
       "services juridiques", "avocat", "avocats", "juridique et financier",
       "juridique et financière", "conseil financier", "montage juridique",
-      "financement de projet", "partenariat public-privé",
-      "délégation de service public", "restructuration financière",
+      "financement de projet", "restructuration financière",
       "émission obligataire", "garanties", "titrisation"
     ]
   },
@@ -28,7 +27,7 @@
       "conseil juridique", "assistance juridique", "prestations juridiques",
       "legal services", "legal advice", "legal advisory", "transaction advisory",
       "financial advisory", "project finance", "financement de projet",
-      "public-private partnership", "partenariat public-privé"
+      "public-private partnership"
     ],
     "page_size": 100
   },
