@@ -222,11 +222,11 @@ button.fi{cursor:pointer}
 <div class="hdr">
   <div class="hdr-in">
     <h1>Veille &mdash; Marchés publics &mdash; Conseils juridiques</h1>
-    <div class="sub">Appels d'offres France &amp; Europe</div>
+    <div class="sub">Appels d'offres France</div>
     <div class="hdr-row">
       <span id="hdrUpdate">&#128197; Dernière collecte : —</span>
       <span>&#128270; Sources officielles : BOAMP (Open Data DILA) + TED (API UE)</span>
-      <span>&#128202; Périmètre : France &amp; Europe</span>
+      <span>&#128202; Périmètre : France</span>
     </div>
   </div>
 </div>
@@ -585,7 +585,7 @@ function buildExportTable(){
   var h='<html xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:w="urn:schemas-microsoft-com:office:word" xmlns="http://www.w3.org/TR/REC-html40">'+
     '<head><meta charset="utf-8"><style>body{font-family:Calibri,Arial,sans-serif;font-size:10pt}table{border-collapse:collapse;width:100%}th,td{border:1px solid #ccc;padding:4pt 6pt;text-align:left}th{background:#1565c0;color:#fff;font-size:9pt}.title{font-size:14pt;font-weight:bold;margin-bottom:6pt}.sub{font-size:9pt;color:#666;margin-bottom:12pt}</style></head><body>'+
     '<div class="title">Veille marchés publics</div>'+
-    '<div class="sub">Export du '+esc(date)+' — Onglet '+(curTab==="fr"?"France":"Europe")+' — '+rows.length+' avis</div>'+
+    '<div class="sub">Export du '+esc(date)+' — France — '+rows.length+' avis</div>'+
     '<table><tr><th>Date</th><th>Titre</th><th>Acheteur</th><th>Type</th><th>Valeur</th><th>Échéance</th><th>Domaines</th><th>Suivi</th></tr>';
   rows.forEach(function(n){var t=trackingFor(n.id);
     h+='<tr><td>'+esc(fmtDate(n.pub))+'</td><td>'+esc(String(n.title).slice(0,120))+'</td><td>'+esc(n.buyer||"")+'</td><td>'+esc(TLABELS[n.type]||n.type)+'</td><td>'+esc(fmtVal(n.value))+'</td><td>'+esc(n.dl?fmtDate(n.dl):"—")+'</td><td>'+esc((n.practices||[]).join(", "))+'</td><td>'+esc(t.status||"—")+'</td></tr>';});
@@ -605,7 +605,7 @@ function exportPDF(){
     'body{font-family:Arial,sans-serif;font-size:9pt;margin:1cm}table{border-collapse:collapse;width:100%}th,td{border:1px solid #999;padding:3pt 5pt;text-align:left}th{background:#1565c0;color:#fff;font-size:8pt}.title{font-size:13pt;font-weight:bold;margin-bottom:4pt}.sub{font-size:8pt;color:#666;margin-bottom:10pt}@media print{body{margin:0}}'+
     '</style></head><body>'+
     '<div class="title">Veille marchés publics</div>'+
-    '<div class="sub">Export du '+esc(date)+' — Onglet '+(curTab==="fr"?"France":"Europe")+' — '+rows.length+' avis</div>'+
+    '<div class="sub">Export du '+esc(date)+' — France — '+rows.length+' avis</div>'+
     '<table><tr><th>Date</th><th>Titre</th><th>Acheteur</th><th>Type</th><th>Valeur</th><th>Échéance</th><th>Domaines</th><th>Suivi</th></tr>');
   rows.forEach(function(n){var t=trackingFor(n.id);
     w.document.write('<tr><td>'+esc(fmtDate(n.pub))+'</td><td>'+esc(String(n.title).slice(0,120))+'</td><td>'+esc(n.buyer||"")+'</td><td>'+esc(TLABELS[n.type]||n.type)+'</td><td>'+esc(fmtVal(n.value))+'</td><td>'+esc(n.dl?fmtDate(n.dl):"—")+'</td><td>'+esc((n.practices||[]).join(", "))+'</td><td>'+esc(t.status||"—")+'</td></tr>');});
