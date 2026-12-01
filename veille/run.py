@@ -119,22 +119,28 @@ def main(argv=None):
         if not hist:  # ancien format : nombre de jours
             hist = (date.today() - timedelta(days=comp_cfg.get("lookback_days_first_run", 730))).isoformat()
         # cabinets dont l'historique est déjà couvert : recherche réussie partie de cette date (ou plus tôt)
+        # clé = nom + termes recherchés : si les termes d'un cabinet changent, son historique est refait
+        fkey = lambda f: f["name"] + "|" + "|".join(sorted(f["queries"]))
         covered = set()
         for r in runs:
             v = r.get("sources", {}).get("Veille concurrentielle", {})
             if v.get("status") in ("ok", "partial") and (v.get("since") or "9999") <= hist:
-                covered |= set((v.get("per_firm") or {}).keys())
+                covered |= set(v.get("history_keys") or [])
+                if "history_keys" not in v:  # journaux antérieurs : termes inchangés depuis
+                    covered |= {fkey(f) for f in comp_cfg["firms"] if f["name"] in (v.get("per_firm") or {})
+                                and f["name"] not in ("BDGS Associés", "BDG")}
         recent = (date.today() - timedelta(days=args.lookback or lookback)).isoformat()
         all_firms = comp_cfg["firms"]
         if args.lookback:
             groups = [(recent, all_firms)]
         else:
-            groups = [(hist, [f for f in all_firms if f["name"] not in covered]),
-                      (recent, [f for f in all_firms if f["name"] in covered])]
+            groups = [(hist, [f for f in all_firms if fkey(f) not in covered]),
+                      (recent, [f for f in all_firms if fkey(f) in covered])]
         groups = [(d, fs) for d, fs in groups if fs]
         c_since = min(d for d, _ in groups)
         info = {"status": "ok", "since": c_since, "records": 0, "new": 0, "per_firm": {}, "errors": [],
-                "history_firms": [f["name"] for d, fs in groups if d == hist for f in fs]}
+                "history_firms": [f["name"] for d, fs in groups if d == hist for f in fs],
+                "history_keys": sorted(covered | {fkey(f) for d, fs in groups if d == hist for f in fs})}
         try:
             for g_since, g_firms in groups:
                 recs, stats = CompetitorWatch(session, cfg, dict(comp_cfg, firms=g_firms), log).collect(g_since)

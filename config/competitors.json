@@ -11,7 +11,6 @@
     {"name": "Darrois Villey Maillot Brochier", "queries": ["Darrois Villey", "Darrois"], "patterns": ["darrois"], "exclude": []},
     {"name": "Clifford Chance", "queries": ["Clifford Chance"], "patterns": ["clifford chance"], "exclude": []},
     {"name": "Freshfields", "queries": ["Freshfields"], "patterns": ["freshfields"], "exclude": []},
-    {"name": "BDG", "queries": ["BDG"], "patterns": ["bdg"], "exclude": [], "countries": ["FRA"]},
     {"name": "BDGS Associés", "queries": ["BDGS Associés", "BDGS Associes"], "patterns": ["bdgs associes"], "exclude": []},
     {"name": "CMS Francis Lefebvre", "queries": ["CMS Francis Lefebvre"], "patterns": ["cms francis lefebvre", "cms bureau francis lefebvre"], "exclude": ["editions francis lefebvre", "lefebvre dalloz"]}
   ]
