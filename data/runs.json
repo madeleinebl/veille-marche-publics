@@ -1395,5 +1395,72 @@
   "status": "ok",
   "finished_at": "2026-12-01T13:18:46.953+00:00",
   "duration_s": 13.5
+ },
+ {
+  "run_id": "2026-12-01T13:19:11.855+00:00",
+  "started_at": "2026-12-01T13:19:11.855+00:00",
+  "mode": "collect",
+  "since": "2026-11-21",
+  "lookback_days": 10,
+  "sources": {
+   "BOAMP": {
+    "status": "ok",
+    "records": 42,
+    "kept": 20,
+    "new": 0,
+    "updated": 0,
+    "merged": 0,
+    "corrigenda": 0,
+    "filtered_low_score": 22,
+    "errors": [],
+    "queries": 16,
+    "raw_rows": 60,
+    "duration_s": 11.0
+   },
+   "TED": {
+    "status": "ok",
+    "records": 66,
+    "kept": 47,
+    "new": 0,
+    "updated": 0,
+    "merged": 0,
+    "corrigenda": 0,
+    "filtered_low_score": 19,
+    "errors": [],
+    "queries": 12,
+    "raw_rows": 134,
+    "duration_s": 25.8
+   },
+   "Veille concurrentielle": {
+    "status": "ok",
+    "since": "2023-01-01",
+    "records": 63,
+    "new": 19,
+    "per_firm": {
+     "Jeantet": 3,
+     "Gide": 11,
+     "August Debouzy": 1,
+     "Bredin Prat": 1,
+     "Darrois Villey Maillot Brochier": 0,
+     "Clifford Chance": 21,
+     "Freshfields": 4,
+     "CMS Francis Lefebvre": 24
+    },
+    "errors": [],
+    "duration_s": 35.2
+   },
+   "Saisie manuelle": {
+    "status": "ok",
+    "records": 22
+   }
+  },
+  "totals": {
+   "notices": 1147,
+   "new": 19,
+   "high": 8
+  },
+  "status": "ok",
+  "finished_at": "2026-12-01T13:20:33.980+00:00",
+  "duration_s": 82.1
  }
 ]
