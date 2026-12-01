@@ -273,25 +273,19 @@
   "matched_queries": [
    "délégation de service public"
   ],
-  "score": 20,
+  "score": 16,
   "priority": "low",
   "practices": [
-   "PPP & Concessions",
-   "Construction & Immobilier"
+   "PPP & Concessions"
   ],
   "matched": [
-   "delegation de service public",
-   "maitrise d'ouvrage"
+   "delegation de service public"
   ],
-  "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : PPP & Concessions, Construction & Immobilier.",
+  "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : PPP & Concessions.",
   "breakdown": [
    {
     "label": "PPP & Concessions : delegation de service public",
     "points": 12
-   },
-   {
-    "label": "Construction & Immobilier : maitrise d'ouvrage",
-    "points": 4
    },
    {
     "label": "Valeur ≥ 300 000 €",
@@ -362,23 +356,17 @@
    "conseil juridique",
    "legal advisory"
   ],
-  "score": 23,
+  "score": 19,
   "priority": "low",
   "practices": [
-   "Construction & Immobilier"
+   "Conseil juridique général"
   ],
-  "matched": [
-   "maitrise d'ouvrage"
-  ],
-  "why": "Mission juridique/conseil (CPV 79111000) · domaine(s) : Construction & Immobilier · avis d'attribution (veille concurrentielle).",
+  "matched": [],
+  "why": "Mission juridique/conseil (CPV 79111000) · avis d'attribution (veille concurrentielle).",
   "breakdown": [
    {
     "label": "CPV juridique 79111000",
     "points": 25
-   },
-   {
-    "label": "Construction & Immobilier : maitrise d'ouvrage",
-    "points": 4
    },
    {
     "label": "Valeur ≥ 300 000 €",
@@ -826,7 +814,7 @@
    "conseil juridique",
    "prestations juridiques"
   ],
-  "score": 26,
+  "score": 22,
   "priority": "low",
   "practices": [
    "Construction & Immobilier"
@@ -834,8 +822,7 @@
   "matched": [
    "assistance juridique",
    "montage juridique",
-   "travaux",
-   "maitrise d'ouvrage"
+   "travaux"
   ],
   "why": "Mission juridique/conseil (« assistance juridique ») · domaine(s) : Construction & Immobilier.",
   "breakdown": [
@@ -844,8 +831,8 @@
     "points": 20
    },
    {
-    "label": "Construction & Immobilier : travaux, maitrise d'ouvrage",
-    "points": 6
+    "label": "Construction & Immobilier : travaux",
+    "points": 2
    }
   ],
   "has_legal_signal": true,
@@ -2190,26 +2177,19 @@
   "matched_queries": [
    "délégation de service public"
   ],
-  "score": 21,
+  "score": 12,
   "priority": "low",
   "practices": [
-   "PPP & Concessions",
-   "Project Finance & Infrastructure"
+   "PPP & Concessions"
   ],
   "matched": [
-   "delegation de service public",
-   "dsp",
-   "port"
+   "delegation de service public"
   ],
-  "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : PPP & Concessions, Project Finance & Infrastructure.",
+  "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : PPP & Concessions.",
   "breakdown": [
    {
-    "label": "PPP & Concessions : delegation de service public, dsp",
-    "points": 18
-   },
-   {
-    "label": "Project Finance & Infrastructure : port",
-    "points": 3
+    "label": "PPP & Concessions : delegation de service public",
+    "points": 12
    }
   ],
   "has_legal_signal": false,
@@ -2347,7 +2327,7 @@
    "conseil juridique",
    "legal advisory"
   ],
-  "score": 22,
+  "score": 18,
   "priority": "low",
   "practices": [
    "Construction & Immobilier"
@@ -2355,8 +2335,7 @@
   "matched": [
    "avocats",
    "montage juridique",
-   "construction",
-   "maitrise d'ouvrage"
+   "construction"
   ],
   "why": "Mission juridique/conseil (CPV 79111000 + « avocats ») · domaine(s) : Construction & Immobilier · pénalisé : formation · avis d'attribution (veille concurrentielle).",
   "breakdown": [
@@ -2373,8 +2352,8 @@
     "points": -10
    },
    {
-    "label": "Construction & Immobilier : construction, maitrise d'ouvrage",
-    "points": 8
+    "label": "Construction & Immobilier : construction",
+    "points": 4
    },
    {
     "label": "Hors cible : formation",
@@ -2453,18 +2432,16 @@
    "conseil juridique",
    "legal advisory"
   ],
-  "score": 48,
+  "score": 44,
   "priority": "medium",
   "practices": [
-   "PPP & Concessions",
-   "Construction & Immobilier"
+   "PPP & Concessions"
   ],
   "matched": [
    "juridique et financiere",
-   "concession",
-   "maitrise d'ouvrage"
+   "concession"
   ],
-  "why": "Mission juridique/conseil (CPV 79111000 + « juridique et financiere ») · domaine(s) : PPP & Concessions, Construction & Immobilier.",
+  "why": "Mission juridique/conseil (CPV 79111000 + « juridique et financiere ») · domaine(s) : PPP & Concessions.",
   "breakdown": [
    {
     "label": "CPV juridique 79111000",
@@ -2481,10 +2458,6 @@
    {
     "label": "PPP & Concessions : concession",
     "points": 10
-   },
-   {
-    "label": "Construction & Immobilier : maitrise d'ouvrage",
-    "points": 4
    },
    {
     "label": "Valeur ≥ 300 000 €",
@@ -3028,26 +3001,19 @@
   "matched_queries": [
    "délégation de service public"
   ],
-  "score": 20,
+  "score": 10,
   "priority": "low",
   "practices": [
-   "PPP & Concessions",
-   "Construction & Immobilier"
+   "PPP & Concessions"
   ],
   "matched": [
-   "concessions",
-   "dsp",
-   "maitrise d'ouvrage"
+   "concession"
   ],
-  "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : PPP & Concessions, Construction & Immobilier.",
+  "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : PPP & Concessions.",
   "breakdown": [
    {
-    "label": "PPP & Concessions : concessions, dsp",
-    "points": 16
-   },
-   {
-    "label": "Construction & Immobilier : maitrise d'ouvrage",
-    "points": 4
+    "label": "PPP & Concessions : concession",
+    "points": 10
    }
   ],
   "has_legal_signal": false,
@@ -4060,20 +4026,19 @@
   "matched_queries": [
    "délégation de service public"
   ],
-  "score": 16,
+  "score": 10,
   "priority": "low",
   "practices": [
    "PPP & Concessions"
   ],
   "matched": [
-   "delegation de service public",
-   "dsp"
+   "delegation de service public"
   ],
   "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : PPP & Concessions · avis d'attribution (veille concurrentielle).",
   "breakdown": [
    {
-    "label": "PPP & Concessions : delegation de service public, dsp",
-    "points": 18
+    "label": "PPP & Concessions : delegation de service public",
+    "points": 12
    },
    {
     "label": "Valeur ≥ 1 000 000 €",
@@ -4128,25 +4093,19 @@
   "matched_queries": [
    "contrat de concession"
   ],
-  "score": 16,
+  "score": 10,
   "priority": "low",
   "practices": [
-   "PPP & Concessions",
-   "Construction & Immobilier"
+   "PPP & Concessions"
   ],
   "matched": [
-   "contrat de concession",
-   "maitrise d'ouvrage"
+   "concession"
   ],
-  "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : PPP & Concessions, Construction & Immobilier.",
+  "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : PPP & Concessions.",
   "breakdown": [
    {
-    "label": "PPP & Concessions : contrat de concession",
-    "points": 12
-   },
-   {
-    "label": "Construction & Immobilier : maitrise d'ouvrage",
-    "points": 4
+    "label": "PPP & Concessions : concession",
+    "points": 10
    }
   ],
   "has_legal_signal": false,
@@ -4198,19 +4157,17 @@
   "matched_queries": [
    "délégation de service public"
   ],
-  "score": 21,
+  "score": 18,
   "priority": "low",
   "practices": [
    "PPP & Concessions",
    "Finance & Bancaire",
-   "Capital Markets & Dette",
-   "Project Finance & Infrastructure"
+   "Capital Markets & Dette"
   ],
   "matched": [
    "delegation de service public",
    "financement",
-   "obligations",
-   "port"
+   "obligations"
   ],
   "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : PPP & Concessions, Finance & Bancaire, Capital Markets & Dette · pénalisé : maintenance.",
   "breakdown": [
@@ -4225,10 +4182,6 @@
    {
     "label": "Capital Markets & Dette : obligations",
     "points": 6
-   },
-   {
-    "label": "Project Finance & Infrastructure : port",
-    "points": 3
    },
    {
     "label": "Hors cible : maintenance",
@@ -4287,30 +4240,27 @@
   "matched_queries": [
    "délégation de service public"
   ],
-  "score": 35,
+  "score": 30,
   "priority": "low",
   "practices": [
    "PPP & Concessions",
-   "Energie, Nucleaire & Renouvelables",
    "Finance & Bancaire",
    "Construction & Immobilier",
-   "Project Finance & Infrastructure"
+   "Project Finance & Infrastructure",
+   "Energie, Nucleaire & Renouvelables"
   ],
   "matched": [
    "delegation de service public",
-   "reseau de chaleur",
    "financement",
-   "construction"
+   "construction",
+   "reseau",
+   "chaleur"
   ],
-  "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : PPP & Concessions, Energie, Nucleaire & Renouvelables, Finance & Bancaire · pénalisé : maintenance.",
+  "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : PPP & Concessions, Finance & Bancaire, Construction & Immobilier · pénalisé : maintenance.",
   "breakdown": [
    {
     "label": "PPP & Concessions : delegation de service public",
     "points": 12
-   },
-   {
-    "label": "Energie, Nucleaire & Renouvelables : reseau de chaleur",
-    "points": 8
    },
    {
     "label": "Finance & Bancaire : financement",
@@ -4322,6 +4272,10 @@
    },
    {
     "label": "Project Finance & Infrastructure : reseau",
+    "points": 3
+   },
+   {
+    "label": "Energie, Nucleaire & Renouvelables : chaleur",
     "points": 3
    },
    {
@@ -4382,20 +4336,20 @@
   "matched_queries": [
    "délégation de service public"
   ],
-  "score": 24,
+  "score": 22,
   "priority": "low",
   "practices": [
    "PPP & Concessions"
   ],
   "matched": [
-   "contrat de concession",
+   "concession",
    "delegation de service public"
   ],
   "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : PPP & Concessions.",
   "breakdown": [
    {
-    "label": "PPP & Concessions : contrat de concession, delegation de service public",
-    "points": 24
+    "label": "PPP & Concessions : concession, delegation de service public",
+    "points": 22
    }
   ],
   "has_legal_signal": false,
@@ -5561,19 +5515,19 @@
   "matched_queries": [
    "contrat de concession"
   ],
-  "score": 16,
+  "score": 14,
   "priority": "low",
   "practices": [
    "PPP & Concessions"
   ],
   "matched": [
-   "contrat de concession"
+   "concession"
   ],
   "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : PPP & Concessions.",
   "breakdown": [
    {
-    "label": "PPP & Concessions : contrat de concession",
-    "points": 12
+    "label": "PPP & Concessions : concession",
+    "points": 10
    },
    {
     "label": "Valeur ≥ 300 000 €",
@@ -5878,7 +5832,7 @@
   "matched_queries": [
    "contrat de concession"
   ],
-  "score": 17,
+  "score": 5,
   "priority": "low",
   "practices": [
    "PPP & Concessions",
@@ -5887,8 +5841,7 @@
    "Construction & Immobilier"
   ],
   "matched": [
-   "contrat de concession",
-   "concessions",
+   "concession",
    "energie",
    "reseau",
    "travaux"
@@ -5896,8 +5849,8 @@
   "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : PPP & Concessions, Energie, Nucleaire & Renouvelables, Project Finance & Infrastructure · pénalisé : fourniture de · avis d'attribution (veille concurrentielle).",
   "breakdown": [
    {
-    "label": "PPP & Concessions : contrat de concession, concessions",
-    "points": 22
+    "label": "PPP & Concessions : concession",
+    "points": 10
    },
    {
     "label": "Energie, Nucleaire & Renouvelables : energie",
@@ -12042,20 +11995,16 @@
    "juridique et financier",
    "juridique et financière"
   ],
-  "score": 46,
+  "score": 39,
   "priority": "medium",
   "practices": [
-   "PPP & Concessions",
-   "Construction & Immobilier",
-   "Project Finance & Infrastructure"
+   "PPP & Concessions"
   ],
   "matched": [
    "juridique et financiere",
-   "marche de partenariat",
-   "maitrise d'ouvrage",
-   "port"
+   "marche de partenariat"
   ],
-  "why": "Mission juridique/conseil (« juridique et financiere ») · domaine(s) : PPP & Concessions, Construction & Immobilier, Project Finance & Infrastructure.",
+  "why": "Mission juridique/conseil (« juridique et financiere ») · domaine(s) : PPP & Concessions.",
   "breakdown": [
    {
     "label": "Mission juridique : juridique et financiere",
@@ -12064,14 +12013,6 @@
    {
     "label": "PPP & Concessions : marche de partenariat",
     "points": 15
-   },
-   {
-    "label": "Construction & Immobilier : maitrise d'ouvrage",
-    "points": 4
-   },
-   {
-    "label": "Project Finance & Infrastructure : port",
-    "points": 3
    },
    {
     "label": "Valeur ≥ 300 000 €",
@@ -12545,7 +12486,7 @@
    "79112000",
    "CPV juridiques"
   ],
-  "score": 15,
+  "score": 11,
   "priority": "low",
   "practices": [
    "Construction & Immobilier",
@@ -12554,14 +12495,13 @@
   "matched": [
    "construction",
    "travaux",
-   "maitrise d'ouvrage",
    "garantie"
   ],
   "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : Construction & Immobilier, Finance & Bancaire.",
   "breakdown": [
    {
-    "label": "Construction & Immobilier : construction, travaux, maitrise d'ouvrage",
-    "points": 10
+    "label": "Construction & Immobilier : construction, travaux",
+    "points": 6
    },
    {
     "label": "Finance & Bancaire : garantie",
@@ -12707,26 +12647,24 @@
    "contrat de concession",
    "délégation de service public"
   ],
-  "score": 53,
+  "score": 48,
   "priority": "medium",
   "practices": [
    "PPP & Concessions",
    "Restructuring & Insolvency",
-   "Capital Markets & Dette",
-   "Project Finance & Infrastructure"
+   "Capital Markets & Dette"
   ],
   "matched": [
-   "contrat de concession",
+   "concession",
    "delegation de service public",
    "redressement judiciaire",
-   "obligations",
-   "port"
+   "obligations"
   ],
   "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : PPP & Concessions, Restructuring & Insolvency, Capital Markets & Dette.",
   "breakdown": [
    {
-    "label": "PPP & Concessions : contrat de concession, delegation de service public",
-    "points": 24
+    "label": "PPP & Concessions : concession, delegation de service public",
+    "points": 22
    },
    {
     "label": "Restructuring & Insolvency : redressement judiciaire",
@@ -12735,10 +12673,6 @@
    {
     "label": "Capital Markets & Dette : obligations",
     "points": 6
-   },
-   {
-    "label": "Project Finance & Infrastructure : port",
-    "points": 3
    },
    {
     "label": "Valeur ≥ 1 000 000 €",
@@ -12795,24 +12729,23 @@
   "matched_queries": [
    "délégation de service public"
   ],
-  "score": 29,
+  "score": 26,
   "priority": "low",
   "practices": [
    "PPP & Concessions",
    "Project Finance & Infrastructure"
   ],
   "matched": [
-   "concessions",
+   "concession",
    "delegation de service public",
-   "dsp",
    "transport",
    "reseau"
   ],
   "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : PPP & Concessions, Project Finance & Infrastructure · avis d'attribution (veille concurrentielle).",
   "breakdown": [
    {
-    "label": "PPP & Concessions : concessions, delegation de service public, dsp",
-    "points": 25
+    "label": "PPP & Concessions : concession, delegation de service public",
+    "points": 22
    },
    {
     "label": "Project Finance & Infrastructure : transport, reseau",
@@ -12877,7 +12810,7 @@
   "matched_queries": [
    "délégation de service public"
   ],
-  "score": 39,
+  "score": 36,
   "priority": "medium",
   "practices": [
    "PPP & Concessions",
@@ -12887,7 +12820,6 @@
   "matched": [
    "concession",
    "delegation de service public",
-   "dsp",
    "infrastructures",
    "transport",
    "reseau",
@@ -12896,8 +12828,8 @@
   "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : PPP & Concessions, Project Finance & Infrastructure, Finance & Bancaire · pénalisé : formation, maintenance.",
   "breakdown": [
    {
-    "label": "PPP & Concessions : concession, delegation de service public, dsp",
-    "points": 25
+    "label": "PPP & Concessions : concession, delegation de service public",
+    "points": 22
    },
    {
     "label": "Project Finance & Infrastructure : infrastructures, transport, reseau",
@@ -13310,19 +13242,17 @@
    "financement de projet",
    "partenariat public-privé"
   ],
-  "score": 56,
+  "score": 55,
   "priority": "medium",
   "practices": [
    "PPP & Concessions",
    "Project Finance & Infrastructure",
-   "Finance & Bancaire",
-   "Construction & Immobilier"
+   "Finance & Bancaire"
   ],
   "matched": [
    "partenariat public-prive",
    "financement de projet",
-   "reseau",
-   "maitrise d'ouvrage"
+   "reseau"
   ],
   "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : PPP & Concessions, Project Finance & Infrastructure, Finance & Bancaire · acheteur stratégique.",
   "breakdown": [
@@ -13337,14 +13267,6 @@
    {
     "label": "Finance & Bancaire : financement",
     "points": 6
-   },
-   {
-    "label": "Construction & Immobilier : maitrise d'ouvrage",
-    "points": 4
-   },
-   {
-    "label": "Plafond domaines",
-    "points": -3
    },
    {
     "label": "Acheteur stratégique : sncf",
@@ -14379,20 +14301,12 @@
   "matched_queries": [
    "CPV conseil financier"
   ],
-  "score": 7,
+  "score": 4,
   "priority": "low",
-  "practices": [
-   "Project Finance & Infrastructure"
-  ],
-  "matched": [
-   "port"
-  ],
-  "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : Project Finance & Infrastructure · droit étranger (acheteur hors de France) : priorité plafonnée à moyenne.",
+  "practices": [],
+  "matched": [],
+  "why": "Pas de signal juridique explicite — à vérifier · droit étranger (acheteur hors de France) : priorité plafonnée à moyenne.",
   "breakdown": [
-   {
-    "label": "Project Finance & Infrastructure : port",
-    "points": 3
-   },
    {
     "label": "Valeur ≥ 300 000 €",
     "points": 4
@@ -14821,20 +14735,20 @@
   "matched_queries": [
    "délégation de service public"
   ],
-  "score": 32,
+  "score": 30,
   "priority": "low",
   "practices": [
    "PPP & Concessions"
   ],
   "matched": [
-   "contrat de concession",
+   "concession",
    "delegation de service public"
   ],
   "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : PPP & Concessions.",
   "breakdown": [
    {
-    "label": "PPP & Concessions : contrat de concession, delegation de service public",
-    "points": 24
+    "label": "PPP & Concessions : concession, delegation de service public",
+    "points": 22
    },
    {
     "label": "Valeur ≥ 1 000 000 €",
@@ -14892,20 +14806,18 @@
   "matched_queries": [
    "délégation de service public"
   ],
-  "score": 41,
+  "score": 38,
   "priority": "medium",
   "practices": [
    "PPP & Concessions",
-   "Finance & Bancaire",
-   "Project Finance & Infrastructure"
+   "Finance & Bancaire"
   ],
   "matched": [
    "concession",
    "delegation de service public",
-   "garanties",
-   "port"
+   "garanties"
   ],
-  "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : PPP & Concessions, Finance & Bancaire, Project Finance & Infrastructure.",
+  "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : PPP & Concessions, Finance & Bancaire.",
   "breakdown": [
    {
     "label": "PPP & Concessions : concession, delegation de service public",
@@ -14914,10 +14826,6 @@
    {
     "label": "Finance & Bancaire : garanties",
     "points": 8
-   },
-   {
-    "label": "Project Finance & Infrastructure : port",
-    "points": 3
    },
    {
     "label": "Valeur ≥ 1 000 000 €",
@@ -15634,18 +15542,16 @@
    "prestations juridiques",
    "79111000"
   ],
-  "score": 43,
-  "priority": "medium",
+  "score": 33,
+  "priority": "low",
   "practices": [
-   "PPP & Concessions",
    "Project Finance & Infrastructure"
   ],
   "matched": [
    "conseil juridique",
-   "concessions",
    "transport"
   ],
-  "why": "Mission juridique/conseil (CPV 79111000 + « conseil juridique ») · domaine(s) : PPP & Concessions, Project Finance & Infrastructure.",
+  "why": "Mission juridique/conseil (CPV 79111000 + « conseil juridique ») · domaine(s) : Project Finance & Infrastructure.",
   "breakdown": [
    {
     "label": "CPV juridique 79111000",
@@ -15658,10 +15564,6 @@
    {
     "label": "Plafond signal juridique",
     "points": -15
-   },
-   {
-    "label": "PPP & Concessions : concessions",
-    "points": 10
    },
    {
     "label": "Project Finance & Infrastructure : transport",
@@ -17394,22 +17296,21 @@
   "matched_queries": [
    "délégation de service public"
   ],
-  "score": 36,
-  "priority": "medium",
+  "score": 30,
+  "priority": "low",
   "practices": [
    "PPP & Concessions",
    "Energie, Nucleaire & Renouvelables"
   ],
   "matched": [
    "delegation de service public",
-   "dsp",
    "renouvelable"
   ],
   "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : PPP & Concessions, Energie, Nucleaire & Renouvelables.",
   "breakdown": [
    {
-    "label": "PPP & Concessions : delegation de service public, dsp",
-    "points": 18
+    "label": "PPP & Concessions : delegation de service public",
+    "points": 12
    },
    {
     "label": "Energie, Nucleaire & Renouvelables : renouvelable",
@@ -17469,29 +17370,29 @@
   "matched_queries": [
    "contrat de concession"
   ],
-  "score": 31,
+  "score": 29,
   "priority": "low",
   "practices": [
-   "PPP & Concessions",
    "Construction & Immobilier",
+   "PPP & Concessions",
    "Finance & Bancaire"
   ],
   "matched": [
-   "contrat de concession",
    "construction",
    "travaux",
    "immobilier",
+   "concession",
    "financement"
   ],
-  "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : PPP & Concessions, Construction & Immobilier, Finance & Bancaire · pénalisé : maintenance.",
+  "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : Construction & Immobilier, PPP & Concessions, Finance & Bancaire · pénalisé : maintenance.",
   "breakdown": [
-   {
-    "label": "PPP & Concessions : contrat de concession",
-    "points": 12
-   },
    {
     "label": "Construction & Immobilier : construction, travaux, immobilier",
     "points": 11
+   },
+   {
+    "label": "PPP & Concessions : concession",
+    "points": 10
    },
    {
     "label": "Finance & Bancaire : financement",
@@ -18659,35 +18560,30 @@
   "matched_queries": [
    "contrat de concession"
   ],
-  "score": 17,
+  "score": 6,
   "priority": "low",
   "practices": [
    "PPP & Concessions",
-   "Energie, Nucleaire & Renouvelables",
-   "Construction & Immobilier",
-   "Project Finance & Infrastructure"
+   "Project Finance & Infrastructure",
+   "Energie, Nucleaire & Renouvelables"
   ],
   "matched": [
-   "contrat de concession",
-   "reseau de chaleur",
-   "maitrise d'ouvrage"
+   "concession",
+   "reseau",
+   "chaleur"
   ],
-  "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : PPP & Concessions, Energie, Nucleaire & Renouvelables, Construction & Immobilier · avis d'attribution (veille concurrentielle).",
+  "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : PPP & Concessions, Project Finance & Infrastructure, Energie, Nucleaire & Renouvelables · avis d'attribution (veille concurrentielle).",
   "breakdown": [
    {
-    "label": "PPP & Concessions : contrat de concession",
-    "points": 12
-   },
-   {
-    "label": "Energie, Nucleaire & Renouvelables : reseau de chaleur",
-    "points": 8
-   },
-   {
-    "label": "Construction & Immobilier : maitrise d'ouvrage",
-    "points": 4
+    "label": "PPP & Concessions : concession",
+    "points": 10
    },
    {
     "label": "Project Finance & Infrastructure : reseau",
+    "points": 3
+   },
+   {
+    "label": "Energie, Nucleaire & Renouvelables : chaleur",
     "points": 3
    },
    {
@@ -18763,14 +18659,13 @@
    "Construction & Immobilier"
   ],
   "matched": [
-   "maitrise d'ouvrage",
    "marche global de performance"
   ],
   "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : Construction & Immobilier · pénalisé : maintenance · avis d'attribution (veille concurrentielle).",
   "breakdown": [
    {
-    "label": "Construction & Immobilier : maitrise d'ouvrage, marche global de performance",
-    "points": 14
+    "label": "Construction & Immobilier : marche global de performance",
+    "points": 10
    },
    {
     "label": "Hors cible : maintenance",
@@ -19090,19 +18985,19 @@
   "matched_queries": [
    "contrat de concession"
   ],
-  "score": 14,
+  "score": 12,
   "priority": "low",
   "practices": [
    "PPP & Concessions"
   ],
   "matched": [
-   "contrat de concession"
+   "concession"
   ],
   "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : PPP & Concessions · pénalisé : maintenance.",
   "breakdown": [
    {
-    "label": "PPP & Concessions : contrat de concession",
-    "points": 12
+    "label": "PPP & Concessions : concession",
+    "points": 10
    },
    {
     "label": "Valeur ≥ 1 000 000 €",
@@ -20130,27 +20025,27 @@
   "matched_queries": [
    "contrat de concession"
   ],
-  "score": 20,
+  "score": 18,
   "priority": "low",
   "practices": [
-   "PPP & Concessions",
    "Finance & Bancaire",
+   "PPP & Concessions",
    "Construction & Immobilier"
   ],
   "matched": [
-   "contrat de concession",
    "surete",
+   "concession",
    "travaux"
   ],
-  "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : PPP & Concessions, Finance & Bancaire, Construction & Immobilier · pénalisé : formation.",
+  "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : Finance & Bancaire, PPP & Concessions, Construction & Immobilier · pénalisé : formation.",
   "breakdown": [
-   {
-    "label": "PPP & Concessions : contrat de concession",
-    "points": 12
-   },
    {
     "label": "Finance & Bancaire : surete",
     "points": 12
+   },
+   {
+    "label": "PPP & Concessions : concession",
+    "points": 10
    },
    {
     "label": "Construction & Immobilier : travaux",
@@ -20910,20 +20805,20 @@
    "contrat de concession",
    "délégation de service public"
   ],
-  "score": 22,
+  "score": 20,
   "priority": "low",
   "practices": [
    "PPP & Concessions"
   ],
   "matched": [
-   "contrat de concession",
+   "concession",
    "delegation de service public"
   ],
   "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : PPP & Concessions · avis d'attribution (veille concurrentielle).",
   "breakdown": [
    {
-    "label": "PPP & Concessions : contrat de concession, delegation de service public",
-    "points": 24
+    "label": "PPP & Concessions : concession, delegation de service public",
+    "points": 22
    },
    {
     "label": "Valeur ≥ 1 000 000 €",
@@ -22301,20 +22196,19 @@
   "matched_queries": [
    "délégation de service public"
   ],
-  "score": 18,
+  "score": 12,
   "priority": "low",
   "practices": [
    "PPP & Concessions"
   ],
   "matched": [
-   "delegation de service public",
-   "dsp"
+   "delegation de service public"
   ],
   "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : PPP & Concessions.",
   "breakdown": [
    {
-    "label": "PPP & Concessions : delegation de service public, dsp",
-    "points": 18
+    "label": "PPP & Concessions : delegation de service public",
+    "points": 12
    }
   ],
   "has_legal_signal": false,
@@ -24188,7 +24082,7 @@
   "matched_queries": [
    "délégation de service public"
   ],
-  "score": 40,
+  "score": 38,
   "priority": "medium",
   "practices": [
    "PPP & Concessions",
@@ -24197,7 +24091,7 @@
    "Construction & Immobilier"
   ],
   "matched": [
-   "contrat de concession",
+   "concession",
    "delegation de service public",
    "financement",
    "obligations",
@@ -24206,8 +24100,8 @@
   "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : PPP & Concessions, Finance & Bancaire, Capital Markets & Dette · pénalisé : maintenance.",
   "breakdown": [
    {
-    "label": "PPP & Concessions : contrat de concession, delegation de service public",
-    "points": 24
+    "label": "PPP & Concessions : concession, delegation de service public",
+    "points": 22
    },
    {
     "label": "Finance & Bancaire : financement",
@@ -24562,18 +24456,16 @@
    "79419000",
    "CPV conseil financier"
   ],
-  "score": 24,
+  "score": 20,
   "priority": "low",
   "practices": [
-   "Energie, Nucleaire & Renouvelables",
-   "Construction & Immobilier"
+   "Energie, Nucleaire & Renouvelables"
   ],
   "matched": [
    "juridique",
-   "renouvelables",
-   "maitrise d'ouvrage"
+   "renouvelables"
   ],
-  "why": "Mission juridique/conseil (« juridique ») · domaine(s) : Energie, Nucleaire & Renouvelables, Construction & Immobilier · pénalisé : maintenance.",
+  "why": "Mission juridique/conseil (« juridique ») · domaine(s) : Energie, Nucleaire & Renouvelables · pénalisé : maintenance.",
   "breakdown": [
    {
     "label": "Mission juridique : juridique",
@@ -24582,10 +24474,6 @@
    {
     "label": "Energie, Nucleaire & Renouvelables : renouvelables",
     "points": 10
-   },
-   {
-    "label": "Construction & Immobilier : maitrise d'ouvrage",
-    "points": 4
    },
    {
     "label": "Valeur ≥ 1 000 000 €",
@@ -24907,21 +24795,20 @@
    "contrat de concession",
    "délégation de service public"
   ],
-  "score": 13,
+  "score": 10,
   "priority": "low",
   "practices": [
    "PPP & Concessions"
   ],
   "matched": [
-   "contrat de concession",
-   "delegation de service public",
-   "dsp"
+   "concession",
+   "delegation de service public"
   ],
   "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : PPP & Concessions · pénalisé : restauration · avis d'attribution (veille concurrentielle).",
   "breakdown": [
    {
-    "label": "PPP & Concessions : contrat de concession, delegation de service public, dsp",
-    "points": 25
+    "label": "PPP & Concessions : concession, delegation de service public",
+    "points": 22
    },
    {
     "label": "Valeur ≥ 1 000 000 €",
@@ -26176,19 +26063,17 @@
    "assistance juridique",
    "legal advisory"
   ],
-  "score": 54,
+  "score": 50,
   "priority": "high",
   "practices": [
-   "Project Finance & Infrastructure",
-   "Construction & Immobilier"
+   "Project Finance & Infrastructure"
   ],
   "matched": [
    "infrastructures",
    "transport",
-   "ferroviaire",
-   "maitrise d'ouvrage"
+   "ferroviaire"
   ],
-  "why": "Mission juridique/conseil (CPV 79111000) · domaine(s) : Project Finance & Infrastructure, Construction & Immobilier.",
+  "why": "Mission juridique/conseil (CPV 79111000) · domaine(s) : Project Finance & Infrastructure.",
   "breakdown": [
    {
     "label": "CPV juridique 79111000",
@@ -26197,10 +26082,6 @@
    {
     "label": "Project Finance & Infrastructure : infrastructures, transport, ferroviaire",
     "points": 17
-   },
-   {
-    "label": "Construction & Immobilier : maitrise d'ouvrage",
-    "points": 4
    },
    {
     "label": "Valeur ≥ 1 000 000 €",
@@ -26505,25 +26386,19 @@
   "matched_queries": [
    "financement de projet"
   ],
-  "score": 10,
+  "score": 6,
   "priority": "low",
   "practices": [
-   "Finance & Bancaire",
-   "Construction & Immobilier"
+   "Finance & Bancaire"
   ],
   "matched": [
-   "financement",
-   "maitrise d'ouvrage"
+   "financement"
   ],
-  "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : Finance & Bancaire, Construction & Immobilier.",
+  "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : Finance & Bancaire.",
   "breakdown": [
    {
     "label": "Finance & Bancaire : financement",
     "points": 6
-   },
-   {
-    "label": "Construction & Immobilier : maitrise d'ouvrage",
-    "points": 4
    }
   ],
   "has_legal_signal": false,
@@ -26579,19 +26454,17 @@
    "79111000",
    "79411000"
   ],
-  "score": 53,
-  "priority": "high",
+  "score": 49,
+  "priority": "medium",
   "practices": [
-   "Project Finance & Infrastructure",
-   "Construction & Immobilier"
+   "Project Finance & Infrastructure"
   ],
   "matched": [
    "assistance juridique",
    "infrastructures",
-   "transport",
-   "maitrise d'ouvrage"
+   "transport"
   ],
-  "why": "Mission juridique/conseil (CPV 79111000 + « assistance juridique ») · domaine(s) : Project Finance & Infrastructure, Construction & Immobilier.",
+  "why": "Mission juridique/conseil (CPV 79111000 + « assistance juridique ») · domaine(s) : Project Finance & Infrastructure.",
   "breakdown": [
    {
     "label": "CPV juridique 79111000",
@@ -26608,10 +26481,6 @@
    {
     "label": "Project Finance & Infrastructure : infrastructures, transport",
     "points": 11
-   },
-   {
-    "label": "Construction & Immobilier : maitrise d'ouvrage",
-    "points": 4
    },
    {
     "label": "Valeur ≥ 1 000 000 €",
@@ -26680,27 +26549,22 @@
    "CPV juridiques",
    "legal advisory"
   ],
-  "score": 23,
+  "score": 20,
   "priority": "low",
   "practices": [
-   "Project Finance & Infrastructure"
+   "Conseil juridique général"
   ],
   "matched": [
    "conseil juridique",
    "representation en justice",
    "avocat",
-   "avocats",
-   "port"
+   "avocats"
   ],
-  "why": "Mission juridique/conseil (« conseil juridique ») · domaine(s) : Project Finance & Infrastructure.",
+  "why": "Mission juridique/conseil (« conseil juridique »).",
   "breakdown": [
    {
     "label": "Mission juridique : conseil juridique, representation en justice, avocat, avocats",
     "points": 20
-   },
-   {
-    "label": "Project Finance & Infrastructure : port",
-    "points": 3
    }
   ],
   "has_legal_signal": true,
@@ -29109,20 +28973,20 @@
   "matched_queries": [
    "délégation de service public"
   ],
-  "score": 26,
+  "score": 24,
   "priority": "low",
   "practices": [
    "PPP & Concessions"
   ],
   "matched": [
-   "contrat de concession",
+   "concession",
    "delegation de service public"
   ],
   "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : PPP & Concessions · pénalisé : maintenance.",
   "breakdown": [
    {
-    "label": "PPP & Concessions : contrat de concession, delegation de service public",
-    "points": 24
+    "label": "PPP & Concessions : concession, delegation de service public",
+    "points": 22
    },
    {
     "label": "Valeur ≥ 1 000 000 €",
@@ -29236,7 +29100,7 @@
   ],
   "corrigenda": [],
   "first_seen": "2026-11-19T11:00:31.599+00:00",
-  "last_seen": "2026-12-01T10:04:09.059+00:00",
+  "last_seen": "2026-12-01T10:05:48.277+00:00",
   "last_changed": "2026-11-20T10:15:58.451+00:00",
   "changes": [
    {
@@ -29363,24 +29227,23 @@
   "matched_queries": [
    "délégation de service public"
   ],
-  "score": 25,
+  "score": 22,
   "priority": "low",
   "practices": [
    "PPP & Concessions",
    "Project Finance & Infrastructure"
   ],
   "matched": [
-   "contrat de concession",
+   "concession",
    "delegation de service public",
-   "dsp",
    "transport",
    "reseau"
   ],
   "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : PPP & Concessions, Project Finance & Infrastructure · pénalisé : fourniture de.",
   "breakdown": [
    {
-    "label": "PPP & Concessions : contrat de concession, delegation de service public, dsp",
-    "points": 25
+    "label": "PPP & Concessions : concession, delegation de service public",
+    "points": 22
    },
    {
     "label": "Project Finance & Infrastructure : transport, reseau",
@@ -29602,20 +29465,18 @@
   "matched_queries": [
    "délégation de service public"
   ],
-  "score": 51,
+  "score": 48,
   "priority": "medium",
   "practices": [
    "PPP & Concessions",
    "Restructuring & Insolvency",
-   "Capital Markets & Dette",
-   "Project Finance & Infrastructure"
+   "Capital Markets & Dette"
   ],
   "matched": [
    "concession",
    "delegation de service public",
    "redressement judiciaire",
-   "obligations",
-   "port"
+   "obligations"
   ],
   "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : PPP & Concessions, Restructuring & Insolvency, Capital Markets & Dette.",
   "breakdown": [
@@ -29630,10 +29491,6 @@
    {
     "label": "Capital Markets & Dette : obligations",
     "points": 6
-   },
-   {
-    "label": "Project Finance & Infrastructure : port",
-    "points": 3
    },
    {
     "label": "Valeur ≥ 1 000 000 €",
@@ -29689,20 +29546,20 @@
   "matched_queries": [
    "délégation de service public"
   ],
-  "score": 22,
+  "score": 20,
   "priority": "low",
   "practices": [
    "PPP & Concessions"
   ],
   "matched": [
-   "contrat de concession",
+   "concession",
    "delegation de service public"
   ],
   "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : PPP & Concessions · pénalisé : restauration.",
   "breakdown": [
    {
-    "label": "PPP & Concessions : contrat de concession, delegation de service public",
-    "points": 24
+    "label": "PPP & Concessions : concession, delegation de service public",
+    "points": 22
    },
    {
     "label": "Valeur ≥ 1 000 000 €",
@@ -29763,21 +29620,21 @@
   "matched_queries": [
    "titrisation"
   ],
-  "score": 14,
+  "score": 12,
   "priority": "low",
   "practices": [
    "PPP & Concessions",
    "Construction & Immobilier"
   ],
   "matched": [
-   "contrat de concession",
+   "concession",
    "travaux"
   ],
   "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : PPP & Concessions, Construction & Immobilier.",
   "breakdown": [
    {
-    "label": "PPP & Concessions : contrat de concession",
-    "points": 12
+    "label": "PPP & Concessions : concession",
+    "points": 10
    },
    {
     "label": "Construction & Immobilier : travaux",
@@ -29845,7 +29702,7 @@
    "Finance & Bancaire"
   ],
   "matched": [
-   "contrat de concession",
+   "concession",
    "delegation de service public",
    "energie",
    "renouvelables",
@@ -29857,8 +29714,8 @@
   "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : PPP & Concessions, Energie, Nucleaire & Renouvelables, Project Finance & Infrastructure · avis d'attribution (veille concurrentielle).",
   "breakdown": [
    {
-    "label": "PPP & Concessions : contrat de concession, delegation de service public",
-    "points": 24
+    "label": "PPP & Concessions : concession, delegation de service public",
+    "points": 22
    },
    {
     "label": "Energie, Nucleaire & Renouvelables : energie, renouvelables, chaleur",
@@ -29874,7 +29731,7 @@
    },
    {
     "label": "Plafond domaines",
-    "points": -5
+    "points": -3
    },
    {
     "label": "Valeur ≥ 1 000 000 €",
@@ -31992,19 +31849,17 @@
    "CPV juridiques",
    "legal advisory"
   ],
-  "score": 39,
-  "priority": "medium",
+  "score": 29,
+  "priority": "low",
   "practices": [
-   "PPP & Concessions",
    "Finance & Bancaire"
   ],
   "matched": [
    "prestations juridiques",
    "representation en justice",
-   "concessions",
    "garantie"
   ],
-  "why": "Mission juridique/conseil (CPV 79111000 + « prestations juridiques ») · domaine(s) : PPP & Concessions, Finance & Bancaire · avis d'attribution (veille concurrentielle).",
+  "why": "Mission juridique/conseil (CPV 79111000 + « prestations juridiques ») · domaine(s) : Finance & Bancaire · avis d'attribution (veille concurrentielle).",
   "breakdown": [
    {
     "label": "CPV juridique 79111000",
@@ -32017,10 +31872,6 @@
    {
     "label": "Plafond signal juridique",
     "points": -15
-   },
-   {
-    "label": "PPP & Concessions : concessions",
-    "points": 10
    },
    {
     "label": "Finance & Bancaire : garantie",
@@ -32618,24 +32469,19 @@
    "CPV juridiques",
    "legal services"
   ],
-  "score": 14,
+  "score": 10,
   "priority": "low",
   "practices": [
-   "Construction & Immobilier"
+   "Conseil juridique général"
   ],
   "matched": [
-   "services juridiques",
-   "maitrise d'ouvrage"
+   "services juridiques"
   ],
-  "why": "Mission juridique/conseil (« services juridiques ») · domaine(s) : Construction & Immobilier · avis d'attribution (veille concurrentielle).",
+  "why": "Mission juridique/conseil (« services juridiques ») · avis d'attribution (veille concurrentielle).",
   "breakdown": [
    {
     "label": "Mission juridique : services juridiques",
     "points": 20
-   },
-   {
-    "label": "Construction & Immobilier : maitrise d'ouvrage",
-    "points": 4
    },
    {
     "label": "Type d'avis (award)",
@@ -33145,24 +32991,19 @@
   "matched_queries": [
    "assistance juridique"
   ],
-  "score": 24,
+  "score": 20,
   "priority": "low",
   "practices": [
-   "Construction & Immobilier"
+   "Conseil juridique général"
   ],
   "matched": [
-   "assistance juridique",
-   "maitrise d'ouvrage"
+   "assistance juridique"
   ],
-  "why": "Mission juridique/conseil (« assistance juridique ») · domaine(s) : Construction & Immobilier.",
+  "why": "Mission juridique/conseil (« assistance juridique »).",
   "breakdown": [
    {
     "label": "Mission juridique : assistance juridique",
     "points": 20
-   },
-   {
-    "label": "Construction & Immobilier : maitrise d'ouvrage",
-    "points": 4
    }
   ],
   "has_legal_signal": true,
@@ -34048,25 +33889,19 @@
   "matched_queries": [
    "contrat de concession"
   ],
-  "score": 10,
+  "score": 4,
   "priority": "low",
   "practices": [
-   "PPP & Concessions",
-   "Construction & Immobilier"
+   "PPP & Concessions"
   ],
   "matched": [
-   "contrat de concession",
-   "maitrise d'ouvrage"
+   "concession"
   ],
-  "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : PPP & Concessions, Construction & Immobilier · pénalisé : formation.",
+  "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : PPP & Concessions · pénalisé : formation.",
   "breakdown": [
    {
-    "label": "PPP & Concessions : contrat de concession",
-    "points": 12
-   },
-   {
-    "label": "Construction & Immobilier : maitrise d'ouvrage",
-    "points": 4
+    "label": "PPP & Concessions : concession",
+    "points": 10
    },
    {
     "label": "Hors cible : formation",
@@ -34118,7 +33953,7 @@
   "matched_queries": [
    "contrat de concession"
   ],
-  "score": 16,
+  "score": 14,
   "priority": "low",
   "practices": [
    "PPP & Concessions",
@@ -34126,7 +33961,7 @@
    "Construction & Immobilier"
   ],
   "matched": [
-   "contrat de concession",
+   "concession",
    "photovoltaique",
    "construction",
    "travaux"
@@ -34134,8 +33969,8 @@
   "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : PPP & Concessions, Energie, Nucleaire & Renouvelables, Construction & Immobilier · avis d'attribution (veille concurrentielle).",
   "breakdown": [
    {
-    "label": "PPP & Concessions : contrat de concession",
-    "points": 12
+    "label": "PPP & Concessions : concession",
+    "points": 10
    },
    {
     "label": "Energie, Nucleaire & Renouvelables : photovoltaique",
@@ -34258,25 +34093,19 @@
   "matched_queries": [
    "délégation de service public"
   ],
-  "score": 16,
+  "score": 12,
   "priority": "low",
   "practices": [
-   "PPP & Concessions",
-   "Construction & Immobilier"
+   "PPP & Concessions"
   ],
   "matched": [
-   "delegation de service public",
-   "maitrise d'ouvrage"
+   "delegation de service public"
   ],
-  "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : PPP & Concessions, Construction & Immobilier.",
+  "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : PPP & Concessions.",
   "breakdown": [
    {
     "label": "PPP & Concessions : delegation de service public",
     "points": 12
-   },
-   {
-    "label": "Construction & Immobilier : maitrise d'ouvrage",
-    "points": 4
    }
   ],
   "has_legal_signal": false,
@@ -34344,19 +34173,17 @@
    "CPV juridiques",
    "legal services"
   ],
-  "score": 18,
+  "score": 14,
   "priority": "low",
   "practices": [
    "Project Finance & Infrastructure",
-   "Finance & Bancaire",
-   "Construction & Immobilier"
+   "Finance & Bancaire"
   ],
   "matched": [
    "infrastructures",
-   "guarantee",
-   "maitrise d'ouvrage"
+   "guarantee"
   ],
-  "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : Project Finance & Infrastructure, Finance & Bancaire, Construction & Immobilier.",
+  "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : Project Finance & Infrastructure, Finance & Bancaire.",
   "breakdown": [
    {
     "label": "Project Finance & Infrastructure : infrastructures",
@@ -34365,10 +34192,6 @@
    {
     "label": "Finance & Bancaire : guarantee",
     "points": 6
-   },
-   {
-    "label": "Construction & Immobilier : maitrise d'ouvrage",
-    "points": 4
    }
   ],
   "has_legal_signal": false,
@@ -34420,23 +34243,22 @@
   "matched_queries": [
    "délégation de service public"
   ],
-  "score": 36,
-  "priority": "medium",
+  "score": 33,
+  "priority": "low",
   "practices": [
    "PPP & Concessions",
    "Project Finance & Infrastructure"
   ],
   "matched": [
-   "contrat de concession",
-   "concessions",
+   "concession",
    "delegation de service public",
    "transport"
   ],
   "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : PPP & Concessions, Project Finance & Infrastructure.",
   "breakdown": [
    {
-    "label": "PPP & Concessions : contrat de concession, concessions, delegation de service public",
-    "points": 25
+    "label": "PPP & Concessions : concession, delegation de service public",
+    "points": 22
    },
    {
     "label": "Project Finance & Infrastructure : transport",
@@ -36420,7 +36242,7 @@
    "conseil juridique",
    "legal advisory"
   ],
-  "score": 29,
+  "score": 25,
   "priority": "low",
   "practices": [
    "Construction & Immobilier"
@@ -36445,8 +36267,8 @@
     "points": -15
    },
    {
-    "label": "Construction & Immobilier : immobilier, maitrise d'ouvrage",
-    "points": 9
+    "label": "Construction & Immobilier : immobilier",
+    "points": 5
    },
    {
     "label": "Type d'avis (award)",
@@ -37471,25 +37293,19 @@
    "79411000",
    "CPV conseil financier"
   ],
-  "score": 20,
+  "score": 16,
   "priority": "low",
   "practices": [
-   "PPP & Concessions",
-   "Construction & Immobilier"
+   "PPP & Concessions"
   ],
   "matched": [
-   "delegation de service public",
-   "maitrise d'ouvrage"
+   "delegation de service public"
   ],
-  "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : PPP & Concessions, Construction & Immobilier.",
+  "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : PPP & Concessions.",
   "breakdown": [
    {
     "label": "PPP & Concessions : delegation de service public",
     "points": 12
-   },
-   {
-    "label": "Construction & Immobilier : maitrise d'ouvrage",
-    "points": 4
    },
    {
     "label": "Valeur ≥ 300 000 €",
@@ -39175,15 +38991,15 @@
   "matched_queries": [
    "délégation de service public"
   ],
-  "score": 36,
-  "priority": "medium",
+  "score": 34,
+  "priority": "low",
   "practices": [
    "PPP & Concessions",
    "Construction & Immobilier"
   ],
   "matched": [
    "juridique",
-   "contrat de concession",
+   "concession",
    "delegation de service public",
    "travaux"
   ],
@@ -39194,8 +39010,8 @@
     "points": 8
    },
    {
-    "label": "PPP & Concessions : contrat de concession, delegation de service public",
-    "points": 24
+    "label": "PPP & Concessions : concession, delegation de service public",
+    "points": 22
    },
    {
     "label": "Construction & Immobilier : travaux",
@@ -39599,25 +39415,19 @@
   "matched_queries": [
    "contrat de concession"
   ],
-  "score": 15,
+  "score": 10,
   "priority": "low",
   "practices": [
-   "PPP & Concessions",
-   "Project Finance & Infrastructure"
+   "PPP & Concessions"
   ],
   "matched": [
-   "contrat de concession",
-   "port"
+   "concession"
   ],
-  "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : PPP & Concessions, Project Finance & Infrastructure.",
+  "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : PPP & Concessions.",
   "breakdown": [
    {
-    "label": "PPP & Concessions : contrat de concession",
-    "points": 12
-   },
-   {
-    "label": "Project Finance & Infrastructure : port",
-    "points": 3
+    "label": "PPP & Concessions : concession",
+    "points": 10
    }
   ],
   "has_legal_signal": false,
@@ -41047,20 +40857,18 @@
    "CPV conseil financier",
    "prestations juridiques"
   ],
-  "score": 37,
-  "priority": "medium",
+  "score": 33,
+  "priority": "low",
   "practices": [
    "Finance & Bancaire",
    "Corporate / M&A",
-   "Capital Markets & Dette",
-   "Construction & Immobilier"
+   "Capital Markets & Dette"
   ],
   "matched": [
    "financement",
    "garantie",
    "acquisition",
-   "obligations",
-   "maitrise d'ouvrage"
+   "obligations"
   ],
   "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : Finance & Bancaire, Corporate / M&A, Capital Markets & Dette.",
   "breakdown": [
@@ -41075,10 +40883,6 @@
    {
     "label": "Capital Markets & Dette : obligations",
     "points": 6
-   },
-   {
-    "label": "Construction & Immobilier : maitrise d'ouvrage",
-    "points": 4
    },
    {
     "label": "Valeur ≥ 1 000 000 €",
@@ -42103,18 +41907,16 @@
    "délégation de service public",
    "79411000"
   ],
-  "score": 24,
+  "score": 20,
   "priority": "low",
   "practices": [
-   "PPP & Concessions",
-   "Construction & Immobilier"
+   "PPP & Concessions"
   ],
   "matched": [
    "juridique",
-   "delegation de service public",
-   "maitrise d'ouvrage"
+   "delegation de service public"
   ],
-  "why": "Mission juridique/conseil (« juridique ») · domaine(s) : PPP & Concessions, Construction & Immobilier.",
+  "why": "Mission juridique/conseil (« juridique ») · domaine(s) : PPP & Concessions.",
   "breakdown": [
    {
     "label": "Mission juridique : juridique",
@@ -42123,10 +41925,6 @@
    {
     "label": "PPP & Concessions : delegation de service public",
     "points": 12
-   },
-   {
-    "label": "Construction & Immobilier : maitrise d'ouvrage",
-    "points": 4
    }
   ],
   "has_legal_signal": true,
@@ -42337,25 +42135,19 @@
   "matched_queries": [
    "garanties"
   ],
-  "score": 11,
+  "score": 8,
   "priority": "low",
   "practices": [
-   "Finance & Bancaire",
-   "Project Finance & Infrastructure"
+   "Finance & Bancaire"
   ],
   "matched": [
-   "garanties",
-   "port"
+   "garanties"
   ],
-  "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : Finance & Bancaire, Project Finance & Infrastructure.",
+  "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : Finance & Bancaire.",
   "breakdown": [
    {
     "label": "Finance & Bancaire : garanties",
     "points": 8
-   },
-   {
-    "label": "Project Finance & Infrastructure : port",
-    "points": 3
    }
   ],
   "has_legal_signal": false,
@@ -42506,21 +42298,20 @@
    "CPV juridiques",
    "legal advisory"
   ],
-  "score": 8,
+  "score": 4,
   "priority": "low",
   "practices": [
    "Construction & Immobilier"
   ],
   "matched": [
    "construction",
-   "travaux",
-   "maitrise d'ouvrage"
+   "travaux"
   ],
   "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : Construction & Immobilier · avis d'attribution (veille concurrentielle).",
   "breakdown": [
    {
-    "label": "Construction & Immobilier : construction, travaux, maitrise d'ouvrage",
-    "points": 10
+    "label": "Construction & Immobilier : construction, travaux",
+    "points": 6
    },
    {
     "label": "Valeur ≥ 1 000 000 €",
@@ -43817,26 +43608,20 @@
   "matched_queries": [
    "titrisation"
   ],
-  "score": 16,
+  "score": 13,
   "priority": "low",
   "practices": [
-   "Finance & Bancaire",
-   "Project Finance & Infrastructure"
+   "Finance & Bancaire"
   ],
   "matched": [
    "garantie",
-   "guarantee",
-   "port"
+   "guarantee"
   ],
-  "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : Finance & Bancaire, Project Finance & Infrastructure · pénalisé : fourniture de.",
+  "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : Finance & Bancaire · pénalisé : fourniture de.",
   "breakdown": [
    {
     "label": "Finance & Bancaire : garantie, guarantee",
     "points": 11
-   },
-   {
-    "label": "Project Finance & Infrastructure : port",
-    "points": 3
    },
    {
     "label": "Valeur ≥ 1 000 000 €",
@@ -45958,20 +45743,18 @@
    "79411000",
    "CPV conseil financier"
   ],
-  "score": 27,
+  "score": 23,
   "priority": "low",
   "practices": [
    "Finance & Bancaire",
-   "Corporate / M&A",
-   "Construction & Immobilier"
+   "Corporate / M&A"
   ],
   "matched": [
    "financement",
    "garantie",
-   "acquisition",
-   "maitrise d'ouvrage"
+   "acquisition"
   ],
-  "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : Finance & Bancaire, Corporate / M&A, Construction & Immobilier.",
+  "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : Finance & Bancaire, Corporate / M&A.",
   "breakdown": [
    {
     "label": "Finance & Bancaire : financement, garantie",
@@ -45980,10 +45763,6 @@
    {
     "label": "Corporate / M&A : acquisition",
     "points": 8
-   },
-   {
-    "label": "Construction & Immobilier : maitrise d'ouvrage",
-    "points": 4
    },
    {
     "label": "Valeur ≥ 300 000 €",
@@ -46433,21 +46212,12 @@
   "matched_queries": [
    "CPV conseil financier"
   ],
-  "score": 4,
+  "score": 0,
   "priority": "low",
-  "practices": [
-   "Construction & Immobilier"
-  ],
-  "matched": [
-   "maitrise d'ouvrage"
-  ],
-  "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : Construction & Immobilier.",
-  "breakdown": [
-   {
-    "label": "Construction & Immobilier : maitrise d'ouvrage",
-    "points": 4
-   }
-  ],
+  "practices": [],
+  "matched": [],
+  "why": "Pas de signal juridique explicite — à vérifier.",
+  "breakdown": [],
   "has_legal_signal": false,
   "french_law": true
  },
@@ -47876,19 +47646,17 @@
    "CPV juridiques",
    "legal advisory"
   ],
-  "score": 26,
+  "score": 22,
   "priority": "low",
   "practices": [
-   "Project Finance & Infrastructure",
-   "Construction & Immobilier"
+   "Project Finance & Infrastructure"
   ],
   "matched": [
    "juridique et financiere",
    "expertise juridique",
-   "infrastructures",
-   "maitrise d'ouvrage"
+   "infrastructures"
   ],
-  "why": "Mission juridique/conseil (« juridique et financiere ») · domaine(s) : Project Finance & Infrastructure, Construction & Immobilier · avis d'attribution (veille concurrentielle).",
+  "why": "Mission juridique/conseil (« juridique et financiere ») · domaine(s) : Project Finance & Infrastructure · avis d'attribution (veille concurrentielle).",
   "breakdown": [
    {
     "label": "Mission juridique : juridique et financiere, expertise juridique",
@@ -47897,10 +47665,6 @@
    {
     "label": "Project Finance & Infrastructure : infrastructures",
     "points": 8
-   },
-   {
-    "label": "Construction & Immobilier : maitrise d'ouvrage",
-    "points": 4
    },
    {
     "label": "Valeur ≥ 300 000 €",
@@ -48648,15 +48412,14 @@
   "matched_queries": [
    "prestations juridiques"
   ],
-  "score": 18,
+  "score": 14,
   "priority": "low",
   "practices": [
    "Construction & Immobilier"
   ],
   "matched": [
    "prestations juridiques",
-   "travaux",
-   "maitrise d'ouvrage"
+   "travaux"
   ],
   "why": "Mission juridique/conseil (« prestations juridiques ») · domaine(s) : Construction & Immobilier · pénalisé : maintenance · avis d'attribution (veille concurrentielle).",
   "breakdown": [
@@ -48665,8 +48428,8 @@
     "points": 20
    },
    {
-    "label": "Construction & Immobilier : travaux, maitrise d'ouvrage",
-    "points": 6
+    "label": "Construction & Immobilier : travaux",
+    "points": 2
    },
    {
     "label": "Valeur ≥ 1 000 000 €",
@@ -51023,20 +50786,20 @@
   "matched_queries": [
    "délégation de service public"
   ],
-  "score": 22,
+  "score": 20,
   "priority": "low",
   "practices": [
    "PPP & Concessions"
   ],
   "matched": [
-   "contrat de concession",
+   "concession",
    "delegation de service public"
   ],
   "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : PPP & Concessions · pénalisé : restauration.",
   "breakdown": [
    {
-    "label": "PPP & Concessions : contrat de concession, delegation de service public",
-    "points": 24
+    "label": "PPP & Concessions : concession, delegation de service public",
+    "points": 22
    },
    {
     "label": "Valeur ≥ 1 000 000 €",
@@ -51219,10 +50982,10 @@
    "79111000",
    "66171000"
   ],
-  "score": 34,
+  "score": 30,
   "priority": "low",
   "practices": [
-   "Construction & Immobilier"
+   "Conseil juridique général"
   ],
   "matched": [
    "conseil juridique",
@@ -51231,7 +50994,7 @@
    "montage juridique",
    "conseil financier"
   ],
-  "why": "Mission juridique/conseil (CPV 79111000 + « conseil juridique ») · domaine(s) : Construction & Immobilier.",
+  "why": "Mission juridique/conseil (CPV 79111000 + « conseil juridique »).",
   "breakdown": [
    {
     "label": "CPV juridique 79111000",
@@ -51244,10 +51007,6 @@
    {
     "label": "Plafond signal juridique",
     "points": -15
-   },
-   {
-    "label": "Construction & Immobilier : maitrise d'ouvrage",
-    "points": 4
    }
   ],
   "has_legal_signal": true,
@@ -53092,14 +52851,13 @@
    "Construction & Immobilier"
   ],
   "matched": [
-   "travaux",
-   "maitrise d'ouvrage"
+   "travaux"
   ],
   "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : Construction & Immobilier · avis d'attribution (veille concurrentielle).",
   "breakdown": [
    {
-    "label": "Construction & Immobilier : travaux, maitrise d'ouvrage",
-    "points": 6
+    "label": "Construction & Immobilier : travaux",
+    "points": 2
    },
    {
     "label": "Type d'avis (award)",
@@ -53175,18 +52933,17 @@
    "legal services",
    "legal advisory"
   ],
-  "score": 30,
+  "score": 24,
   "priority": "low",
   "practices": [
-   "PPP & Concessions"
+   "Conseil juridique général"
   ],
   "matched": [
    "prestations juridiques",
    "representation en justice",
-   "avocat",
-   "dsp"
+   "avocat"
   ],
-  "why": "Mission juridique/conseil (CPV 79111000 + « prestations juridiques ») · domaine(s) : PPP & Concessions · avis d'attribution (veille concurrentielle).",
+  "why": "Mission juridique/conseil (CPV 79111000 + « prestations juridiques ») · avis d'attribution (veille concurrentielle).",
   "breakdown": [
    {
     "label": "CPV juridique 79111000",
@@ -53199,10 +52956,6 @@
    {
     "label": "Plafond signal juridique",
     "points": -15
-   },
-   {
-    "label": "PPP & Concessions : dsp",
-    "points": 6
    },
    {
     "label": "Valeur ≥ 300 000 €",
@@ -55344,20 +55097,19 @@
   "matched_queries": [
    "contrat de concession"
   ],
-  "score": 18,
+  "score": 10,
   "priority": "low",
   "practices": [
    "PPP & Concessions"
   ],
   "matched": [
-   "contrat de concession",
-   "dsp"
+   "concession"
   ],
   "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : PPP & Concessions.",
   "breakdown": [
    {
-    "label": "PPP & Concessions : contrat de concession, dsp",
-    "points": 18
+    "label": "PPP & Concessions : concession",
+    "points": 10
    }
   ],
   "has_legal_signal": false,
@@ -55405,20 +55157,19 @@
   "matched_queries": [
    "délégation de service public"
   ],
-  "score": 22,
+  "score": 16,
   "priority": "low",
   "practices": [
    "PPP & Concessions"
   ],
   "matched": [
-   "delegation de service public",
-   "dsp"
+   "delegation de service public"
   ],
   "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : PPP & Concessions.",
   "breakdown": [
    {
-    "label": "PPP & Concessions : delegation de service public, dsp",
-    "points": 18
+    "label": "PPP & Concessions : delegation de service public",
+    "points": 12
    },
    {
     "label": "Valeur ≥ 300 000 €",
@@ -55746,30 +55497,31 @@
    "contrat de concession",
    "délégation de service public"
   ],
-  "score": 29,
+  "score": 22,
   "priority": "low",
   "practices": [
    "PPP & Concessions",
-   "Energie, Nucleaire & Renouvelables",
-   "Project Finance & Infrastructure"
+   "Project Finance & Infrastructure",
+   "Energie, Nucleaire & Renouvelables"
   ],
   "matched": [
-   "contrat de concession",
+   "concession",
    "delegation de service public",
-   "reseau de chaleur"
+   "reseau",
+   "chaleur"
   ],
-  "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : PPP & Concessions, Energie, Nucleaire & Renouvelables, Project Finance & Infrastructure · pénalisé : maintenance.",
+  "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : PPP & Concessions, Project Finance & Infrastructure, Energie, Nucleaire & Renouvelables · pénalisé : maintenance.",
   "breakdown": [
    {
-    "label": "PPP & Concessions : contrat de concession, delegation de service public",
-    "points": 24
-   },
-   {
-    "label": "Energie, Nucleaire & Renouvelables : reseau de chaleur",
-    "points": 8
+    "label": "PPP & Concessions : concession, delegation de service public",
+    "points": 22
    },
    {
     "label": "Project Finance & Infrastructure : reseau",
+    "points": 3
+   },
+   {
+    "label": "Energie, Nucleaire & Renouvelables : chaleur",
     "points": 3
    },
    {
@@ -55977,24 +55729,18 @@
   "matched_queries": [
    "délégation de service public"
   ],
-  "score": 19,
+  "score": 13,
   "priority": "low",
   "practices": [
-   "PPP & Concessions",
    "Project Finance & Infrastructure",
    "Construction & Immobilier"
   ],
   "matched": [
-   "dsp",
    "reseau",
    "travaux"
   ],
-  "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : PPP & Concessions, Project Finance & Infrastructure, Construction & Immobilier.",
+  "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : Project Finance & Infrastructure, Construction & Immobilier.",
   "breakdown": [
-   {
-    "label": "PPP & Concessions : dsp",
-    "points": 6
-   },
    {
     "label": "Project Finance & Infrastructure : reseau",
     "points": 3
@@ -57163,20 +56909,20 @@
    "contrat de concession",
    "délégation de service public"
   ],
-  "score": 14,
+  "score": 12,
   "priority": "low",
   "practices": [
    "PPP & Concessions"
   ],
   "matched": [
-   "contrat de concession",
+   "concession",
    "delegation de service public"
   ],
   "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : PPP & Concessions · avis d'attribution (veille concurrentielle).",
   "breakdown": [
    {
-    "label": "PPP & Concessions : contrat de concession, delegation de service public",
-    "points": 24
+    "label": "PPP & Concessions : concession, delegation de service public",
+    "points": 22
    },
    {
     "label": "Type d'avis (award)",
@@ -57539,7 +57285,7 @@
    "Project Finance & Infrastructure"
   ],
   "matched": [
-   "concessions",
+   "concession",
    "delegation de service public",
    "garanties",
    "guarantee",
@@ -57548,7 +57294,7 @@
   "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : PPP & Concessions, Finance & Bancaire, Project Finance & Infrastructure.",
   "breakdown": [
    {
-    "label": "PPP & Concessions : concessions, delegation de service public",
+    "label": "PPP & Concessions : concession, delegation de service public",
     "points": 22
    },
    {
@@ -59811,19 +59557,19 @@
   "matched_queries": [
    "contrat de concession"
   ],
-  "score": 12,
+  "score": 10,
   "priority": "low",
   "practices": [
    "PPP & Concessions"
   ],
   "matched": [
-   "contrat de concession"
+   "concession"
   ],
   "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : PPP & Concessions.",
   "breakdown": [
    {
-    "label": "PPP & Concessions : contrat de concession",
-    "points": 12
+    "label": "PPP & Concessions : concession",
+    "points": 10
    }
   ],
   "has_legal_signal": false,
@@ -60145,21 +59891,12 @@
    "79411000",
    "CPV conseil financier"
   ],
-  "score": 4,
+  "score": 0,
   "priority": "low",
-  "practices": [
-   "Construction & Immobilier"
-  ],
-  "matched": [
-   "maitrise d'ouvrage"
-  ],
-  "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : Construction & Immobilier.",
-  "breakdown": [
-   {
-    "label": "Construction & Immobilier : maitrise d'ouvrage",
-    "points": 4
-   }
-  ],
+  "practices": [],
+  "matched": [],
+  "why": "Pas de signal juridique explicite — à vérifier.",
+  "breakdown": [],
   "has_legal_signal": false,
   "lot_count": 25,
   "french_law": true
@@ -60209,25 +59946,19 @@
   "matched_queries": [
    "titrisation"
   ],
-  "score": 13,
+  "score": 10,
   "priority": "low",
   "practices": [
-   "Finance & Bancaire",
-   "Project Finance & Infrastructure"
+   "Finance & Bancaire"
   ],
   "matched": [
-   "guarantee",
-   "port"
+   "guarantee"
   ],
-  "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : Finance & Bancaire, Project Finance & Infrastructure.",
+  "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : Finance & Bancaire.",
   "breakdown": [
    {
     "label": "Finance & Bancaire : guarantee",
     "points": 6
-   },
-   {
-    "label": "Project Finance & Infrastructure : port",
-    "points": 3
    },
    {
     "label": "Valeur ≥ 300 000 €",
@@ -62212,21 +61943,12 @@
   "matched_queries": [
    "79411000"
   ],
-  "score": 3,
+  "score": 0,
   "priority": "low",
-  "practices": [
-   "Project Finance & Infrastructure"
-  ],
-  "matched": [
-   "port"
-  ],
-  "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : Project Finance & Infrastructure.",
-  "breakdown": [
-   {
-    "label": "Project Finance & Infrastructure : port",
-    "points": 3
-   }
-  ],
+  "practices": [],
+  "matched": [],
+  "why": "Pas de signal juridique explicite — à vérifier.",
+  "breakdown": [],
   "has_legal_signal": false,
   "french_law": true
  },
@@ -62342,19 +62064,19 @@
   "matched_queries": [
    "contrat de concession"
   ],
-  "score": 12,
+  "score": 10,
   "priority": "low",
   "practices": [
    "PPP & Concessions"
   ],
   "matched": [
-   "contrat de concession"
+   "concession"
   ],
   "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : PPP & Concessions.",
   "breakdown": [
    {
-    "label": "PPP & Concessions : contrat de concession",
-    "points": 12
+    "label": "PPP & Concessions : concession",
+    "points": 10
    }
   ],
   "has_legal_signal": false,
@@ -62579,19 +62301,19 @@
    "conseil juridique",
    "legal advisory"
   ],
-  "score": 37,
-  "priority": "medium",
+  "score": 33,
+  "priority": "low",
   "practices": [
-   "Construction & Immobilier",
-   "Project Finance & Infrastructure"
+   "Project Finance & Infrastructure",
+   "Construction & Immobilier"
   ],
   "matched": [
    "juridique et financiere",
    "assistance a maitrise d'ouvrage juridique",
-   "travaux",
-   "transport"
+   "transport",
+   "travaux"
   ],
-  "why": "Mission juridique/conseil (CPV 79111000 + « juridique et financiere ») · domaine(s) : Construction & Immobilier, Project Finance & Infrastructure · avis d'attribution (veille concurrentielle).",
+  "why": "Mission juridique/conseil (CPV 79111000 + « juridique et financiere ») · domaine(s) : Project Finance & Infrastructure, Construction & Immobilier · avis d'attribution (veille concurrentielle).",
   "breakdown": [
    {
     "label": "CPV juridique 79111000",
@@ -62606,12 +62328,12 @@
     "points": -15
    },
    {
-    "label": "Construction & Immobilier : travaux, maitrise d'ouvrage",
-    "points": 6
-   },
-   {
     "label": "Project Finance & Infrastructure : transport",
     "points": 3
+   },
+   {
+    "label": "Construction & Immobilier : travaux",
+    "points": 2
    },
    {
     "label": "Valeur ≥ 1 000 000 €",
@@ -62690,24 +62412,19 @@
    "66171000",
    "CPV conseil financier"
   ],
-  "score": 4,
+  "score": 0,
   "priority": "low",
   "practices": [
-   "Construction & Immobilier"
+   "Conseil juridique général"
   ],
   "matched": [
-   "juridique",
-   "maitrise d'ouvrage"
+   "juridique"
   ],
-  "why": "Mission juridique/conseil (« juridique ») · domaine(s) : Construction & Immobilier · pénalisé : fourniture de · avis d'attribution (veille concurrentielle).",
+  "why": "Mission juridique/conseil (« juridique ») · pénalisé : fourniture de · avis d'attribution (veille concurrentielle).",
   "breakdown": [
    {
     "label": "Mission juridique : juridique",
     "points": 8
-   },
-   {
-    "label": "Construction & Immobilier : maitrise d'ouvrage",
-    "points": 4
    },
    {
     "label": "Valeur ≥ 1 000 000 €",
@@ -62865,20 +62582,18 @@
    "conseil juridique",
    "legal advisory"
   ],
-  "score": 48,
+  "score": 36,
   "priority": "medium",
   "practices": [
    "PPP & Concessions",
-   "Project Finance & Infrastructure",
-   "Construction & Immobilier"
+   "Project Finance & Infrastructure"
   ],
   "matched": [
    "assistance a maitrise d'ouvrage juridique",
-   "contrat de concession",
-   "dsp",
+   "concession",
    "aeroport"
   ],
-  "why": "Mission juridique/conseil (CPV 79111000 + « assistance a maitrise d'ouvrage juridique ») · domaine(s) : PPP & Concessions, Project Finance & Infrastructure, Construction & Immobilier · avis d'attribution (veille concurrentielle).",
+  "why": "Mission juridique/conseil (CPV 79111000 + « assistance a maitrise d'ouvrage juridique ») · domaine(s) : PPP & Concessions, Project Finance & Infrastructure · avis d'attribution (veille concurrentielle).",
   "breakdown": [
    {
     "label": "CPV juridique 79111000",
@@ -62893,16 +62608,12 @@
     "points": -15
    },
    {
-    "label": "PPP & Concessions : contrat de concession, dsp",
-    "points": 18
+    "label": "PPP & Concessions : concession",
+    "points": 10
    },
    {
     "label": "Project Finance & Infrastructure : aeroport",
     "points": 6
-   },
-   {
-    "label": "Construction & Immobilier : maitrise d'ouvrage",
-    "points": 4
    },
    {
     "label": "Type d'avis (award)",
@@ -64736,19 +64447,17 @@
    "juridique et financier",
    "juridique et financière"
   ],
-  "score": 33,
+  "score": 29,
   "priority": "low",
   "practices": [
-   "Finance & Bancaire",
-   "Construction & Immobilier"
+   "Finance & Bancaire"
   ],
   "matched": [
    "juridique et financier",
    "juridique et financiere",
-   "garantie",
-   "maitrise d'ouvrage"
+   "garantie"
   ],
-  "why": "Mission juridique/conseil (« juridique et financier ») · domaine(s) : Finance & Bancaire, Construction & Immobilier.",
+  "why": "Mission juridique/conseil (« juridique et financier ») · domaine(s) : Finance & Bancaire.",
   "breakdown": [
    {
     "label": "Mission juridique : juridique et financier, juridique et financiere",
@@ -64757,10 +64466,6 @@
    {
     "label": "Finance & Bancaire : garantie",
     "points": 5
-   },
-   {
-    "label": "Construction & Immobilier : maitrise d'ouvrage",
-    "points": 4
    },
    {
     "label": "Valeur ≥ 300 000 €",
@@ -66672,7 +66377,7 @@
    "legal services",
    "legal advisory"
   ],
-  "score": 78,
+  "score": 75,
   "priority": "medium",
   "practices": [
    "Capital Markets & Dette",
@@ -66686,7 +66391,6 @@
    "legal services",
    "capital markets",
    "infrastructure",
-   "port",
    "banking",
    "corporate",
    "construction"
@@ -66710,8 +66414,8 @@
     "points": 12
    },
    {
-    "label": "Project Finance & Infrastructure : infrastructure, port",
-    "points": 11
+    "label": "Project Finance & Infrastructure : infrastructure",
+    "points": 8
    },
    {
     "label": "Finance & Bancaire : banking",
@@ -67925,7 +67629,7 @@
   ],
   "matched": [
    "assistance juridique",
-   "concessions"
+   "concession"
   ],
   "why": "Mission juridique/conseil (CPV 79111000 + « assistance juridique ») · domaine(s) : PPP & Concessions.",
   "breakdown": [
@@ -67942,7 +67646,7 @@
     "points": -15
    },
    {
-    "label": "PPP & Concessions : concessions",
+    "label": "PPP & Concessions : concession",
     "points": 10
    }
   ],
@@ -68824,20 +68528,19 @@
   "matched_queries": [
    "79419000"
   ],
-  "score": 6,
+  "score": 2,
   "priority": "low",
   "practices": [
    "Construction & Immobilier"
   ],
   "matched": [
-   "travaux",
-   "maitrise d'ouvrage"
+   "travaux"
   ],
   "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : Construction & Immobilier.",
   "breakdown": [
    {
-    "label": "Construction & Immobilier : travaux, maitrise d'ouvrage",
-    "points": 6
+    "label": "Construction & Immobilier : travaux",
+    "points": 2
    }
   ],
   "has_legal_signal": false,
@@ -68883,25 +68586,19 @@
   "matched_queries": [
    "titrisation"
   ],
-  "score": 11,
+  "score": 8,
   "priority": "low",
   "practices": [
-   "Corporate / M&A",
-   "Project Finance & Infrastructure"
+   "Corporate / M&A"
   ],
   "matched": [
-   "acquisition",
-   "port"
+   "acquisition"
   ],
-  "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : Corporate / M&A, Project Finance & Infrastructure.",
+  "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : Corporate / M&A.",
   "breakdown": [
    {
     "label": "Corporate / M&A : acquisition",
     "points": 8
-   },
-   {
-    "label": "Project Finance & Infrastructure : port",
-    "points": 3
    }
   ],
   "has_legal_signal": false,
@@ -69019,27 +68716,21 @@
   "matched_queries": [
    "délégation de service public"
   ],
-  "score": 19,
+  "score": 15,
   "priority": "low",
   "practices": [
    "PPP & Concessions",
-   "Construction & Immobilier",
    "Project Finance & Infrastructure"
   ],
   "matched": [
    "delegation de service public",
-   "maitrise d'ouvrage",
    "reseau"
   ],
-  "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : PPP & Concessions, Construction & Immobilier, Project Finance & Infrastructure.",
+  "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : PPP & Concessions, Project Finance & Infrastructure.",
   "breakdown": [
    {
     "label": "PPP & Concessions : delegation de service public",
     "points": 12
-   },
-   {
-    "label": "Construction & Immobilier : maitrise d'ouvrage",
-    "points": 4
    },
    {
     "label": "Project Finance & Infrastructure : reseau",
@@ -69091,14 +68782,13 @@
   "matched_queries": [
    "79111000"
   ],
-  "score": 33,
+  "score": 29,
   "priority": "low",
   "practices": [
    "Construction & Immobilier"
   ],
   "matched": [
-   "construction",
-   "maitrise d'ouvrage"
+   "construction"
   ],
   "why": "Mission juridique/conseil (CPV 79111000) · domaine(s) : Construction & Immobilier.",
   "breakdown": [
@@ -69107,8 +68797,8 @@
     "points": 25
    },
    {
-    "label": "Construction & Immobilier : construction, maitrise d'ouvrage",
-    "points": 8
+    "label": "Construction & Immobilier : construction",
+    "points": 4
    }
   ],
   "has_legal_signal": true,
@@ -69162,19 +68852,19 @@
   "matched_queries": [
    "contrat de concession"
   ],
-  "score": 12,
+  "score": 10,
   "priority": "low",
   "practices": [
    "PPP & Concessions"
   ],
   "matched": [
-   "contrat de concession"
+   "concession"
   ],
   "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : PPP & Concessions.",
   "breakdown": [
    {
-    "label": "PPP & Concessions : contrat de concession",
-    "points": 12
+    "label": "PPP & Concessions : concession",
+    "points": 10
    }
   ],
   "has_legal_signal": false,
@@ -70895,36 +70585,36 @@
   "matched_queries": [
    "délégation de service public"
   ],
-  "score": 31,
+  "score": 22,
   "priority": "low",
   "practices": [
    "PPP & Concessions",
-   "Energie, Nucleaire & Renouvelables",
    "Construction & Immobilier",
-   "Project Finance & Infrastructure"
+   "Project Finance & Infrastructure",
+   "Energie, Nucleaire & Renouvelables"
   ],
   "matched": [
    "delegation de service public",
-   "reseau de chaleur",
    "construction",
-   "maitrise d'ouvrage"
+   "reseau",
+   "chaleur"
   ],
-  "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : PPP & Concessions, Energie, Nucleaire & Renouvelables, Construction & Immobilier.",
+  "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : PPP & Concessions, Construction & Immobilier, Project Finance & Infrastructure.",
   "breakdown": [
    {
     "label": "PPP & Concessions : delegation de service public",
     "points": 12
    },
    {
-    "label": "Energie, Nucleaire & Renouvelables : reseau de chaleur",
-    "points": 8
-   },
-   {
-    "label": "Construction & Immobilier : construction, maitrise d'ouvrage",
-    "points": 8
+    "label": "Construction & Immobilier : construction",
+    "points": 4
    },
    {
     "label": "Project Finance & Infrastructure : reseau",
+    "points": 3
+   },
+   {
+    "label": "Energie, Nucleaire & Renouvelables : chaleur",
     "points": 3
    }
   ],
@@ -71152,20 +70842,18 @@
    "79419000",
    "CPV conseil financier"
   ],
-  "score": 25,
+  "score": 21,
   "priority": "low",
   "practices": [
    "Project Finance & Infrastructure",
-   "Finance & Bancaire",
-   "Construction & Immobilier"
+   "Finance & Bancaire"
   ],
   "matched": [
    "juridique",
    "infrastructures",
-   "garantie",
-   "maitrise d'ouvrage"
+   "garantie"
   ],
-  "why": "Mission juridique/conseil (« juridique ») · domaine(s) : Project Finance & Infrastructure, Finance & Bancaire, Construction & Immobilier.",
+  "why": "Mission juridique/conseil (« juridique ») · domaine(s) : Project Finance & Infrastructure, Finance & Bancaire.",
   "breakdown": [
    {
     "label": "Mission juridique : juridique",
@@ -71178,10 +70866,6 @@
    {
     "label": "Finance & Bancaire : garantie",
     "points": 5
-   },
-   {
-    "label": "Construction & Immobilier : maitrise d'ouvrage",
-    "points": 4
    }
   ],
   "has_legal_signal": true,
@@ -73244,25 +72928,19 @@
   "matched_queries": [
    "délégation de service public"
   ],
-  "score": 13,
+  "score": 10,
   "priority": "low",
   "practices": [
-   "PPP & Concessions",
-   "Project Finance & Infrastructure"
+   "PPP & Concessions"
   ],
   "matched": [
-   "concession",
-   "port"
+   "concession"
   ],
-  "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : PPP & Concessions, Project Finance & Infrastructure.",
+  "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : PPP & Concessions.",
   "breakdown": [
    {
     "label": "PPP & Concessions : concession",
     "points": 10
-   },
-   {
-    "label": "Project Finance & Infrastructure : port",
-    "points": 3
    }
   ],
   "has_legal_signal": false,
@@ -73384,7 +73062,7 @@
   "matched_queries": [
    "délégation de service public"
   ],
-  "score": 56,
+  "score": 48,
   "priority": "medium",
   "practices": [
    "PPP & Concessions",
@@ -73393,22 +73071,22 @@
    "Project Finance & Infrastructure"
   ],
   "matched": [
-   "concessions",
+   "concession",
    "delegation de service public",
-   "dsp",
    "energie",
-   "reseau de chaleur",
-   "financement"
+   "chaleur",
+   "financement",
+   "reseau"
   ],
   "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : PPP & Concessions, Energie, Nucleaire & Renouvelables, Finance & Bancaire.",
   "breakdown": [
    {
-    "label": "PPP & Concessions : concessions, delegation de service public, dsp",
-    "points": 25
+    "label": "PPP & Concessions : concession, delegation de service public",
+    "points": 22
    },
    {
-    "label": "Energie, Nucleaire & Renouvelables : energie, reseau de chaleur",
-    "points": 14
+    "label": "Energie, Nucleaire & Renouvelables : energie, chaleur",
+    "points": 9
    },
    {
     "label": "Finance & Bancaire : financement",
@@ -73862,21 +73540,20 @@
   "matched_queries": [
    "CPV conseil financier"
   ],
-  "score": 4,
+  "score": 0,
   "priority": "low",
   "practices": [
    "Construction & Immobilier"
   ],
   "matched": [
    "construction",
-   "travaux",
-   "maitrise d'ouvrage"
+   "travaux"
   ],
   "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : Construction & Immobilier · avis d'attribution (veille concurrentielle).",
   "breakdown": [
    {
-    "label": "Construction & Immobilier : construction, travaux, maitrise d'ouvrage",
-    "points": 10
+    "label": "Construction & Immobilier : construction, travaux",
+    "points": 6
    },
    {
     "label": "Valeur ≥ 300 000 €",
@@ -74388,26 +74065,20 @@
   "matched_queries": [
    "assistance juridique"
   ],
-  "score": 27,
+  "score": 23,
   "priority": "low",
   "practices": [
-   "Construction & Immobilier",
    "Project Finance & Infrastructure"
   ],
   "matched": [
    "assistance juridique",
-   "maitrise d'ouvrage",
    "transport"
   ],
-  "why": "Mission juridique/conseil (« assistance juridique ») · domaine(s) : Construction & Immobilier, Project Finance & Infrastructure.",
+  "why": "Mission juridique/conseil (« assistance juridique ») · domaine(s) : Project Finance & Infrastructure.",
   "breakdown": [
    {
     "label": "Mission juridique : assistance juridique",
     "points": 20
-   },
-   {
-    "label": "Construction & Immobilier : maitrise d'ouvrage",
-    "points": 4
    },
    {
     "label": "Project Finance & Infrastructure : transport",
@@ -76710,26 +76381,20 @@
    "services juridiques",
    "79100000"
   ],
-  "score": 17,
+  "score": 13,
   "priority": "low",
   "practices": [
-   "Construction & Immobilier",
    "Project Finance & Infrastructure"
   ],
   "matched": [
    "assistance juridique",
-   "maitrise d'ouvrage",
    "transport"
   ],
-  "why": "Mission juridique/conseil (« assistance juridique ») · domaine(s) : Construction & Immobilier, Project Finance & Infrastructure · avis d'attribution (veille concurrentielle).",
+  "why": "Mission juridique/conseil (« assistance juridique ») · domaine(s) : Project Finance & Infrastructure · avis d'attribution (veille concurrentielle).",
   "breakdown": [
    {
     "label": "Mission juridique : assistance juridique",
     "points": 20
-   },
-   {
-    "label": "Construction & Immobilier : maitrise d'ouvrage",
-    "points": 4
    },
    {
     "label": "Project Finance & Infrastructure : transport",
@@ -76854,25 +76519,19 @@
   "matched_queries": [
    "66171000"
   ],
-  "score": 10,
+  "score": 6,
   "priority": "low",
   "practices": [
-   "Finance & Bancaire",
-   "Construction & Immobilier"
+   "Finance & Bancaire"
   ],
   "matched": [
-   "dette",
-   "maitrise d'ouvrage"
+   "dette"
   ],
-  "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : Finance & Bancaire, Construction & Immobilier.",
+  "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : Finance & Bancaire.",
   "breakdown": [
    {
     "label": "Finance & Bancaire : dette",
     "points": 6
-   },
-   {
-    "label": "Construction & Immobilier : maitrise d'ouvrage",
-    "points": 4
    }
   ],
   "has_legal_signal": false,
@@ -76916,7 +76575,7 @@
   ],
   "corrigenda": [],
   "first_seen": "2026-11-19T11:00:31.599+00:00",
-  "last_seen": "2026-12-01T10:04:09.059+00:00",
+  "last_seen": "2026-12-01T10:05:48.277+00:00",
   "last_changed": "2026-11-19T11:00:31.599+00:00",
   "changes": [],
   "matched_queries": [
@@ -76993,7 +76652,7 @@
   ],
   "corrigenda": [],
   "first_seen": "2026-11-19T11:00:31.599+00:00",
-  "last_seen": "2026-12-01T10:04:09.059+00:00",
+  "last_seen": "2026-12-01T10:05:48.277+00:00",
   "last_changed": "2026-11-19T11:00:31.599+00:00",
   "changes": [],
   "matched_queries": [
@@ -77064,7 +76723,7 @@
   ],
   "corrigenda": [],
   "first_seen": "2026-11-19T11:00:31.599+00:00",
-  "last_seen": "2026-12-01T10:04:09.059+00:00",
+  "last_seen": "2026-12-01T10:05:48.277+00:00",
   "last_changed": "2026-11-19T11:00:31.599+00:00",
   "changes": [],
   "matched_queries": [
@@ -77131,7 +76790,7 @@
   ],
   "corrigenda": [],
   "first_seen": "2026-11-19T11:00:31.599+00:00",
-  "last_seen": "2026-12-01T10:04:09.059+00:00",
+  "last_seen": "2026-12-01T10:05:48.277+00:00",
   "last_changed": "2026-11-19T11:00:31.599+00:00",
   "changes": [],
   "matched_queries": [
@@ -77200,7 +76859,7 @@
   ],
   "corrigenda": [],
   "first_seen": "2026-11-19T11:00:31.599+00:00",
-  "last_seen": "2026-12-01T10:04:09.059+00:00",
+  "last_seen": "2026-12-01T10:05:48.277+00:00",
   "last_changed": "2026-11-19T11:00:31.599+00:00",
   "changes": [],
   "matched_queries": [
@@ -77270,7 +76929,7 @@
   ],
   "corrigenda": [],
   "first_seen": "2026-11-19T11:00:31.599+00:00",
-  "last_seen": "2026-12-01T10:04:09.059+00:00",
+  "last_seen": "2026-12-01T10:05:48.277+00:00",
   "last_changed": "2026-11-19T11:00:31.599+00:00",
   "changes": [],
   "matched_queries": [
@@ -77331,7 +76990,7 @@
   ],
   "corrigenda": [],
   "first_seen": "2026-11-19T11:00:31.599+00:00",
-  "last_seen": "2026-12-01T10:04:09.059+00:00",
+  "last_seen": "2026-12-01T10:05:48.277+00:00",
   "last_changed": "2026-11-19T11:00:31.599+00:00",
   "changes": [],
   "matched_queries": [
@@ -77407,7 +77066,7 @@
   ],
   "corrigenda": [],
   "first_seen": "2026-11-19T11:00:31.599+00:00",
-  "last_seen": "2026-12-01T10:04:09.059+00:00",
+  "last_seen": "2026-12-01T10:05:48.277+00:00",
   "last_changed": "2026-11-19T11:00:31.599+00:00",
   "changes": [],
   "matched_queries": [
@@ -77467,7 +77126,7 @@
   ],
   "corrigenda": [],
   "first_seen": "2026-11-19T11:00:31.599+00:00",
-  "last_seen": "2026-12-01T10:04:09.059+00:00",
+  "last_seen": "2026-12-01T10:05:48.277+00:00",
   "last_changed": "2026-11-19T11:00:31.599+00:00",
   "changes": [],
   "matched_queries": [
@@ -77537,7 +77196,7 @@
   ],
   "corrigenda": [],
   "first_seen": "2026-11-19T11:00:31.599+00:00",
-  "last_seen": "2026-12-01T10:04:09.059+00:00",
+  "last_seen": "2026-12-01T10:05:48.277+00:00",
   "last_changed": "2026-11-19T11:00:31.599+00:00",
   "changes": [],
   "matched_queries": [
@@ -77608,7 +77267,7 @@
   ],
   "corrigenda": [],
   "first_seen": "2026-11-19T11:00:31.599+00:00",
-  "last_seen": "2026-12-01T10:04:09.059+00:00",
+  "last_seen": "2026-12-01T10:05:48.277+00:00",
   "last_changed": "2026-11-19T11:00:31.599+00:00",
   "changes": [],
   "matched_queries": [
@@ -77677,7 +77336,7 @@
   ],
   "corrigenda": [],
   "first_seen": "2026-11-19T11:00:31.599+00:00",
-  "last_seen": "2026-12-01T10:04:09.059+00:00",
+  "last_seen": "2026-12-01T10:05:48.277+00:00",
   "last_changed": "2026-11-19T11:00:31.599+00:00",
   "changes": [],
   "matched_queries": [
@@ -77751,7 +77410,7 @@
   ],
   "corrigenda": [],
   "first_seen": "2026-11-19T11:00:31.599+00:00",
-  "last_seen": "2026-12-01T10:04:09.059+00:00",
+  "last_seen": "2026-12-01T10:05:48.277+00:00",
   "last_changed": "2026-11-19T11:00:31.599+00:00",
   "changes": [],
   "matched_queries": [
@@ -77810,7 +77469,7 @@
   ],
   "corrigenda": [],
   "first_seen": "2026-11-19T11:00:31.599+00:00",
-  "last_seen": "2026-12-01T10:04:09.059+00:00",
+  "last_seen": "2026-12-01T10:05:48.277+00:00",
   "last_changed": "2026-11-19T11:00:31.599+00:00",
   "changes": [],
   "matched_queries": [
@@ -77886,7 +77545,7 @@
   ],
   "corrigenda": [],
   "first_seen": "2026-11-19T11:00:31.599+00:00",
-  "last_seen": "2026-12-01T10:04:09.059+00:00",
+  "last_seen": "2026-12-01T10:05:48.277+00:00",
   "last_changed": "2026-11-19T11:00:31.599+00:00",
   "changes": [],
   "matched_queries": [
@@ -77968,7 +77627,7 @@
   ],
   "corrigenda": [],
   "first_seen": "2026-11-19T11:00:31.599+00:00",
-  "last_seen": "2026-12-01T10:04:09.059+00:00",
+  "last_seen": "2026-12-01T10:05:48.277+00:00",
   "last_changed": "2026-11-19T11:00:31.599+00:00",
   "changes": [],
   "matched_queries": [
@@ -78038,7 +77697,7 @@
   ],
   "corrigenda": [],
   "first_seen": "2026-11-19T11:00:31.599+00:00",
-  "last_seen": "2026-12-01T10:04:09.059+00:00",
+  "last_seen": "2026-12-01T10:05:48.277+00:00",
   "last_changed": "2026-11-19T11:00:31.599+00:00",
   "changes": [],
   "matched_queries": [
@@ -78108,7 +77767,7 @@
   ],
   "corrigenda": [],
   "first_seen": "2026-11-19T11:00:31.599+00:00",
-  "last_seen": "2026-12-01T10:04:09.059+00:00",
+  "last_seen": "2026-12-01T10:05:48.277+00:00",
   "last_changed": "2026-11-19T11:00:31.599+00:00",
   "changes": [],
   "matched_queries": [
@@ -78183,7 +77842,7 @@
   ],
   "corrigenda": [],
   "first_seen": "2026-11-19T11:00:31.599+00:00",
-  "last_seen": "2026-12-01T10:04:09.059+00:00",
+  "last_seen": "2026-12-01T10:05:48.277+00:00",
   "last_changed": "2026-11-19T11:00:31.599+00:00",
   "changes": [],
   "matched_queries": [
@@ -78252,7 +77911,7 @@
   ],
   "corrigenda": [],
   "first_seen": "2026-11-19T11:00:31.599+00:00",
-  "last_seen": "2026-12-01T10:04:09.059+00:00",
+  "last_seen": "2026-12-01T10:05:48.277+00:00",
   "last_changed": "2026-11-19T11:00:31.599+00:00",
   "changes": [],
   "matched_queries": [
@@ -78322,7 +77981,7 @@
   ],
   "corrigenda": [],
   "first_seen": "2026-11-19T11:00:31.599+00:00",
-  "last_seen": "2026-12-01T10:04:09.059+00:00",
+  "last_seen": "2026-12-01T10:05:48.277+00:00",
   "last_changed": "2026-11-19T11:00:31.599+00:00",
   "changes": [],
   "matched_queries": [

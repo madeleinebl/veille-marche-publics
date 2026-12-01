@@ -1223,5 +1223,26 @@
   "status": "ok",
   "finished_at": "2026-12-01T10:04:21.259+00:00",
   "duration_s": 12.2
+ },
+ {
+  "run_id": "2026-12-01T10:05:48.277+00:00",
+  "started_at": "2026-12-01T10:05:48.277+00:00",
+  "mode": "offline",
+  "since": "2026-11-21",
+  "lookback_days": 10,
+  "sources": {
+   "Saisie manuelle": {
+    "status": "ok",
+    "records": 22
+   }
+  },
+  "totals": {
+   "notices": 1108,
+   "new": 0,
+   "high": 4
+  },
+  "status": "ok",
+  "finished_at": "2026-12-01T10:05:59.625+00:00",
+  "duration_s": 11.3
  }
 ]
