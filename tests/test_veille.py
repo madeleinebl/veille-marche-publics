@@ -307,3 +307,12 @@ def test_homonym_in_non_legal_award_is_removed():
          "description": "Conseil d'administration ... Tribunal administratif ... JEANTET SARL",
          "competitors": ["Jeantet"], "competitor_evidence": {"Jeantet": "mentionné"}}
     assert compmod.tag_notice(n, COMP) and "competitors" not in n
+
+
+def test_country_filter_for_ambiguous_acronym():
+    comp = {"firms": [{"name": "Sigle", "queries": ["XYZ"], "patterns": ["xyz"], "exclude": [], "countries": ["FRA"]}]}
+    de = {"type": "award", "title": "Legal services", "cpv": ["79111000"], "country": "DEU",
+          "competitors": ["Sigle"], "competitor_evidence": {"Sigle": "mentionné"}}
+    assert compmod.tag_notice(de, comp) and "competitors" not in de
+    fr = {"type": "award", "title": "Conseil juridique", "cpv": ["79111000"], "country": "FRA", "description": "XYZ avocats"}
+    assert compmod.tag_notice(fr, comp) and fr["competitors"] == ["Sigle"]

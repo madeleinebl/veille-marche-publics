@@ -53,9 +53,15 @@ def legal_context(rec, raw_text=""):
     return bool(find_keywords(normalize(rec.get("title")), LEGAL_CONTEXT))
 
 
+def country_ok(firm, rec):
+    """Filtre pays facultatif ('countries' dans config/competitors.json), utile pour les sigles ambigus."""
+    cs = firm.get("countries")
+    return not cs or (rec.get("country") or "").upper() in cs
+
+
 def evidence_for(firm, rec, raw_text=""):
     """'titulaire' si le cabinet est parmi les titulaires extraits, 'mentionné' s'il figure dans l'avis, sinon None."""
-    if not legal_context(rec, raw_text):
+    if not legal_context(rec, raw_text) or not country_ok(firm, rec):
         return None
     winners = " | ".join(w.get("name", "") for w in (rec.get("winners") or []))
     if winners and firm_in_text(firm, winners):
@@ -75,6 +81,16 @@ def tag_notice(n, comp_cfg):
         n.pop("competitors", None)
         n.pop("competitor_evidence", None)
         return True
+    byname = {f["name"]: f for f in comp_cfg.get("firms", [])}
+    bad = [c for c in n.get("competitors") or [] if c in byname and not country_ok(byname[c], n)]
+    if bad:
+        n["competitors"] = [c for c in n["competitors"] if c not in bad]
+        for c in bad:
+            n.get("competitor_evidence", {}).pop(c, None)
+        if not n["competitors"]:
+            n.pop("competitors", None)
+            n.pop("competitor_evidence", None)
+        changed = True
     for firm in comp_cfg.get("firms", []):
         ev = evidence_for(firm, n)
         if not ev:
@@ -122,7 +138,7 @@ class CompetitorWatch:
             if not rec or rec["type"] != "award":
                 continue
             raw = json.dumps(r, ensure_ascii=False)
-            if not legal_context(rec, raw):
+            if not legal_context(rec, raw) or not country_ok(firm, rec):
                 continue
             # TED a trouvé le nom dans le texte intégral de l'avis, même s'il n'est pas dans les champs renvoyés
             self._add(out, rec, firm, evidence_for(firm, rec, raw) or "mentionné")
