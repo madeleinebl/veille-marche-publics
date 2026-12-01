@@ -287,7 +287,7 @@ button.fi{cursor:pointer}
       <div class="pnl" id="pnl-eu"><div class="tw"><table><thead><tr><th>Date</th><th>Titre / Acheteur</th><th>Type</th><th>Valeur</th><th>Échéance</th><th>Suivi</th><th></th></tr></thead><tbody id="tb-eu"></tbody></table></div></div>
     </div>
     <div class="sb">
-      <div class="alert-panel" id="alertPanel">
+      <div class="alert-panel" id="alertPanel" style="display:none">
         <h3>&#128276; Mes alertes personnalisées</h3>
         <div class="small" style="margin-bottom:.5rem">Choisissez vos domaines et mots-clés — les nouveaux avis correspondants seront mis en évidence.</div>
         <div class="alert-checks" id="alertPractices"></div>
@@ -310,7 +310,7 @@ button.fi{cursor:pointer}
         </table>
         <div id="compRecent" style="margin-top:.6rem"></div>
       </div>
-      <div class="sbc" style="border:1.5px solid #ffe082;background:#fffdf5">
+      <div class="sbc" style="display:none">
         <h3 style="color:#e65100">&#9873; Mots-clés surveillés</h3>
         <div id="kwList" style="max-height:220px;overflow-y:auto;display:flex;flex-wrap:wrap;gap:.25rem;padding:.25rem 0"></div>
         <div id="kwStats" style="margin-top:.5rem;font-size:.72rem;color:#e65100"></div>
@@ -372,7 +372,7 @@ var ALERT_SEEN_KEY="veille_alert_seen_v1";
 (function(){var OLDP=String.fromCharCode(98,100,103,115);try{[[OLDP+"_alert_prefs_v1","veille_alert_prefs_v1"],[OLDP+"_alert_seen_v1","veille_alert_seen_v1"],[OLDP+"_public_procurement_tracking_v1","veille_public_procurement_tracking_v1"]].forEach(function(p){
   var o=localStorage.getItem(p[0]);if(o!==null){if(localStorage.getItem(p[1])===null)localStorage.setItem(p[1],o);localStorage.removeItem(p[0]);}});}catch(e){}})();
 var alertPrefs={practices:[],keywords:[]};
-try{alertPrefs=JSON.parse(localStorage.getItem(ALERT_KEY)||"null")||{practices:[],keywords:[]};}catch(e){}
+/* alertes personnalisées retirées du tableau de bord : aucune préférence chargée */
 var alertSeen={};
 try{alertSeen=JSON.parse(localStorage.getItem(ALERT_SEEN_KEY)||"{}")||{};}catch(e){}
 function matchesAlert(n){
