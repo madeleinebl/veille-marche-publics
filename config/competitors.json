@@ -1,0 +1,15 @@
+{
+  "_comment": "Veille concurrentielle : cabinets dont on recherche systématiquement les attributions de marchés publics (BOAMP + TED). 'queries' = textes recherchés sur les sources ; 'patterns' = formes du nom à retrouver dans l'avis pour confirmer (accents et majuscules ignorés) ; 'exclude' = expressions à ignorer (homonymes).",
+  "enabled": true,
+  "lookback_days_first_run": 730,
+  "firms": [
+    {"name": "Jeantet", "queries": ["Jeantet"], "patterns": ["jeantet"], "exclude": []},
+    {"name": "Gide", "queries": ["Gide Loyrette Nouel", "Gide Loyrette"], "patterns": ["gide loyrette", "gide loyrette nouel"], "exclude": []},
+    {"name": "August Debouzy", "queries": ["August Debouzy", "Debouzy"], "patterns": ["debouzy"], "exclude": []},
+    {"name": "Bredin Prat", "queries": ["Bredin Prat"], "patterns": ["bredin prat"], "exclude": []},
+    {"name": "Darrois Villey Maillot Brochier", "queries": ["Darrois Villey", "Darrois"], "patterns": ["darrois"], "exclude": []},
+    {"name": "Clifford Chance", "queries": ["Clifford Chance"], "patterns": ["clifford chance"], "exclude": []},
+    {"name": "Freshfields", "queries": ["Freshfields"], "patterns": ["freshfields"], "exclude": []},
+    {"name": "CMS Francis Lefebvre", "queries": ["CMS Francis Lefebvre"], "patterns": ["cms francis lefebvre", "cms bureau francis lefebvre"], "exclude": ["editions francis lefebvre", "lefebvre dalloz"]}
+  ]
+}

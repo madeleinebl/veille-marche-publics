@@ -20,6 +20,7 @@ from .http import SourceError, make_session
 from .scoring import load_scoring, score_notice
 from .store import Store, load_json, manual_to_record, save_json
 from .enrich import enrich_notice, extract_lot_count
+from .competitors import CompetitorWatch, load_competitors, tag_notice
 from .ted import TedCollector
 
 NOTICES = DATA_DIR / "notices.json"
@@ -110,6 +111,46 @@ def main(argv=None):
             f"{info['updated']} mis à jour, {info['corrigenda']} rectificatifs, {info['merged']} fusionnés, "
             f"{info['filtered_low_score']} écartés (score faible) en {info['duration_s']} s")
 
+    # Veille concurrentielle : attributions remportées par les cabinets suivis (config/competitors.json)
+    comp_cfg = load_competitors()
+    if comp_cfg.get("enabled") and comp_cfg.get("firms") and not args.offline and (not wanted or "CONCURRENCE" in wanted):
+        t0 = time.time()
+        done_before = any(r.get("sources", {}).get("Veille concurrentielle", {}).get("status") in ("ok", "partial")
+                          for r in runs)
+        c_look = args.lookback or (lookback if done_before else max(lookback, comp_cfg.get("lookback_days_first_run", 730)))
+        c_since = (date.today() - timedelta(days=c_look)).isoformat()
+        info = {"status": "ok", "since": c_since, "records": 0, "new": 0, "per_firm": {}, "errors": []}
+        try:
+            recs, stats = CompetitorWatch(session, cfg, comp_cfg, log).collect(c_since)
+            info["records"], info["per_firm"] = len(recs), stats["per_firm"]
+            if stats["errors"]:
+                info["status"], info["errors"] = "partial", stats["errors"][:10]
+            for rec in recs:
+                res = store.upsert(rec, run_id)  # conservé même sous le seuil de pertinence
+                n = store.by_id.get(store.uid_index.get(rec["uid"]))
+                if n is not None:
+                    for c in rec["competitors"]:
+                        if c not in n.setdefault("competitors", []):
+                            n["competitors"].append(c)
+                    ev = n.setdefault("competitor_evidence", {})
+                    for c, e in rec["competitor_evidence"].items():
+                        if ev.get(c) != "titulaire":
+                            ev[c] = e
+                if res in ("new", "corr_new"):
+                    info["new"] += 1
+        except SourceError as e:
+            info["status"] = "failed"
+            info["errors"].append(str(e))
+            log(f"✗ Veille concurrentielle indisponible : {e}")
+        except Exception as e:
+            info["status"] = "failed"
+            info["errors"].append(f"{e.__class__.__name__}: {e}")
+            traceback.print_exc()
+        info["duration_s"] = round(time.time() - t0, 1)
+        run["sources"]["Veille concurrentielle"] = info
+        log(f"Veille concurrentielle : {info['status']} — {info['records']} attribution(s), {info['new']} nouvelle(s), "
+            f"depuis le {c_since}, en {info['duration_s']} s")
+
     # Avis BOAMP ajoutés à la demande (identifiant connu, ex. MAPA repéré manuellement)
     if args.idweb and not args.offline:
         col = BoampCollector(session, cfg, log)
@@ -149,6 +190,7 @@ def main(argv=None):
 
     for n in store.notices:
         apply_score(n, scfg, cfg)
+        tag_notice(n, comp_cfg)
         # Enrichissement : nombre de lots
         lc = extract_lot_count(n)
         if lc and not n.get("lot_count"):

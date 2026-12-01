@@ -12,7 +12,7 @@ DASH_FIELDS = ["id", "origin", "src", "url", "title", "buyer", "country", "pub",
                "cpv", "value", "lots", "family", "procedure_label", "sources", "corrigenda", "last_corrigendum",
                "award_published", "first_seen", "last_seen", "last_changed", "score", "priority", "practices",
                "matched", "why", "breakdown", "has_legal_signal", "manual_note", "matched_queries",
-               "winners", "criteria", "lot_count", "related_call", "related_award"]
+               "winners", "competitors", "competitor_evidence", "criteria", "lot_count", "related_call", "related_award"]
 
 SOURCES_INFO = {
     "BOAMP": {"label": "BOAMP — Open Data DILA", "official": True,
@@ -24,6 +24,19 @@ SOURCES_INFO = {
     "MANUEL": {"label": "Saisie manuelle", "official": False, "url": None,
                "note": "Ajouté à la main dans data/manual_notices.json — non vérifié par une collecte automatique."},
 }
+
+
+def _competitor_watch(runs):
+    from .competitors import load_competitors
+    comp = load_competitors()
+    last = next((r for r in reversed(runs) if r.get("sources", {}).get("Veille concurrentielle")), None)
+    first_ok = next((r for r in runs if r.get("sources", {}).get("Veille concurrentielle", {}).get("status") in ("ok", "partial")), None)
+    info = last["sources"]["Veille concurrentielle"] if last else None
+    return {"firms": [f["name"] for f in comp.get("firms", [])],
+            "last_run": last["run_id"] if last else None,
+            "status": info.get("status") if info else None,
+            "since": first_ok["sources"]["Veille concurrentielle"].get("since") if first_ok else None,
+            "errors": (info or {}).get("errors", [])[:3]}
 
 
 def _payload(notices, runs, cfg, scfg):
@@ -57,6 +70,7 @@ def _payload(notices, runs, cfg, scfg):
         },
         "notices": slim,
         "competition": build_competition_data(notices),
+        "competitor_watch": _competitor_watch(runs),
     }
 
 

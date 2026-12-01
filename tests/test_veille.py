@@ -157,6 +157,7 @@ def sandbox(tmp_path, monkeypatch):
 
     monkeypatch.setattr(boamp, "request_json", fake_boamp)
     monkeypatch.setattr(ted, "request_json", fake_ted)
+    monkeypatch.setattr(run, "load_competitors", lambda: {"enabled": False, "firms": []})
     return tmp_path, calls, monkeypatch
 
 
@@ -246,3 +247,56 @@ def test_high_priority_requires_french_law():
     assert foreign["priority"] == "medium" and foreign["french_law"] is False and "droit étranger" in foreign["why"]
     explicit = score({**base, "country": "BEL", "description": "Conseil en droit français des sûretés"})
     assert explicit["priority"] == "high" and explicit["french_law"] is True
+
+
+# ---------------- veille concurrentielle (données SYNTHÉTIQUES) ----------------
+from veille import competitors as compmod
+
+COMP = {"enabled": True, "lookback_days_first_run": 730, "firms": [
+    {"name": "Clifford Chance", "queries": ["Clifford Chance"], "patterns": ["clifford chance"], "exclude": []},
+    {"name": "Jeantet", "queries": ["Jeantet"], "patterns": ["jeantet"], "exclude": []},
+    {"name": "CMS Francis Lefebvre", "queries": ["CMS Francis Lefebvre"],
+     "patterns": ["cms francis lefebvre"], "exclude": ["editions francis lefebvre"]}]}
+
+
+def _boamp_row(idweb, objet, nature, donnees):
+    return {"idweb": idweb, "objet": objet, "nomacheteur": "TEST Acheteur", "dateparution": "2026-10-01",
+            "nature": nature, "nature_libelle": "Résultat de marché" if nature == "ATTRIBUTION" else "Avis de marché",
+            "url_avis": f"https://www.boamp.fr/pages/avis/?q=idweb:{idweb}", "donnees": json.dumps(donnees), "gestion": "{}"}
+
+
+def test_competitor_watch_detects_and_filters(monkeypatch):
+    rows = [
+        _boamp_row("99-100001", "TEST — Conseil juridique pour une émission obligataire", "ATTRIBUTION",
+                   {"RESULTAT": {"TITULAIRE": {"NOM": "Clifford Chance Europe LLP"}}, "CPV": {"CODE": "79111000"}}),
+        _boamp_row("99-100002", "TEST — Travaux de plomberie", "ATTRIBUTION",
+                   {"RESULTAT": {"TITULAIRE": {"NOM": "SARL Jeantet Plomberie"}}, "CPV": {"CODE": "45330000"}}),
+        _boamp_row("99-100003", "TEST — Abonnement à la documentation juridique", "ATTRIBUTION",
+                   {"RESULTAT": {"TITULAIRE": {"NOM": "Editions Francis Lefebvre"}}, "CPV": {"CODE": "79111000"}}),
+        _boamp_row("99-100004", "TEST — Conseil juridique (avis de marché)", "APPEL_OFFRE",
+                   {"CONTACT": {"NOM": "Clifford Chance"}, "CPV": {"CODE": "79111000"}}),
+    ]
+    monkeypatch.setattr(boamp, "request_json", lambda *a, params=None, **k:
+                        {"total_count": len(rows), "results": [] if params.get("offset", 0) else rows})
+    ted_award = {"publication-number": "999100-2026", "publication-date": "2026-09-15+02:00",
+                 "notice-title": {"fra": ["TEST — Services de conseil juridique en financement de projet"]},
+                 "buyer-name": {"fra": ["TEST Ministère"]}, "buyer-country": ["FRA"],
+                 "classification-cpv": ["79111000"], "notice-type": "can-standard"}
+    monkeypatch.setattr(ted, "request_json", lambda *a, json_body=None, **k:
+                        {"notices": [ted_award] if "Clifford" in json_body["query"] else []})
+    recs, stats = compmod.CompetitorWatch(None, CFG, COMP, lambda m: None).collect("2025-01-01")
+    by = {r["uid"]: r for r in recs}
+    assert by["BOAMP:99-100001"]["competitors"] == ["Clifford Chance"]
+    assert by["BOAMP:99-100001"]["competitor_evidence"]["Clifford Chance"] in ("titulaire", "mentionné")
+    assert "BOAMP:99-100002" not in by          # homonyme hors conseil juridique
+    assert "BOAMP:99-100003" not in by          # éditeur Francis Lefebvre exclu
+    assert "BOAMP:99-100004" not in by          # pas un avis d'attribution
+    assert by["TED:999100-2026"]["competitor_evidence"]["Clifford Chance"] == "mentionné"
+    assert stats["per_firm"] == {"Clifford Chance": 2, "Jeantet": 0, "CMS Francis Lefebvre": 0}
+
+
+def test_tag_existing_award():
+    n = {"type": "award", "title": "Conseil juridique", "description": "Attributaire : CMS Francis Lefebvre Avocats",
+         "cpv": ["79111000"]}
+    assert compmod.tag_notice(n, COMP) and n["competitors"] == ["CMS Francis Lefebvre"]
+    assert not compmod.tag_notice({"type": "call", "title": "Conseil juridique Clifford Chance"}, COMP)

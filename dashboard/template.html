@@ -215,6 +215,16 @@ button.fi{cursor:pointer}
 .link-badge{display:inline-block;font-size:.63rem;padding:.1rem .4rem;border-radius:4px;margin-top:.2rem;cursor:pointer;text-decoration:none;font-weight:600}
 .link-call{background:#e3f2fd;color:#1565c0;border:1px solid #90caf9}
 .link-award{background:#e8f5e9;color:#2e7d32;border:1px solid #a5d6a7}
+/* --- veille concurrentielle --- */
+.cw-info{font-size:.78rem;color:var(--text-2);background:#f5f7fb;border:1px solid var(--border);border-radius:8px;padding:.6rem .8rem;margin:.85rem 0 .6rem}
+.cw-chips{display:flex;gap:.4rem;flex-wrap:wrap;margin-bottom:.75rem}
+.cw-chip{border:1px solid var(--border);background:#fff;border-radius:16px;padding:.3rem .7rem;font-size:.76rem;cursor:pointer;color:var(--text)}
+.cw-chip b{color:var(--pri);margin-left:.3rem}
+.cw-chip.on{background:var(--pri);color:#fff;border-color:var(--pri)}.cw-chip.on b{color:#fff}
+.cw-chip.zero{color:var(--text-3)}
+.cw-firm{display:inline-block;font-size:.72rem;font-weight:700;padding:.12rem .45rem;border-radius:5px;background:#ede7f6;color:#4527a0;margin:.1rem .2rem .1rem 0;white-space:nowrap}
+.ev-tit{display:inline-block;font-size:.68rem;font-weight:700;padding:.1rem .4rem;border-radius:4px;background:var(--ok-bg);color:var(--ok)}
+.ev-men{display:inline-block;font-size:.68rem;font-weight:600;padding:.1rem .4rem;border-radius:4px;background:#f5f5f5;color:#616161}
 </style>
 </head>
 <body>
@@ -240,6 +250,7 @@ button.fi{cursor:pointer}
       <div class="tabs">
         <button class="tab on" data-tab="fr">&#127467;&#127479; France <span class="cnt" id="cntFr">0</span></button>
         <button class="tab" data-tab="eu" style="display:none">&#127466;&#127482; Europe <span class="cnt" id="cntEu">0</span></button>
+        <button class="tab" data-tab="cw">&#127942; Veille concurrentielle <span class="cnt" id="cntCw">0</span></button>
       </div>
       <div class="fil">
         <input type="text" class="fi" id="q" placeholder="&#128270; Rechercher (titre, acheteur, lot, mot-clé, n° d'avis)..." style="min-width:240px">
@@ -285,6 +296,11 @@ button.fi{cursor:pointer}
       </div>
       <div class="pnl on" id="pnl-fr"><div class="tw"><table><thead><tr><th>Date</th><th>Titre / Acheteur</th><th>Type</th><th>Valeur</th><th>Échéance</th><th>Suivi</th><th></th></tr></thead><tbody id="tb-fr"></tbody></table></div></div>
       <div class="pnl" id="pnl-eu"><div class="tw"><table><thead><tr><th>Date</th><th>Titre / Acheteur</th><th>Type</th><th>Valeur</th><th>Échéance</th><th>Suivi</th><th></th></tr></thead><tbody id="tb-eu"></tbody></table></div></div>
+      <div class="pnl" id="pnl-cw">
+        <div class="cw-info" id="cwInfo"></div>
+        <div class="cw-chips" id="cwChips"></div>
+        <div class="tw"><table><thead><tr><th>Date</th><th>Cabinet</th><th>Marché / Acheteur</th><th>Valeur</th><th>Preuve</th><th></th></tr></thead><tbody id="tb-cw"></tbody></table></div>
+      </div>
     </div>
     <div class="sb">
       <div class="alert-panel" id="alertPanel" style="display:none">
@@ -631,7 +647,8 @@ if($("btnTrkExp"))$("btnTrkExp").addEventListener("click",function(){saveFile("s
 if($("trkFile"))$("trkFile").addEventListener("change",function(e){var f=e.target.files[0];if(!f)return;var r=new FileReader();r.onload=function(){try{var o=JSON.parse(r.result);Object.keys(o).forEach(function(k){TRACKING[k]=o[k];});saveTracking();refresh();}catch(err){window.alert("Fichier de suivi illisible.");}};r.readAsText(f);});
 document.querySelectorAll(".tab").forEach(function(b){b.addEventListener("click",function(){curTab=b.getAttribute("data-tab");
   document.querySelectorAll(".tab").forEach(function(x){x.classList.toggle("on",x===b);});
-  $("pnl-fr").classList.toggle("on",curTab==="fr");$("pnl-eu").classList.toggle("on",curTab==="eu");});});
+  $("pnl-fr").classList.toggle("on",curTab==="fr");$("pnl-eu").classList.toggle("on",curTab==="eu");
+  $("pnl-cw").classList.toggle("on",curTab==="cw");document.querySelector(".fil").style.display=curTab==="cw"?"none":"";});});
 $("statsGrid").addEventListener("click",function(e){var c=e.target.closest("[data-quick]");if(!c)return;var k=c.getAttribute("data-quick");quick=(quick===k)?null:k;refresh();});
 $("domainBars").addEventListener("click",function(e){var c=e.target.closest("[data-dom]");if(!c)return;var d=c.getAttribute("data-dom");activeDomain=activeDomain===d?null:d;
   $("domFilterMsg").classList.toggle("on",!!activeDomain);$("domFilterName").textContent=activeDomain||"";buildDomainChart();render();});
@@ -714,6 +731,31 @@ function buildCompetition(){
   }
 }
 
+/* ---------- veille concurrentielle ---------- */
+var cwFirm=null;
+function buildCW(){
+  var W=VEILLE.competitor_watch||{firms:[]},firms=W.firms||[];
+  var rows=DATA.filter(function(n){return(n.competitors||[]).length;});
+  var cnt={};firms.forEach(function(f){cnt[f]=0;});rows.forEach(function(n){n.competitors.forEach(function(c){cnt[c]=(cnt[c]||0)+1;});});
+  $("cntCw").textContent=rows.length;
+  var info;
+  if(!W.last_run)info="Recherche systématique des attributions de marchés publics (BOAMP + TED) au nom des "+firms.length+" cabinets suivis. <b>Elle n'a pas encore tourné</b> : elle s'exécutera à la prochaine collecte automatique et remontera alors 2 ans d'historique.";
+  else info="Recherche systématique des attributions de marchés publics (BOAMP + TED) au nom des "+firms.length+" cabinets suivis"+(W.since?", publiées depuis le <b>"+fmtDate(W.since)+"</b>":"")+". Dernière recherche : <b>"+fmtDT(W.last_run)+"</b>"+(W.status==="failed"?" — <span style=\"color:var(--urg)\">échec ("+esc((W.errors||[])[0]||"")+")</span>":W.status==="partial"?" — partielle":"")+".<br><span class=\"small\">« Titulaire » : le cabinet figure parmi les attributaires de l'avis. « Mentionné » : son nom apparaît dans l'avis d'attribution (à vérifier sur l'avis officiel).</span>";
+  $("cwInfo").innerHTML=info;
+  $("cwChips").innerHTML='<button class="cw-chip'+(cwFirm?'':' on')+'" data-cw="">Tous<b>'+rows.length+'</b></button>'+
+    firms.map(function(f){return'<button class="cw-chip'+(cwFirm===f?' on':'')+(cnt[f]?'':' zero')+'" data-cw="'+esc(f)+'">'+esc(f)+'<b>'+(cnt[f]||0)+'</b></button>';}).join("");
+  var list=rows.filter(function(n){return!cwFirm||n.competitors.indexOf(cwFirm)!==-1;}).sort(function(a,b){return(b.pub||"").localeCompare(a.pub||"");});
+  $("tb-cw").innerHTML=list.length?list.map(function(n){var ev=n.competitor_evidence||{};
+    return'<tr class="nr"><td class="cd">'+esc(fmtDate(n.pub))+'</td>'+
+      '<td>'+n.competitors.map(function(c){return'<span class="cw-firm">'+esc(c)+'</span>';}).join("")+'</td>'+
+      '<td class="ct"><a href="'+esc(n.url)+'" target="_blank" rel="noopener">'+esc(String(n.title).slice(0,180))+'</a><div class="bn">'+esc(n.buyer||"")+'</div></td>'+
+      '<td class="cv">'+fmtVal(n.value)+'</td>'+
+      '<td>'+n.competitors.map(function(c){return ev[c]==="titulaire"?'<span class="ev-tit">Titulaire</span>':'<span class="ev-men">Mentionné</span>';}).join(" ")+'</td>'+
+      '<td><a href="'+esc(n.url)+'" target="_blank" rel="noopener" class="bv">Voir ↗</a></td></tr>';}).join("")
+    :'<tr><td colspan="6" class="empty">'+(W.last_run?"Aucune attribution trouvée pour ce cabinet sur la période.":"Les résultats apparaîtront après la prochaine collecte automatique.")+'</td></tr>';
+}
+$("cwChips").addEventListener("click",function(e){var b=e.target.closest("[data-cw]");if(!b)return;var f=b.getAttribute("data-cw");cwFirm=f||null;buildCW();});
+buildCW();
 buildBanners();buildSourceStatus();buildKWSidebar();buildDomainChart();buildCountries();buildCpv();buildStats();buildAlertPanel();buildCompetition();checkAlertNew();render();
 })();
 </script>
