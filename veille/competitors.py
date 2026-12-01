@@ -40,16 +40,17 @@ def firm_in_text(firm, text):
     return bool(find_keywords(_clean(text, firm), firm["patterns"]))
 
 
-LEGAL_CONTEXT = ["juridique", "juridiques", "avocat", "avocats", "aarpi", "selarl", "selas", "law firm", "legal",
-                 "conseil", "conseils", "rechtsanwalt", "rechtsberatung", "abogados", "avvocati"]
+LEGAL_CONTEXT = ["juridique", "juridiques", "avocat", "avocats", "aarpi", "law firm", "legal", "law",
+                 "rechtsanwalt", "rechtsberatung", "abogados", "avvocati", "pravni", "prawnego", "pravnich"]
 
 
 def legal_context(rec, raw_text=""):
-    """Le marché doit relever du conseil / du droit (évite les homonymes : entreprise de travaux, éditeur…)."""
+    """Le marché doit relever du droit (évite les homonymes : entreprise de nettoyage, éditeur…).
+    Vérifié sur le CPV (791…, 7941…, 6617…) ou sur le TITRE de l'avis — pas sur le texte administratif,
+    où des mots comme « conseil » ou « tribunal » apparaissent dans tous les avis."""
     if any(str(c).startswith(("791", "7941", "6617")) for c in (rec.get("cpv") or [])):
         return True
-    body = " ".join(str(x) for x in (rec.get("title"), rec.get("description"), rec.get("lots"), raw_text) if x)
-    return bool(find_keywords(normalize(body), LEGAL_CONTEXT))
+    return bool(find_keywords(normalize(rec.get("title")), LEGAL_CONTEXT))
 
 
 def evidence_for(firm, rec, raw_text=""):
@@ -70,6 +71,10 @@ def tag_notice(n, comp_cfg):
     if n.get("type") != "award":
         return False
     changed = False
+    if n.get("competitors") and not legal_context(n):  # marquage antérieur devenu invalide (homonyme)
+        n.pop("competitors", None)
+        n.pop("competitor_evidence", None)
+        return True
     for firm in comp_cfg.get("firms", []):
         ev = evidence_for(firm, n)
         if not ev:

@@ -300,3 +300,10 @@ def test_tag_existing_award():
          "cpv": ["79111000"]}
     assert compmod.tag_notice(n, COMP) and n["competitors"] == ["CMS Francis Lefebvre"]
     assert not compmod.tag_notice({"type": "call", "title": "Conseil juridique Clifford Chance"}, COMP)
+
+
+def test_homonym_in_non_legal_award_is_removed():
+    n = {"type": "award", "title": "Nettoyage des locaux et de la vitrerie", "cpv": ["90910000"],
+         "description": "Conseil d'administration ... Tribunal administratif ... JEANTET SARL",
+         "competitors": ["Jeantet"], "competitor_evidence": {"Jeantet": "mentionné"}}
+    assert compmod.tag_notice(n, COMP) and "competitors" not in n

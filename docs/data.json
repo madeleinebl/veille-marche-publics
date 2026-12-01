@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T13:15:11+00:00",
+ "generated_at": "2026-12-01T13:16:14+00:00",
  "data_mode": "live",
  "last_run": {
   "run_id": "2026-12-01T13:13:21.950+00:00",
@@ -25781,7 +25781,7 @@
     }
    ],
    "first_seen": "2026-11-19T11:00:31.599+00:00",
-   "last_seen": "2026-12-01T13:13:21.950+00:00",
+   "last_seen": "2026-12-01T13:16:01.515+00:00",
    "last_changed": "2026-11-20T10:15:58.451+00:00",
    "score": 65,
    "priority": "high",
@@ -66062,7 +66062,7 @@
     }
    ],
    "first_seen": "2026-11-19T11:00:31.599+00:00",
-   "last_seen": "2026-12-01T13:13:21.950+00:00",
+   "last_seen": "2026-12-01T13:16:01.515+00:00",
    "last_changed": "2026-11-19T11:00:31.599+00:00",
    "score": 35,
    "priority": "low",
@@ -66131,7 +66131,7 @@
     }
    ],
    "first_seen": "2026-11-19T11:00:31.599+00:00",
-   "last_seen": "2026-12-01T13:13:21.950+00:00",
+   "last_seen": "2026-12-01T13:16:01.515+00:00",
    "last_changed": "2026-11-19T11:00:31.599+00:00",
    "score": 30,
    "priority": "low",
@@ -66260,7 +66260,7 @@
     }
    ],
    "first_seen": "2026-11-19T11:00:31.599+00:00",
-   "last_seen": "2026-12-01T13:13:21.950+00:00",
+   "last_seen": "2026-12-01T13:16:01.515+00:00",
    "last_changed": "2026-11-19T11:00:31.599+00:00",
    "score": 10,
    "priority": "low",
@@ -66317,7 +66317,7 @@
     }
    ],
    "first_seen": "2026-11-19T11:00:31.599+00:00",
-   "last_seen": "2026-12-01T13:13:21.950+00:00",
+   "last_seen": "2026-12-01T13:16:01.515+00:00",
    "last_changed": "2026-11-19T11:00:31.599+00:00",
    "score": 30,
    "priority": "low",
@@ -66377,7 +66377,7 @@
     }
    ],
    "first_seen": "2026-11-19T11:00:31.599+00:00",
-   "last_seen": "2026-12-01T13:13:21.950+00:00",
+   "last_seen": "2026-12-01T13:16:01.515+00:00",
    "last_changed": "2026-11-19T11:00:31.599+00:00",
    "score": 30,
    "priority": "low",
@@ -66707,7 +66707,7 @@
     }
    ],
    "first_seen": "2026-11-19T11:00:31.599+00:00",
-   "last_seen": "2026-12-01T13:13:21.950+00:00",
+   "last_seen": "2026-12-01T13:16:01.515+00:00",
    "last_changed": "2026-11-19T11:00:31.599+00:00",
    "score": 25,
    "priority": "low",
@@ -66760,7 +66760,7 @@
    ],
    "award_published": "2026-10-14",
    "first_seen": "2026-11-19T11:00:31.599+00:00",
-   "last_seen": "2026-12-01T13:13:21.950+00:00",
+   "last_seen": "2026-12-01T13:16:01.515+00:00",
    "last_changed": "2026-11-19T11:00:31.599+00:00",
    "score": 34,
    "priority": "low",
@@ -66826,7 +66826,7 @@
     }
    ],
    "first_seen": "2026-11-19T11:00:31.599+00:00",
-   "last_seen": "2026-12-01T13:13:21.950+00:00",
+   "last_seen": "2026-12-01T13:16:01.515+00:00",
    "last_changed": "2026-11-19T11:00:31.599+00:00",
    "score": 25,
    "priority": "low",
@@ -66876,7 +66876,7 @@
     }
    ],
    "first_seen": "2026-11-19T11:00:31.599+00:00",
-   "last_seen": "2026-12-01T13:13:21.950+00:00",
+   "last_seen": "2026-12-01T13:16:01.515+00:00",
    "last_changed": "2026-11-19T11:00:31.599+00:00",
    "score": 30,
    "priority": "low",
@@ -66937,7 +66937,7 @@
     }
    ],
    "first_seen": "2026-11-19T11:00:31.599+00:00",
-   "last_seen": "2026-12-01T13:13:21.950+00:00",
+   "last_seen": "2026-12-01T13:16:01.515+00:00",
    "last_changed": "2026-11-19T11:00:31.599+00:00",
    "score": 30,
    "priority": "low",
@@ -66998,7 +66998,7 @@
     }
    ],
    "first_seen": "2026-11-19T11:00:31.599+00:00",
-   "last_seen": "2026-12-01T13:13:21.950+00:00",
+   "last_seen": "2026-12-01T13:16:01.515+00:00",
    "last_changed": "2026-11-19T11:00:31.599+00:00",
    "score": 30,
    "priority": "low",
@@ -67058,7 +67058,7 @@
     }
    ],
    "first_seen": "2026-11-19T11:00:31.599+00:00",
-   "last_seen": "2026-12-01T13:13:21.950+00:00",
+   "last_seen": "2026-12-01T13:16:01.515+00:00",
    "last_changed": "2026-11-19T11:00:31.599+00:00",
    "score": 20,
    "priority": "low",
@@ -67217,7 +67217,7 @@
     }
    ],
    "first_seen": "2026-11-19T11:00:31.599+00:00",
-   "last_seen": "2026-12-01T13:13:21.950+00:00",
+   "last_seen": "2026-12-01T13:16:01.515+00:00",
    "last_changed": "2026-11-19T11:00:31.599+00:00",
    "score": 25,
    "priority": "low",
@@ -67266,7 +67266,7 @@
     }
    ],
    "first_seen": "2026-11-19T11:00:31.599+00:00",
-   "last_seen": "2026-12-01T13:13:21.950+00:00",
+   "last_seen": "2026-12-01T13:16:01.515+00:00",
    "last_changed": "2026-11-19T11:00:31.599+00:00",
    "score": 39,
    "priority": "medium",
@@ -67333,7 +67333,7 @@
     }
    ],
    "first_seen": "2026-11-19T11:00:31.599+00:00",
-   "last_seen": "2026-12-01T13:13:21.950+00:00",
+   "last_seen": "2026-12-01T13:16:01.515+00:00",
    "last_changed": "2026-11-19T11:00:31.599+00:00",
    "score": 47,
    "priority": "medium",
@@ -67431,12 +67431,6 @@
    "matched_queries": [
     "concurrent : Jeantet"
    ],
-   "competitors": [
-    "Jeantet"
-   ],
-   "competitor_evidence": {
-    "Jeantet": "mentionné"
-   },
    "lot_count": 26,
    "description": "LOT 1 - Agence de Bourg-en-Bresse (siège et service social) LOT 2 - Agence d'Oyonnax LOT 3 - Agence de Bellegarde LOT 4 - Agence de Belley LOT 5 - Agence de Jassans-Riottier LOT 6 - Agence de Saint-Maurice-de-Beynost LOT 7 - Agence d'Ambérieu-en-Bugey Tribunal Judiciaire de Bourg-en-Bresse DERICHEBOURG FACILITY DESPS LA PYRENEENNE DE NETTOYAGE LA PROFESSIONNELLE DU NETTOYAGE SOCIETE DE MANAGEMENT PROPRETE 88f7e15b-2dd5-4859-9fed-a21aadbc5175 PPP26N-12/6014/S2-2025 Nettoyage des locaux et de la vitrerie des sites de la CPAM de l'Ain Le présent marché concerne l'exécution de prestations de nettoyage des locaux et de la vitrerie des différents sites de la CPAM de l'Ain."
   },
@@ -67469,7 +67463,7 @@
     }
    ],
    "first_seen": "2026-11-19T11:00:31.599+00:00",
-   "last_seen": "2026-12-01T13:13:21.950+00:00",
+   "last_seen": "2026-12-01T13:16:01.515+00:00",
    "last_changed": "2026-11-19T11:00:31.599+00:00",
    "score": 30,
    "priority": "low",
@@ -67530,7 +67524,7 @@
     }
    ],
    "first_seen": "2026-11-19T11:00:31.599+00:00",
-   "last_seen": "2026-12-01T13:13:21.950+00:00",
+   "last_seen": "2026-12-01T13:16:01.515+00:00",
    "last_changed": "2026-11-19T11:00:31.599+00:00",
    "score": 30,
    "priority": "low",
@@ -67592,7 +67586,7 @@
     }
    ],
    "first_seen": "2026-11-19T11:00:31.599+00:00",
-   "last_seen": "2026-12-01T13:13:21.950+00:00",
+   "last_seen": "2026-12-01T13:16:01.515+00:00",
    "last_changed": "2026-11-19T11:00:31.599+00:00",
    "score": 42,
    "priority": "medium",
@@ -67659,7 +67653,7 @@
     }
    ],
    "first_seen": "2026-11-19T11:00:31.599+00:00",
-   "last_seen": "2026-12-01T13:13:21.950+00:00",
+   "last_seen": "2026-12-01T13:16:01.515+00:00",
    "last_changed": "2026-11-19T11:00:31.599+00:00",
    "score": 34,
    "priority": "low",
@@ -67720,7 +67714,7 @@
     }
    ],
    "first_seen": "2026-11-19T11:00:31.599+00:00",
-   "last_seen": "2026-12-01T13:13:21.950+00:00",
+   "last_seen": "2026-12-01T13:16:01.515+00:00",
    "last_changed": "2026-11-19T11:00:31.599+00:00",
    "score": 30,
    "priority": "low",
@@ -67781,7 +67775,7 @@
     }
    ],
    "first_seen": "2026-11-19T11:00:31.599+00:00",
-   "last_seen": "2026-12-01T13:13:21.950+00:00",
+   "last_seen": "2026-12-01T13:16:01.515+00:00",
    "last_changed": "2026-11-19T11:00:31.599+00:00",
    "score": 30,
    "priority": "low",
