@@ -1,7 +1,8 @@
 {
   "_comment": "Veille concurrentielle : cabinets dont on recherche systématiquement les attributions de marchés publics (BOAMP + TED). 'queries' = textes recherchés sur les sources ; 'patterns' = formes du nom à retrouver dans l'avis pour confirmer (accents et majuscules ignorés) ; 'exclude' = expressions à ignorer (homonymes).",
   "enabled": true,
-  "lookback_days_first_run": 730,
+  "history_start": "2023-01-01",
+  "_history_note": "Date de départ de l'historique : si elle est avancée, la collecte suivante refait la recherche depuis cette date.",
   "firms": [
     {"name": "Jeantet", "queries": ["Jeantet"], "patterns": ["jeantet"], "exclude": []},
     {"name": "Gide", "queries": ["Gide Loyrette Nouel", "Gide Loyrette"], "patterns": ["gide loyrette", "gide loyrette nouel"], "exclude": []},

@@ -739,7 +739,7 @@ function buildCW(){
   var cnt={};firms.forEach(function(f){cnt[f]=0;});rows.forEach(function(n){n.competitors.forEach(function(c){cnt[c]=(cnt[c]||0)+1;});});
   $("cntCw").textContent=rows.length;
   var info;
-  if(!W.last_run)info="Recherche systématique des attributions de marchés publics (BOAMP + TED) au nom des "+firms.length+" cabinets suivis. <b>Elle n'a pas encore tourné</b> : elle s'exécutera à la prochaine collecte automatique et remontera alors 2 ans d'historique.";
+  if(!W.last_run)info="Recherche systématique des attributions de marchés publics (BOAMP + TED) au nom des "+firms.length+" cabinets suivis. <b>Elle n'a pas encore tourné</b> : elle s'exécutera à la prochaine collecte automatique.";
   else info="Recherche systématique des attributions de marchés publics (BOAMP + TED) au nom des "+firms.length+" cabinets suivis"+(W.since?", publiées depuis le <b>"+fmtDate(W.since)+"</b>":"")+". Dernière recherche : <b>"+fmtDT(W.last_run)+"</b>"+(W.status==="failed"?" — <span style=\"color:var(--urg)\">échec ("+esc((W.errors||[])[0]||"")+")</span>":W.status==="partial"?" — partielle":"")+".<br><span class=\"small\">« Titulaire » : le cabinet figure parmi les attributaires de l'avis. « Mentionné » : son nom apparaît dans l'avis d'attribution (à vérifier sur l'avis officiel).</span>";
   $("cwInfo").innerHTML=info;
   $("cwChips").innerHTML='<button class="cw-chip'+(cwFirm?'':' on')+'" data-cw="">Tous<b>'+rows.length+'</b></button>'+

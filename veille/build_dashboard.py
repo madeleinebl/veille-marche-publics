@@ -30,7 +30,9 @@ def _competitor_watch(runs):
     from .competitors import load_competitors
     comp = load_competitors()
     last = next((r for r in reversed(runs) if r.get("sources", {}).get("Veille concurrentielle")), None)
-    first_ok = next((r for r in runs if r.get("sources", {}).get("Veille concurrentielle", {}).get("status") in ("ok", "partial")), None)
+    oks = [r["sources"]["Veille concurrentielle"].get("since") for r in runs
+           if r.get("sources", {}).get("Veille concurrentielle", {}).get("status") in ("ok", "partial")]
+    first_ok = {"sources": {"Veille concurrentielle": {"since": min(x for x in oks if x)}}} if any(oks) else None
     info = last["sources"]["Veille concurrentielle"] if last else None
     return {"firms": [f["name"] for f in comp.get("firms", [])],
             "last_run": last["run_id"] if last else None,

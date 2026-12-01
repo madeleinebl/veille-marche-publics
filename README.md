@@ -147,7 +147,7 @@ Pour retirer un avis manuel, supprimez son bloc.
 L'onglet **🏆 Veille concurrentielle** recense les **attributions de marchés publics** remportées par les cabinets suivis :
 Jeantet, Gide, August Debouzy, Bredin Prat, Darrois Villey Maillot Brochier, Clifford Chance, Freshfields et CMS Francis Lefebvre.
 
-- À chaque collecte, le nom de chaque cabinet est recherché sur le **BOAMP** (dans les données détaillées des avis) et sur **TED** (texte intégral). La première recherche remonte **2 ans** en arrière, les suivantes les 10 derniers jours.
+- À chaque collecte, le nom de chaque cabinet est recherché sur le **BOAMP** (dans les données détaillées des avis) et sur **TED** (texte intégral). L'historique part du **1er janvier 2023** (réglable : `history_start` dans `config/competitors.json`) ; les recherches suivantes couvrent les 10 derniers jours.
 - Seuls les **avis d'attribution** sont retenus, et uniquement pour des marchés de conseil ou de droit, ce qui écarte les homonymes (une entreprise de travaux « Jeantet », les Éditions Francis Lefebvre…).
 - **Titulaire** : le cabinet figure parmi les attributaires de l'avis. **Mentionné** : son nom apparaît dans l'avis d'attribution, à vérifier sur l'avis officiel (lien « Voir »).
 - Ajouter ou retirer un cabinet : fichier `config/competitors.json` (nom, textes recherchés, formes du nom, homonymes à exclure).

@@ -115,10 +115,18 @@ def main(argv=None):
     comp_cfg = load_competitors()
     if comp_cfg.get("enabled") and comp_cfg.get("firms") and not args.offline and (not wanted or "CONCURRENCE" in wanted):
         t0 = time.time()
-        done_before = any(r.get("sources", {}).get("Veille concurrentielle", {}).get("status") in ("ok", "partial")
-                          for r in runs)
-        c_look = args.lookback or (lookback if done_before else max(lookback, comp_cfg.get("lookback_days_first_run", 730)))
-        c_since = (date.today() - timedelta(days=c_look)).isoformat()
+        hist = comp_cfg.get("history_start")
+        if not hist:  # ancien format : nombre de jours
+            hist = (date.today() - timedelta(days=comp_cfg.get("lookback_days_first_run", 730))).isoformat()
+        # historique déjà couvert si une recherche réussie est partie de cette date (ou plus tôt)
+        covered = any(r.get("sources", {}).get("Veille concurrentielle", {}).get("status") in ("ok", "partial")
+                      and (r["sources"]["Veille concurrentielle"].get("since") or "9999") <= hist for r in runs)
+        if args.lookback:
+            c_since = (date.today() - timedelta(days=args.lookback)).isoformat()
+        elif covered:
+            c_since = (date.today() - timedelta(days=lookback)).isoformat()
+        else:
+            c_since = hist
         info = {"status": "ok", "since": c_since, "records": 0, "new": 0, "per_firm": {}, "errors": []}
         try:
             recs, stats = CompetitorWatch(session, cfg, comp_cfg, log).collect(c_since)
