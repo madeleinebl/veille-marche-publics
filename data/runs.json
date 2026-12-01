@@ -1777,5 +1777,85 @@
   "status": "ok",
   "finished_at": "2026-12-01T13:39:39.696+00:00",
   "duration_s": 59.1
+ },
+ {
+  "run_id": "2026-12-01T14:36:18.325+00:00",
+  "started_at": "2026-12-01T14:36:18.325+00:00",
+  "mode": "collect",
+  "since": "2026-11-21",
+  "lookback_days": 10,
+  "sources": {
+   "BOAMP": {
+    "status": "ok",
+    "records": 42,
+    "kept": 20,
+    "new": 0,
+    "updated": 0,
+    "merged": 0,
+    "corrigenda": 0,
+    "filtered_low_score": 22,
+    "errors": [],
+    "queries": 16,
+    "raw_rows": 60,
+    "duration_s": 8.2
+   },
+   "TED": {
+    "status": "ok",
+    "records": 66,
+    "kept": 47,
+    "new": 0,
+    "updated": 0,
+    "merged": 0,
+    "corrigenda": 0,
+    "filtered_low_score": 19,
+    "errors": [],
+    "queries": 12,
+    "raw_rows": 134,
+    "duration_s": 20.0
+   },
+   "Veille concurrentielle": {
+    "status": "ok",
+    "since": "2026-11-21",
+    "records": 1,
+    "new": 0,
+    "per_firm": {
+     "Jeantet": 0,
+     "Gide": 0,
+     "August Debouzy": 0,
+     "Bredin Prat": 0,
+     "Darrois Villey Maillot Brochier": 0,
+     "Clifford Chance": 0,
+     "Freshfields": 0,
+     "BDGS Associés": 0,
+     "CMS Francis Lefebvre": 1
+    },
+    "errors": [],
+    "history_firms": [],
+    "history_keys": [
+     "August Debouzy|August Debouzy|Debouzy",
+     "BDGS Associés|BDGS Associes|BDGS Associés",
+     "Bredin Prat|Bredin Prat",
+     "CMS Francis Lefebvre|CMS Francis Lefebvre",
+     "Clifford Chance|Clifford Chance",
+     "Darrois Villey Maillot Brochier|Darrois|Darrois Villey",
+     "Freshfields|Freshfields",
+     "Gide|Gide Loyrette|Gide Loyrette Nouel",
+     "Jeantet|Jeantet"
+    ],
+    "duration_s": 12.5
+   },
+   "Saisie manuelle": {
+    "status": "ok",
+    "records": 22
+   }
+  },
+  "totals": {
+   "notices": 1148,
+   "new": 0,
+   "high": 8
+  },
+  "status": "ok",
+  "finished_at": "2026-12-01T14:37:17.664+00:00",
+  "duration_s": 59.3
  }
 ]
