@@ -15,6 +15,9 @@ def _text_of(n):
     return normalize(" ".join(p for p in parts if p))
 
 
+FRENCH_LAW_KW = ["droit francais", "french law", "loi francaise", "droit public francais", "droit prive francais"]
+
+
 def score_notice(n, cfg, cpv_legal, cpv_advisory):
     """Calcule score, priorité, domaines, mots-clés et explication. Ne modifie que les champs de scoring."""
     text = _text_of(n)
@@ -96,7 +99,11 @@ def score_notice(n, cfg, cpv_legal, cpv_advisory):
 
     score = max(0, round(sum(b["points"] for b in breakdown)))
     th = cfg["thresholds"]
-    if score >= th["high"] and has_legal:
+    # Haute pertinence réservée aux missions en droit français :
+    # acheteur français, ou droit français expressément mentionné dans l'avis.
+    fl_kw = bool(find_keywords(text, FRENCH_LAW_KW))
+    french_law = (n.get("country") or "").upper() == "FRA" or fl_kw
+    if score >= th["high"] and has_legal and french_law:
         prio = "high"
     elif score >= th["medium"]:
         prio = "medium"
@@ -110,7 +117,7 @@ def score_notice(n, cfg, cpv_legal, cpv_advisory):
     matched = [m for m in matched if not any(m != o and len(canon(m)) < len(canon(o)) and
                                                f" {canon(m)} " in f" {canon(o)} " for o in matched)]
 
-    why = _explain(has_legal, practices, bh, lk, cpv_hits_legal or cpv_hits_adv, neg, n)
+    why = _explain(has_legal, practices, bh, lk, cpv_hits_legal or cpv_hits_adv, neg, n, fl_kw)
     return {
         "score": score,
         "priority": prio,
@@ -119,10 +126,11 @@ def score_notice(n, cfg, cpv_legal, cpv_advisory):
         "why": why,
         "breakdown": breakdown,
         "has_legal_signal": has_legal,
+        "french_law": french_law,
     }
 
 
-def _explain(has_legal, practices, buyers, legal_kw, cpvs, neg, n):
+def _explain(has_legal, practices, buyers, legal_kw, cpvs, neg, n, fl_kw=False):
     bits = []
     if has_legal:
         src = []
@@ -141,4 +149,6 @@ def _explain(has_legal, practices, buyers, legal_kw, cpvs, neg, n):
         bits.append("pénalisé : " + ", ".join(neg))
     if n.get("type") == "award":
         bits.append("avis d'attribution (veille concurrentielle)")
+    if (n.get("country") or "").upper() not in ("FRA", "") and not fl_kw:
+        bits.append("droit étranger (acheteur hors de France) : priorité plafonnée à moyenne")
     return " · ".join(bits) + "."

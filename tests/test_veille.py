@@ -37,7 +37,7 @@ def test_keywords_whole_words_and_accents():
 
 # ---------------- scoring ----------------
 def test_scoring_target_is_high_and_explained():
-    n = {"title": "Conseil juridique pour la mise en place de garanties rehaussées", "buyer": "Bpifrance Assurance Export",
+    n = {"title": "Conseil juridique pour la mise en place de garanties rehaussées", "buyer": "Bpifrance Assurance Export", "country": "FRA",
          "description": "financements structurés, assurance-crédit", "cpv": ["79111000"], "value": 600012, "type": "call"}
     s = score(n)
     assert s["priority"] == "high"
@@ -236,3 +236,13 @@ def test_ted_field_fallback(monkeypatch):
     col = ted.TedCollector(None, CFG, lambda m: None)
     _, stats = col.collect("2026-11-01")
     assert stats["field_set"] == 1 and not stats["query_errors"]
+
+
+def test_high_priority_requires_french_law():
+    base = {"title": "Conseil juridique pour la mise en place de garanties rehaussées et financements structurés",
+            "buyer": "Bpifrance", "cpv": ["79111000"], "value": 600012, "type": "call"}
+    assert score({**base, "country": "FRA"})["priority"] == "high"
+    foreign = score({**base, "country": "DEU"})
+    assert foreign["priority"] == "medium" and foreign["french_law"] is False and "droit étranger" in foreign["why"]
+    explicit = score({**base, "country": "BEL", "description": "Conseil en droit français des sûretés"})
+    assert explicit["priority"] == "high" and explicit["french_law"] is True
