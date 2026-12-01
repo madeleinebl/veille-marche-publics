@@ -118,34 +118,44 @@ def main(argv=None):
         hist = comp_cfg.get("history_start")
         if not hist:  # ancien format : nombre de jours
             hist = (date.today() - timedelta(days=comp_cfg.get("lookback_days_first_run", 730))).isoformat()
-        # historique déjà couvert si une recherche réussie est partie de cette date (ou plus tôt)
-        covered = any(r.get("sources", {}).get("Veille concurrentielle", {}).get("status") in ("ok", "partial")
-                      and (r["sources"]["Veille concurrentielle"].get("since") or "9999") <= hist for r in runs)
+        # cabinets dont l'historique est déjà couvert : recherche réussie partie de cette date (ou plus tôt)
+        covered = set()
+        for r in runs:
+            v = r.get("sources", {}).get("Veille concurrentielle", {})
+            if v.get("status") in ("ok", "partial") and (v.get("since") or "9999") <= hist:
+                covered |= set((v.get("per_firm") or {}).keys())
+        recent = (date.today() - timedelta(days=args.lookback or lookback)).isoformat()
+        all_firms = comp_cfg["firms"]
         if args.lookback:
-            c_since = (date.today() - timedelta(days=args.lookback)).isoformat()
-        elif covered:
-            c_since = (date.today() - timedelta(days=lookback)).isoformat()
+            groups = [(recent, all_firms)]
         else:
-            c_since = hist
-        info = {"status": "ok", "since": c_since, "records": 0, "new": 0, "per_firm": {}, "errors": []}
+            groups = [(hist, [f for f in all_firms if f["name"] not in covered]),
+                      (recent, [f for f in all_firms if f["name"] in covered])]
+        groups = [(d, fs) for d, fs in groups if fs]
+        c_since = min(d for d, _ in groups)
+        info = {"status": "ok", "since": c_since, "records": 0, "new": 0, "per_firm": {}, "errors": [],
+                "history_firms": [f["name"] for d, fs in groups if d == hist for f in fs]}
         try:
-            recs, stats = CompetitorWatch(session, cfg, comp_cfg, log).collect(c_since)
-            info["records"], info["per_firm"] = len(recs), stats["per_firm"]
-            if stats["errors"]:
-                info["status"], info["errors"] = "partial", stats["errors"][:10]
-            for rec in recs:
-                res = store.upsert(rec, run_id)  # conservé même sous le seuil de pertinence
-                n = store.by_id.get(store.uid_index.get(rec["uid"]))
-                if n is not None:
-                    for c in rec["competitors"]:
-                        if c not in n.setdefault("competitors", []):
-                            n["competitors"].append(c)
-                    ev = n.setdefault("competitor_evidence", {})
-                    for c, e in rec["competitor_evidence"].items():
-                        if ev.get(c) != "titulaire":
-                            ev[c] = e
-                if res in ("new", "corr_new"):
-                    info["new"] += 1
+            for g_since, g_firms in groups:
+                recs, stats = CompetitorWatch(session, cfg, dict(comp_cfg, firms=g_firms), log).collect(g_since)
+                info["records"] += len(recs)
+                info["per_firm"].update(stats["per_firm"])
+                if stats["errors"]:
+                    info["status"] = "partial"
+                    info["errors"] = (info["errors"] + stats["errors"])[:10]
+                for rec in recs:
+                    res = store.upsert(rec, run_id)  # conservé même sous le seuil de pertinence
+                    n = store.by_id.get(store.uid_index.get(rec["uid"]))
+                    if n is not None:
+                        for c in rec["competitors"]:
+                            if c not in n.setdefault("competitors", []):
+                                n["competitors"].append(c)
+                        ev = n.setdefault("competitor_evidence", {})
+                        for c, e in rec["competitor_evidence"].items():
+                            if ev.get(c) != "titulaire":
+                                ev[c] = e
+                    if res in ("new", "corr_new"):
+                        info["new"] += 1
         except SourceError as e:
             info["status"] = "failed"
             info["errors"].append(str(e))
