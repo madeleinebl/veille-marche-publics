@@ -12,7 +12,7 @@ DASH_FIELDS = ["id", "origin", "src", "url", "title", "buyer", "country", "pub",
                "cpv", "value", "lots", "family", "procedure_label", "sources", "corrigenda", "last_corrigendum",
                "award_published", "first_seen", "last_seen", "last_changed", "score", "priority", "practices",
                "matched", "why", "breakdown", "has_legal_signal", "manual_note", "matched_queries",
-               "dce_url", "dce_kind", "winners", "competitors", "competitor_evidence", "criteria", "lot_count", "related_call", "related_award"]
+               "dce_url", "dce_kind", "fiche", "winners", "competitors", "competitor_evidence", "criteria", "lot_count", "related_call", "related_award"]
 
 SOURCES_INFO = {
     "BOAMP": {"label": "BOAMP — Open Data DILA", "official": True,
@@ -50,6 +50,10 @@ def _payload(notices, runs, cfg, scfg):
     slim = []
     for n in notices:
         d = {k: n.get(k) for k in DASH_FIELDS if n.get(k) not in (None, [], "")}
+        if n.get("dce_url"):
+            from .fiche import is_deep_link, platform_name
+            d["dce_deep"] = is_deep_link(n["dce_url"])
+            d["dce_platform"] = platform_name(n["dce_url"])
         if n.get("description"):
             d["description"] = n["description"][:700]
         if n.get("changes"):

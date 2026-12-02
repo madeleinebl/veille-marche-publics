@@ -7,6 +7,7 @@ Pagination : paginationMode=ITERATION + iterationNextToken.
 from datetime import datetime, timezone
 
 from .enrich import extract_winners_from_ted
+from . import fiche as _fiche
 from .http import SourceError, request_json
 
 DOC_FIELDS = ["document-url-lot", "submission-url-lot"]  # adresse des documents de marché (BT-15) / de dépôt (BT-18)
@@ -20,6 +21,9 @@ FIELD_SETS = [
     ["publication-number", "publication-date", "notice-title", "buyer-name", "buyer-country"],
 ]
 FIELD_SETS.insert(0, FIELD_SETS[0] + DOC_FIELDS)
+# conditions de participation, référence de l'acheteur, procédure (fiche « conditions pour postuler »)
+FICHE_FIELDS = ["selection-criterion-description-lot", "internal-identifier-proc", "internal-identifier-lot", "procedure-type"]
+FIELD_SETS.insert(0, FIELD_SETS[0] + FICHE_FIELDS)
 LANG_PREF = ["fra", "FRA", "fr", "eng", "ENG", "en"]
 
 
@@ -122,6 +126,7 @@ def parse_notice(n, fetched_at):
         "description": pick(n.get("description-proc"))[:3000],
         "lots": (lots_t + (" — " + lots_d if lots_d and lots_d != lots_t else ""))[:2000] or None,
         "procedure_id": proc[0].lower() if proc else None,
+        "fiche": _fiche.from_ted(n),
         "dce_url": doc_url,
         "dce_kind": doc_kind,
         "uuids": [p.lower() for p in proc],

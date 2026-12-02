@@ -124,7 +124,7 @@ class Store:
             "description": rec.get("description") or "", "lots": rec.get("lots"),
             "procedure_id": rec.get("procedure_id"), "uuids": sorted(set(rec.get("uuids") or [])),
             "family": rec.get("family"), "procedure_label": rec.get("procedure_label"),
-            "dce_url": rec.get("dce_url"), "dce_kind": rec.get("dce_kind"),
+            "dce_url": rec.get("dce_url"), "dce_kind": rec.get("dce_kind"), "fiche": rec.get("fiche") or {},
             "sources": [self._src(rec)], "corrigenda": [],
             "first_seen": run_id, "last_seen": run_id, "last_changed": run_id, "changes": [],
             "matched_queries": rec.get("matched_queries", []),
@@ -140,6 +140,13 @@ class Store:
         for f in ("value", "lots", "description", "procedure_id", "family", "procedure_label"):
             if not n.get(f) and rec.get(f):
                 n[f] = rec[f]
+        # fiche « conditions pour postuler » : on complète sans écraser ; la date limite suit l'avis le plus récent
+        if rec.get("fiche"):
+            from .fiche import merge
+            dl = rec["fiche"].get("date_limite")
+            n["fiche"] = merge(n.get("fiche") or {}, rec["fiche"])
+            if dl and rec.get("type") in ("call", "corr"):
+                n["fiche"]["date_limite"] = dl
         # lien vers le dossier de consultation : on garde le plus précis (documents > profil > dépôt)
         rank = {"documents": 3, "profil": 2, "depot": 1}
         def _spec(u):  # adresse pointant vers une consultation précise > page d'accueil d'une plateforme

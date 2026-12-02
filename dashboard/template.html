@@ -220,8 +220,18 @@ td.links{white-space:nowrap}
 td.links .bv{display:block;text-align:center;margin-bottom:.3rem}
 .bv-dce{background:#fff3e0!important;color:#e65100!important;border:1px solid #ffcc80}
 .bv-dce:hover{background:#e65100!important;color:#fff!important}
-.bv-dce-none{display:block;text-align:center;font-size:.68rem;color:var(--text-3);text-decoration:none}
-.bv-dce-none:hover{color:var(--acc);text-decoration:underline}
+.bv-dce-gen{background:#f5f5f5!important;color:#5d4037!important;border:1px dashed #bcaaa4}
+.bv-dce-none{display:block;text-align:center;font-size:.66rem;color:var(--text-3)}
+.bv-pdf{display:block;text-align:center;font-size:.7rem;color:var(--acc);text-decoration:none;margin:.2rem 0}
+.bv-pdf:hover{text-decoration:underline}
+.dce-ref{font-size:.66rem;color:var(--text-2);text-align:center;margin-bottom:.2rem;white-space:normal}
+.copy-ref{border:1px solid var(--border);background:#fff;border-radius:4px;font-size:.66rem;cursor:pointer;padding:0 .25rem}
+details.fiche{margin-top:.45rem;font-size:.74rem}
+details.fiche summary{cursor:pointer;color:#e65100;font-weight:700;font-size:.73rem}
+details.fiche table{width:100%;margin-top:.35rem;border-collapse:collapse;background:#fffdf7;border:1px solid #ffe0b2;border-radius:6px}
+details.fiche th{text-align:left;vertical-align:top;color:var(--text-2);font-weight:600;padding:.3rem .5rem;width:150px;white-space:nowrap;text-transform:none;letter-spacing:0;font-size:.72rem;background:none;border-bottom:1px solid #fff3e0;cursor:default}
+details.fiche td{padding:.3rem .5rem;border-bottom:1px solid #fff3e0;color:var(--text)}
+details.fiche ul{margin:0;padding-left:1rem}
 /* --- veille concurrentielle --- */
 .cw-info{font-size:.78rem;color:var(--text-2);background:#f5f7fb;border:1px solid var(--border);border-radius:8px;padding:.6rem .8rem;margin:.85rem 0 .6rem}
 .cw-chips{display:flex;gap:.4rem;flex-wrap:wrap;margin-bottom:.75rem}
@@ -454,14 +464,40 @@ function resultFilter(items){var rf=$("rf")?$("rf").value:"hide",tf=$("tf")?$("t
   if(rf==="only")return items.filter(isResult);
   if(rf==="hide"&&tf!=="award")return items.filter(function(n){return!isResult(n);});
   return items;}
-/* lien vers le dossier de consultation (DCE) */
-var DCE_LABEL={"documents":["📂 Dossier de consultation","Documents de la consultation : règlement, cahier des charges (CCTP/CCAP), conditions de candidature"],
-  "profil":["📂 DCE sur la plateforme","Plateforme de l'acheteur où télécharger le dossier de consultation"],
-  "depot":["📂 Plateforme de dépôt","Plateforme de dépôt des offres (le dossier de consultation y est en général téléchargeable)"]};
+/* lien vers le dossier de consultation (DCE) + avis complet */
 function dceLink(n){
-  if(n.dce_url){var L=DCE_LABEL[n.dce_kind]||DCE_LABEL.documents;
-    return '<a href="'+esc(n.dce_url)+'" target="_blank" rel="noopener" class="bv bv-dce" title="'+esc(L[1])+'">'+L[0]+' ↗</a>';}
-  return '<a href="'+esc(n.url)+'" target="_blank" rel="noopener" class="bv-dce-none" title="Lien vers le dossier non fourni dans les données : voir la rubrique « Documents de marché » de l\'avis officiel">📂 DCE : voir l\'avis</a>';
+  var f=n.fiche||{},out="",ref=f.reference;
+  var refH=ref?'<div class="dce-ref">Réf. <b>'+esc(ref)+'</b> <button class="copy-ref" data-copy="'+esc(ref)+'" title="Copier la référence">⧉</button></div>':'';
+  if(n.dce_url&&n.dce_deep){
+    out+='<a href="'+esc(n.dce_url)+'" target="_blank" rel="noopener" class="bv bv-dce" title="Ouvre la consultation sur '+esc(n.dce_platform||"la plateforme")+' : règlement, cahier des charges, dépôt. Un compte gratuit peut être demandé pour télécharger.">📂 Ouvrir le DCE ↗</a>';
+  }else if(n.dce_url){
+    out+='<a href="'+esc(n.dce_url)+'" target="_blank" rel="noopener" class="bv bv-dce-gen" title="L\'avis ne donne que l\'adresse de la plateforme : recherchez-y la consultation avec la référence ci-dessous.">📂 DCE sur '+esc(n.dce_platform||"la plateforme")+' ↗</a>'+refH;
+    refH="";
+  }
+  if(f.avis_pdf)out+='<a href="'+esc(f.avis_pdf)+'" target="_blank" rel="noopener" class="bv-pdf" title="Avis officiel complet (PDF) : conditions, critères, modalités d\'accès au DCE">📄 Avis complet (PDF)</a>';
+  if(!n.dce_url)out+='<span class="bv-dce-none" title="L\'avis ne fournit pas de lien vers le dossier : voir l\'avis complet">Lien DCE non fourni</span>'+refH;
+  return out;
+}
+/* fiche « ce qui est demandé / conditions pour postuler » */
+function ficheBlock(n){
+  var f=n.fiche||{},rows=[];
+  function add(l,v){if(v)rows.push('<tr><th>'+l+'</th><td>'+v+'</td></tr>');}
+  var dce='<i>Dans les documents de la consultation (DCE)</i>';
+  add("Objet",f.objet?esc(f.objet):"");
+  add("Lots",n.lots?esc(String(n.lots).slice(0,500)):(f.nb_lots?f.nb_lots+" lots":""));
+  add("Durée",esc(f.duree||""));
+  add("Montant estimé",n.value?fmtVal(n.value):"");
+  add("Procédure",esc(f.procedure||n.procedure_label||""));
+  add("Date limite",esc(f.date_limite||(n.dl?fmtDate(n.dl):"")));
+  add("Référence",f.reference?'<b>'+esc(f.reference)+'</b> <button class="copy-ref" data-copy="'+esc(f.reference)+'" title="Copier">⧉</button>':"");
+  add("Conditions pour postuler",(f.conditions&&f.conditions.length)?'<ul>'+f.conditions.map(function(c){return'<li>'+esc(c)+'</li>';}).join("")+'</ul>'+(f.conditions_dans_dce?'<div class="small">Détail complet dans le DCE.</div>':''):(f.conditions_dans_dce?dce:""));
+  add("Critères d'attribution",(f.criteres&&f.criteres.length)?'<ul>'+f.criteres.map(function(c){return'<li>'+esc(c.nom)+(c.poids?' — <b>'+esc(c.poids)+' %</b>':'')+'</li>';}).join("")+'</ul>':(f.criteres_dans_dce?dce:""));
+  add("Groupement",esc(f.groupement||""));
+  add("Garanties",esc(f.garanties||""));
+  add("À savoir",esc(f.infos||""));
+  add("Accès au DCE",esc(f.acces_dce||"")||(n.dce_url?esc((n.dce_platform||"Plateforme")+(f.outil?" ("+f.outil+")":"")):(f.outil?esc(f.outil):"")));
+  if(!rows.length)rows.push('<tr><td colspan="2" class="small">Détails non disponibles dans les données : ouvrez l\'avis complet (PDF) ou l\'avis officiel.</td></tr>');
+  return '<details class="fiche"><summary>📋 Ce qui est demandé &amp; conditions pour postuler</summary><table>'+rows.join("")+'</table></details>';
 }
 function row(n){
   var dl=daysLeft(n.dl),t=trackingFor(n.id);
@@ -481,7 +517,7 @@ function row(n){
       '<div class="bn">'+esc(n.buyer||"Acheteur non renseigné")+'</div>'+
       '<div class="cpvs">'+cpvH+'</div>'+lotsH+
       (n.why?'<div class="why">'+esc(n.why)+'</div>':'')+
-      (prH?'<div>'+prH+'</div>':'')+
+      (prH?'<div>'+prH+'</div>':'')+ficheBlock(n)+
       ((n.winners||[]).length?'<div style="margin-top:.3rem">'+n.winners.map(function(w){return'<span class="winner-tag">🏆 '+esc(w.name)+'</span>';}).join("")+'</div>':'')+
       ((n.criteria||[]).length?'<div style="margin-top:.2rem">'+n.criteria.slice(0,4).map(function(c){return'<span class="crit-tag">'+esc(c.name)+(c.weight?' ('+c.weight+'%)':'')+'</span>';}).join("")+'</div>':'')+
       (n.lot_count?'<span class="lotc">'+n.lot_count+' lot'+(n.lot_count>1?'s':'')+'</span>':'')+
@@ -747,6 +783,8 @@ function buildCompetition(){
   }
 }
 
+document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest("[data-copy]");if(!b)return;e.preventDefault();
+  var t=b.getAttribute("data-copy");try{navigator.clipboard.writeText(t).then(function(){b.textContent="✓";setTimeout(function(){b.textContent="⧉";},1200);});}catch(err){}});
 /* ---------- veille concurrentielle ---------- */
 var cwFirm=null;
 function buildCW(){

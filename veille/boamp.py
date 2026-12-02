@@ -9,6 +9,7 @@ import re
 from datetime import datetime, timezone
 
 from .enrich import extract_winners_from_donnees, extract_criteria_from_donnees
+from . import fiche as _fiche
 from .http import SourceError, request_json
 
 UUID_RE = re.compile(r"\b[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}\b", re.I)
@@ -218,6 +219,7 @@ def parse_record(r, fetched_at):
         "description": " ".join(d["description"])[:3000],
         "lots": " / ".join(lots)[:2000] if lots else None,
         "procedure_id": d["procedure_id"],
+        "fiche": _fiche.from_boamp(r),
         "dce_url": dce[0],
         "dce_kind": dce[1],
         "uuids": d["uuids"],

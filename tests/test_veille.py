@@ -351,3 +351,51 @@ def test_doc_url_prefers_specific_link_and_unescapes():
     assert n["dce_url"].endswith("consultation/42?orgAcronyme=x")
     url, _ = boamp.extract_doc_url(json.dumps({"URL_DOCUMENT": "https://x.marches-publics.info/a.cfm?f=1&amp;type=DCE"}))
     assert url == "https://x.marches-publics.info/a.cfm?f=1&type=DCE"
+
+
+# ---------------- fiche « conditions pour postuler » (structures SYNTHÉTIQUES calquées sur des avis réels) ----------------
+from veille import fiche as fichemod
+
+
+def test_fiche_mapa():
+    r = {"idweb": "99-1", "dateparution": "2026-11-20", "procedure_libelle": "Procédure adaptée", "donnees": json.dumps({"MAPA": {"initial": {
+        "duree": {"nbMois": "48"}, "renseignements": {"idMarche": "MA2026-0249",
+        "rensgComplt": "Dépôt dématérialisé.\nPour retrouver cet avis intégral, accéder au DCE, allez sur http://x.marches-publics.info/\nCode NUTS"},
+        "conditions": {"formeJuridique": "Aucune forme imposée", "garanties": "Aucune"},
+        "justifications": {"justificationAutre": ["Formulaire DC1", "Formulaire DC2"]},
+        "criteres": {"criterePondere": [{"critere": "Prix", "criterePCT": "35"}, {"critere": "Valeur technique", "criterePCT": "65"}]},
+        "delais": {"receptionOffres": "2027-01-15T12:00:00"}}}})}
+    f = fichemod.from_boamp(r)
+    assert f["reference"] == "MA2026-0249" and f["duree"] == "48 mois" and f["date_limite"] == "2027-01-15 à 12:00"
+    assert f["conditions"] == ["Formulaire DC1", "Formulaire DC2"]
+    assert f["criteres"][1] == {"nom": "Valeur technique", "poids": "65"}
+    assert f["acces_dce"].endswith("http://x.marches-publics.info/")
+    assert f["avis_pdf"] == "https://www.boamp.fr/telechargements/FILES/PDF/2026/11/99-1.pdf"
+
+
+def test_fiche_fnsimple_and_eforms():
+    fs = {"FNSimple": {"initial": {"communication": {"identifiantInterne": "2026M-18"},
+          "procedure": {"capaciteEcoFin": "Chiffre d'affaires sur 3 ans", "dateReceptionOffres": "2027-01-05T17:00:00"},
+          "natureMarche": {"dureeMois": "70"}}}}
+    f = fichemod.from_boamp({"idweb": "99-2", "dateparution": "2026-11-01", "donnees": json.dumps(fs)})
+    assert f["reference"] == "2026M-18" and f["conditions"] == ["Capacité économique et financière : Chiffre d'affaires sur 3 ans"]
+    ef = {"EFORMS": {"ContractNotice": {"cac:ProcurementProject": {"cbc:ID": "2026-0131"},
+          "cac:ProcurementProjectLot": {"cac:ProcurementProject": {"cac:PlannedPeriod": {"cbc:DurationMeasure": {"@unitCode": "MONTH", "#text": "24"}}},
+            "cac:TenderingTerms": {"cac:TendererQualificationRequest": [{"cac:SpecificTendererRequirement": {"cbc:TendererRequirementTypeCode": {"#text": "epo-procurement-document"}}}]},
+            "cac:TenderingProcess": {"cac:TenderSubmissionDeadlinePeriod": {"cbc:EndDate": "2027-01-08+01:00", "cbc:EndTime": "12:00:00+01:00"}}}}}}
+    f = fichemod.from_boamp({"idweb": "99-3", "dateparution": "2026-11-24", "donnees": json.dumps(ef)})
+    assert f["reference"] == "2026-0131" and f["duree"] == "24 mois" and f["date_limite"] == "2027-01-08 à 12:00"
+    assert f["conditions_dans_dce"] and f["criteres_dans_dce"]
+
+
+def test_fiche_ted_and_links():
+    f = fichemod.from_ted({"selection-criterion-description-lot": {"fra": ["DC1, DC2, chiffre d'affaires"]},
+                           "internal-identifier-proc": "20265302", "procedure-type": "open",
+                           "links": {"pdf": {"FRA": "https://ted.europa.eu/fr/notice/1-2026/pdf"}}})
+    assert f == {"conditions": ["DC1, DC2, chiffre d'affaires"], "reference": "20265302",
+                 "procedure": "Procédure ouverte", "avis_pdf": "https://ted.europa.eu/fr/notice/1-2026/pdf"}
+    assert fichemod.is_deep_link("https://www.marches-publics.gouv.fr/app.php/entreprise/consultation/3104642?orgAcronyme=s2d")
+    assert fichemod.is_deep_link("https://www.achatpublic.com/sdm/ent2/gen/ficheCsl.action?PCSLID=CSL_2026_K1")
+    assert not fichemod.is_deep_link("https://www.marches-securises.fr")
+    assert not fichemod.is_deep_link("https://www.marches-publics.gouv.fr/entreprise")
+    assert fichemod.platform_name("https://territoires.achatpublic.com/sdm") == "achatpublic.com"
