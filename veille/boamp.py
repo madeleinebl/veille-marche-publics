@@ -74,7 +74,8 @@ NOT_DCE = ("boamp.fr", "ted.europa.eu", "legifrance", "telerecours", "conseil-et
 
 
 def _clean_url(u):
-    return u.rstrip(".,;:)]}>")
+    import html
+    return html.unescape(u).rstrip(".,;:)]}>")
 
 
 def extract_doc_url(donnees):

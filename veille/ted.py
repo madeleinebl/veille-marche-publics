@@ -99,7 +99,7 @@ def parse_notice(n, fetched_at):
     lots_t = pick(n.get("title-lot"), " / ")
     lots_d = pick(n.get("description-lot"), " / ")
     proc = as_list(n.get("procedure-identifier"))
-    docs = [u for u in as_list(n.get("document-url-lot")) if str(u).lower().startswith("http")]
+    docs = sorted([u for u in as_list(n.get("document-url-lot")) if str(u).lower().startswith("http")], key=lambda u: -len(u))
     subs = [u for u in as_list(n.get("submission-url-lot")) if str(u).lower().startswith("http")]
     doc_url, doc_kind = (docs[0], "documents") if docs else ((subs[0], "depot") if subs else (None, None))
     typ = map_type(nt, ft)

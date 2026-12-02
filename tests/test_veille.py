@@ -339,3 +339,15 @@ def test_ted_doc_url():
                             "document-url-lot": ["https://www.marches-publics.gouv.fr/entreprise/consultation/1"],
                             "submission-url-lot": ["https://www.marches-publics.gouv.fr"]}, "t")
     assert rec["dce_url"].endswith("/consultation/1") and rec["dce_kind"] == "documents"
+
+
+def test_doc_url_prefers_specific_link_and_unescapes():
+    st = Store([])
+    b, t = _recs()
+    rec_t = dict(t[0], dce_url="https://www.marches-publics.gouv.fr", dce_kind="documents")
+    rec_b = dict(b[3], dce_url="https://www.marches-publics.gouv.fr/app.php/entreprise/consultation/42?orgAcronyme=x", dce_kind="profil")
+    st.upsert(rec_t, "R1"); st.upsert(rec_b, "R1")
+    n = st.notices[0]
+    assert n["dce_url"].endswith("consultation/42?orgAcronyme=x")
+    url, _ = boamp.extract_doc_url(json.dumps({"URL_DOCUMENT": "https://x.marches-publics.info/a.cfm?f=1&amp;type=DCE"}))
+    assert url == "https://x.marches-publics.info/a.cfm?f=1&type=DCE"

@@ -142,8 +142,16 @@ class Store:
                 n[f] = rec[f]
         # lien vers le dossier de consultation : on garde le plus précis (documents > profil > dépôt)
         rank = {"documents": 3, "profil": 2, "depot": 1}
-        if rec.get("dce_url") and rank.get(rec.get("dce_kind"), 0) >= rank.get(n.get("dce_kind"), 0):
-            n["dce_url"], n["dce_kind"] = rec["dce_url"], rec.get("dce_kind")
+        def _spec(u):  # adresse pointant vers une consultation précise > page d'accueil d'une plateforme
+            from urllib.parse import urlparse
+            pu = urlparse(u or "")
+            return len((pu.path or "").strip("/")) + len(pu.query or "")
+        if rec.get("dce_url"):
+            new_key = (rank.get(rec.get("dce_kind"), 0), _spec(rec["dce_url"]) > 0, _spec(rec["dce_url"]))
+            old_key = (rank.get(n.get("dce_kind"), 0), _spec(n.get("dce_url")) > 0, _spec(n.get("dce_url")))
+            # une adresse précise l'emporte sur une page d'accueil, puis la nature du lien départage
+            if (new_key[1], new_key[0], new_key[2]) >= (old_key[1], old_key[0], old_key[2]) or not n.get("dce_url"):
+                n["dce_url"], n["dce_kind"] = rec["dce_url"], rec.get("dce_kind")
         n["uuids"] = sorted(set(n.get("uuids", [])) | set(rec.get("uuids") or []))
         for q in rec.get("matched_queries", []):
             if q not in n.setdefault("matched_queries", []):
