@@ -2464,5 +2464,47 @@
   "status": "ok",
   "finished_at": "2026-12-02T10:16:56.326+00:00",
   "duration_s": 115.3
+ },
+ {
+  "run_id": "2026-12-02T10:17:53.507+00:00",
+  "started_at": "2026-12-02T10:17:53.507+00:00",
+  "mode": "offline",
+  "since": "2026-11-22",
+  "lookback_days": 10,
+  "sources": {
+   "Saisie manuelle": {
+    "status": "ok",
+    "records": 22
+   }
+  },
+  "totals": {
+   "notices": 1355,
+   "new": 0,
+   "high": 12
+  },
+  "status": "ok",
+  "finished_at": "2026-12-02T10:18:06.022+00:00",
+  "duration_s": 12.5
+ },
+ {
+  "run_id": "2026-12-02T10:18:20.496+00:00",
+  "started_at": "2026-12-02T10:18:20.496+00:00",
+  "mode": "offline",
+  "since": "2026-11-22",
+  "lookback_days": 10,
+  "sources": {
+   "Saisie manuelle": {
+    "status": "ok",
+    "records": 22
+   }
+  },
+  "totals": {
+   "notices": 1355,
+   "new": 0,
+   "high": 12
+  },
+  "status": "ok",
+  "finished_at": "2026-12-02T10:18:33.215+00:00",
+  "duration_s": 12.7
  }
 ]

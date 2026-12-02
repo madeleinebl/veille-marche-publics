@@ -216,8 +216,8 @@ button.fi{cursor:pointer}
 .link-call{background:#e3f2fd;color:#1565c0;border:1px solid #90caf9}
 .link-award{background:#e8f5e9;color:#2e7d32;border:1px solid #a5d6a7}
 /* --- lien dossier de consultation --- */
-td.links{white-space:nowrap}
-td.links .bv{display:block;text-align:center;margin-bottom:.3rem}
+td.links{white-space:normal;width:150px;max-width:150px}
+td.links .bv{display:block;text-align:center;margin-bottom:.3rem;white-space:normal;line-height:1.3}
 .bv-dce{background:#fff3e0!important;color:#e65100!important;border:1px solid #ffcc80}
 .bv-dce:hover{background:#e65100!important;color:#fff!important}
 .bv-dce-gen{background:#f5f5f5!important;color:#5d4037!important;border:1px dashed #bcaaa4}
@@ -228,9 +228,11 @@ td.links .bv{display:block;text-align:center;margin-bottom:.3rem}
 .copy-ref{border:1px solid var(--border);background:#fff;border-radius:4px;font-size:.66rem;cursor:pointer;padding:0 .25rem}
 details.fiche{margin-top:.45rem;font-size:.74rem}
 details.fiche summary{cursor:pointer;color:#e65100;font-weight:700;font-size:.73rem}
-details.fiche table{width:100%;margin-top:.35rem;border-collapse:collapse;background:#fffdf7;border:1px solid #ffe0b2;border-radius:6px}
-details.fiche th{text-align:left;vertical-align:top;color:var(--text-2);font-weight:600;padding:.3rem .5rem;width:150px;white-space:nowrap;text-transform:none;letter-spacing:0;font-size:.72rem;background:none;border-bottom:1px solid #fff3e0;cursor:default}
-details.fiche td{padding:.3rem .5rem;border-bottom:1px solid #fff3e0;color:var(--text)}
+details.fiche table{display:block;width:100%;margin-top:.35rem;background:#fffdf7;border:1px solid #ffe0b2;border-radius:6px}
+details.fiche tbody{display:block}
+details.fiche tr{display:block;border-bottom:1px solid #fff3e0;padding:.3rem .55rem}
+details.fiche th{display:block;text-align:left;color:#bf360c;font-weight:700;padding:0 0 .1rem;text-transform:uppercase;letter-spacing:.03em;font-size:.63rem;background:none;border:none;cursor:default;white-space:normal}
+details.fiche td{display:block;padding:0;border:none;color:var(--text);line-height:1.45}
 details.fiche ul{margin:0;padding-left:1rem}
 /* --- veille concurrentielle --- */
 .cw-info{font-size:.78rem;color:var(--text-2);background:#f5f7fb;border:1px solid var(--border);border-radius:8px;padding:.6rem .8rem;margin:.85rem 0 .6rem}
@@ -484,7 +486,7 @@ function ficheBlock(n){
   function add(l,v){if(v)rows.push('<tr><th>'+l+'</th><td>'+v+'</td></tr>');}
   var dce='<i>Dans les documents de la consultation (DCE)</i>';
   add("Objet",f.objet?esc(f.objet):"");
-  add("Lots",n.lots?esc(String(n.lots).slice(0,500)):(f.nb_lots?f.nb_lots+" lots":""));
+  add("Lots",(!n.lots&&f.nb_lots)?f.nb_lots+" lots":"");
   add("Durée",esc(f.duree||""));
   add("Montant estimé",n.value?fmtVal(n.value):"");
   add("Procédure",esc(f.procedure||n.procedure_label||""));
