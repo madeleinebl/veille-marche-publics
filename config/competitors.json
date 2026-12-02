@@ -12,6 +12,12 @@
     {"name": "Clifford Chance", "queries": ["Clifford Chance"], "patterns": ["clifford chance"], "exclude": []},
     {"name": "Freshfields", "queries": ["Freshfields"], "patterns": ["freshfields"], "exclude": []},
     {"name": "BDGS Associés", "queries": ["BDGS Associés", "BDGS Associes"], "patterns": ["bdgs associes"], "exclude": []},
-    {"name": "CMS Francis Lefebvre", "queries": ["CMS Francis Lefebvre"], "patterns": ["cms francis lefebvre", "cms bureau francis lefebvre"], "exclude": ["editions francis lefebvre", "lefebvre dalloz"]}
+    {"name": "CMS Francis Lefebvre", "queries": ["CMS Francis Lefebvre"], "patterns": ["cms francis lefebvre", "cms bureau francis lefebvre"], "exclude": ["editions francis lefebvre", "lefebvre dalloz"]},
+    {"name": "A&O Shearman", "queries": ["Allen Overy Shearman Sterling", "A&O Shearman", "Allen & Overy", "Shearman & Sterling"], "patterns": ["allen overy shearman sterling", "a&o shearman", "allen & overy", "allen and overy", "allen overy", "shearman & sterling", "shearman and sterling"], "exclude": []},
+    {"name": "White & Case", "queries": ["White & Case"], "patterns": ["white & case", "white and case"], "exclude": []},
+    {"name": "Watson Farley & Williams", "queries": ["Watson Farley"], "patterns": ["watson farley"], "exclude": []},
+    {"name": "Dentons", "queries": ["Dentons"], "patterns": ["dentons"], "exclude": []},
+    {"name": "Norton Rose Fulbright", "queries": ["Norton Rose Fulbright", "Norton Rose"], "patterns": ["norton rose"], "exclude": []},
+    {"name": "Reed Smith", "queries": ["Reed Smith"], "patterns": ["reed smith"], "exclude": []}
   ]
 }

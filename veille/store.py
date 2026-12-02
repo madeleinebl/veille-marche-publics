@@ -152,6 +152,9 @@ class Store:
             # une adresse précise l'emporte sur une page d'accueil, puis la nature du lien départage
             if (new_key[1], new_key[0], new_key[2]) >= (old_key[1], old_key[0], old_key[2]) or not n.get("dce_url"):
                 n["dce_url"], n["dce_kind"] = rec["dce_url"], rec.get("dce_kind")
+        if n.get("dce_url") and "&amp;" in n["dce_url"]:
+            import html
+            n["dce_url"] = html.unescape(n["dce_url"])
         n["uuids"] = sorted(set(n.get("uuids", [])) | set(rec.get("uuids") or []))
         for q in rec.get("matched_queries", []):
             if q not in n.setdefault("matched_queries", []):
