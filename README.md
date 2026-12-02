@@ -223,6 +223,7 @@ Les heures `cron` sont en **UTC** (Paris = UTC+1 en hiver, UTC+2 en été). GitH
 ```
 veille-marche-publics/
 ├── README.md                     ← ce guide
+├── CHANGELOG.md                  ← évolution du projet (V1 → version actuelle)
 ├── config/
 │   ├── sources.json              ← requêtes BOAMP/TED, CPV, nombre de jours
 │   └── scoring.json              ← grille de pertinence
