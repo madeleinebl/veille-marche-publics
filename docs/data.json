@@ -1,71 +1,90 @@
 {
- "generated_at": "2026-12-02T09:44:23+00:00",
+ "generated_at": "2026-12-02T09:47:46+00:00",
  "data_mode": "live",
  "last_run": {
-  "run_id": "2026-12-02T09:41:27.441+00:00",
-  "started_at": "2026-12-02T09:41:27.441+00:00",
+  "run_id": "2026-12-02T09:44:43.704+00:00",
+  "started_at": "2026-12-02T09:44:43.704+00:00",
   "mode": "collect",
-  "since": "2026-08-04",
-  "lookback_days": 120,
+  "since": "2026-11-22",
+  "lookback_days": 10,
   "sources": {
    "BOAMP": {
     "status": "ok",
-    "records": 581,
-    "kept": 256,
+    "records": 45,
+    "kept": 19,
     "new": 0,
     "updated": 0,
     "merged": 0,
     "corrigenda": 0,
-    "filtered_low_score": 325,
+    "filtered_low_score": 26,
     "errors": [],
     "queries": 16,
-    "raw_rows": 832,
-    "duration_s": 20.4
+    "raw_rows": 62,
+    "duration_s": 12.9
    },
    "TED": {
     "status": "ok",
-    "records": 754,
-    "kept": 625,
+    "records": 73,
+    "kept": 52,
     "new": 0,
     "updated": 0,
     "merged": 0,
     "corrigenda": 0,
-    "filtered_low_score": 129,
+    "filtered_low_score": 21,
     "errors": [],
     "queries": 12,
-    "raw_rows": 1433,
-    "duration_s": 48.1
+    "raw_rows": 149,
+    "duration_s": 12.0
    },
    "Veille concurrentielle": {
     "status": "ok",
-    "since": "2026-08-04",
-    "records": 4,
-    "new": 0,
+    "since": "2023-01-01",
+    "records": 67,
+    "new": 36,
     "per_firm": {
+     "A&O Shearman": 16,
+     "White & Case": 31,
+     "Watson Farley & Williams": 8,
+     "Dentons": 28,
+     "Norton Rose Fulbright": 10,
+     "Reed Smith": 4,
      "Jeantet": 0,
-     "Gide": 1,
+     "Gide": 0,
      "August Debouzy": 0,
      "Bredin Prat": 0,
      "Darrois Villey Maillot Brochier": 0,
      "Clifford Chance": 0,
      "Freshfields": 0,
      "BDGS Associés": 0,
-     "CMS Francis Lefebvre": 3
+     "CMS Francis Lefebvre": 1
     },
     "errors": [],
-    "history_firms": [],
+    "history_firms": [
+     "A&O Shearman",
+     "White & Case",
+     "Watson Farley & Williams",
+     "Dentons",
+     "Norton Rose Fulbright",
+     "Reed Smith"
+    ],
     "history_keys": [
+     "A&O Shearman|A&O Shearman|Allen & Overy|Allen Overy Shearman Sterling|Shearman & Sterling",
      "August Debouzy|August Debouzy|Debouzy",
      "BDGS Associés|BDGS Associes|BDGS Associés",
      "Bredin Prat|Bredin Prat",
      "CMS Francis Lefebvre|CMS Francis Lefebvre",
      "Clifford Chance|Clifford Chance",
      "Darrois Villey Maillot Brochier|Darrois|Darrois Villey",
+     "Dentons|Dentons",
      "Freshfields|Freshfields",
      "Gide|Gide Loyrette|Gide Loyrette Nouel",
-     "Jeantet|Jeantet"
+     "Jeantet|Jeantet",
+     "Norton Rose Fulbright|Norton Rose|Norton Rose Fulbright",
+     "Reed Smith|Reed Smith",
+     "Watson Farley & Williams|Watson Farley",
+     "White & Case|White & Case"
     ],
-    "duration_s": 26.2
+    "duration_s": 137.7
    },
    "Saisie manuelle": {
     "status": "ok",
@@ -73,79 +92,98 @@
    }
   },
   "totals": {
-   "notices": 1319,
-   "new": 0,
-   "high": 11
+   "notices": 1355,
+   "new": 36,
+   "high": 12
   },
   "status": "ok",
-  "finished_at": "2026-12-02T09:43:15.217+00:00",
-  "duration_s": 107.8
+  "finished_at": "2026-12-02T09:47:45.949+00:00",
+  "duration_s": 182.2
  },
  "last_success": {
-  "run_id": "2026-12-02T09:41:27.441+00:00",
-  "started_at": "2026-12-02T09:41:27.441+00:00",
+  "run_id": "2026-12-02T09:44:43.704+00:00",
+  "started_at": "2026-12-02T09:44:43.704+00:00",
   "mode": "collect",
-  "since": "2026-08-04",
-  "lookback_days": 120,
+  "since": "2026-11-22",
+  "lookback_days": 10,
   "sources": {
    "BOAMP": {
     "status": "ok",
-    "records": 581,
-    "kept": 256,
+    "records": 45,
+    "kept": 19,
     "new": 0,
     "updated": 0,
     "merged": 0,
     "corrigenda": 0,
-    "filtered_low_score": 325,
+    "filtered_low_score": 26,
     "errors": [],
     "queries": 16,
-    "raw_rows": 832,
-    "duration_s": 20.4
+    "raw_rows": 62,
+    "duration_s": 12.9
    },
    "TED": {
     "status": "ok",
-    "records": 754,
-    "kept": 625,
+    "records": 73,
+    "kept": 52,
     "new": 0,
     "updated": 0,
     "merged": 0,
     "corrigenda": 0,
-    "filtered_low_score": 129,
+    "filtered_low_score": 21,
     "errors": [],
     "queries": 12,
-    "raw_rows": 1433,
-    "duration_s": 48.1
+    "raw_rows": 149,
+    "duration_s": 12.0
    },
    "Veille concurrentielle": {
     "status": "ok",
-    "since": "2026-08-04",
-    "records": 4,
-    "new": 0,
+    "since": "2023-01-01",
+    "records": 67,
+    "new": 36,
     "per_firm": {
+     "A&O Shearman": 16,
+     "White & Case": 31,
+     "Watson Farley & Williams": 8,
+     "Dentons": 28,
+     "Norton Rose Fulbright": 10,
+     "Reed Smith": 4,
      "Jeantet": 0,
-     "Gide": 1,
+     "Gide": 0,
      "August Debouzy": 0,
      "Bredin Prat": 0,
      "Darrois Villey Maillot Brochier": 0,
      "Clifford Chance": 0,
      "Freshfields": 0,
      "BDGS Associés": 0,
-     "CMS Francis Lefebvre": 3
+     "CMS Francis Lefebvre": 1
     },
     "errors": [],
-    "history_firms": [],
+    "history_firms": [
+     "A&O Shearman",
+     "White & Case",
+     "Watson Farley & Williams",
+     "Dentons",
+     "Norton Rose Fulbright",
+     "Reed Smith"
+    ],
     "history_keys": [
+     "A&O Shearman|A&O Shearman|Allen & Overy|Allen Overy Shearman Sterling|Shearman & Sterling",
      "August Debouzy|August Debouzy|Debouzy",
      "BDGS Associés|BDGS Associes|BDGS Associés",
      "Bredin Prat|Bredin Prat",
      "CMS Francis Lefebvre|CMS Francis Lefebvre",
      "Clifford Chance|Clifford Chance",
      "Darrois Villey Maillot Brochier|Darrois|Darrois Villey",
+     "Dentons|Dentons",
      "Freshfields|Freshfields",
      "Gide|Gide Loyrette|Gide Loyrette Nouel",
-     "Jeantet|Jeantet"
+     "Jeantet|Jeantet",
+     "Norton Rose Fulbright|Norton Rose|Norton Rose Fulbright",
+     "Reed Smith|Reed Smith",
+     "Watson Farley & Williams|Watson Farley",
+     "White & Case|White & Case"
     ],
-    "duration_s": 26.2
+    "duration_s": 137.7
    },
    "Saisie manuelle": {
     "status": "ok",
@@ -153,61 +191,15 @@
    }
   },
   "totals": {
-   "notices": 1319,
-   "new": 0,
-   "high": 11
+   "notices": 1355,
+   "new": 36,
+   "high": 12
   },
   "status": "ok",
-  "finished_at": "2026-12-02T09:43:15.217+00:00",
-  "duration_s": 107.8
+  "finished_at": "2026-12-02T09:47:45.949+00:00",
+  "duration_s": 182.2
  },
  "runs": [
-  {
-   "run_id": "2026-11-28T06:56:13.605+00:00",
-   "status": "ok",
-   "duration_s": 37.7,
-   "since": "2026-11-18",
-   "totals": {
-    "notices": 1091,
-    "new": 0,
-    "high": 9
-   },
-   "sources": {
-    "BOAMP": {
-     "status": "ok",
-     "records": 67,
-     "kept": 39,
-     "new": 0,
-     "updated": 0,
-     "merged": 0,
-     "corrigenda": 0,
-     "filtered_low_score": 28,
-     "errors": [],
-     "queries": 19,
-     "raw_rows": 82,
-     "duration_s": 12.2
-    },
-    "TED": {
-     "status": "ok",
-     "records": 62,
-     "kept": 49,
-     "new": 0,
-     "updated": 0,
-     "merged": 0,
-     "corrigenda": 0,
-     "filtered_low_score": 13,
-     "errors": [],
-     "queries": 13,
-     "raw_rows": 126,
-     "duration_s": 14.2
-    },
-    "Saisie manuelle": {
-     "status": "ok",
-     "records": 22
-    }
-   },
-   "mode": "collect"
-  },
   {
    "run_id": "2026-11-29T06:53:29.185+00:00",
    "status": "ok",
@@ -1109,6 +1101,102 @@
     }
    },
    "mode": "collect"
+  },
+  {
+   "run_id": "2026-12-02T09:44:43.704+00:00",
+   "status": "ok",
+   "duration_s": 182.2,
+   "since": "2026-11-22",
+   "totals": {
+    "notices": 1355,
+    "new": 36,
+    "high": 12
+   },
+   "sources": {
+    "BOAMP": {
+     "status": "ok",
+     "records": 45,
+     "kept": 19,
+     "new": 0,
+     "updated": 0,
+     "merged": 0,
+     "corrigenda": 0,
+     "filtered_low_score": 26,
+     "errors": [],
+     "queries": 16,
+     "raw_rows": 62,
+     "duration_s": 12.9
+    },
+    "TED": {
+     "status": "ok",
+     "records": 73,
+     "kept": 52,
+     "new": 0,
+     "updated": 0,
+     "merged": 0,
+     "corrigenda": 0,
+     "filtered_low_score": 21,
+     "errors": [],
+     "queries": 12,
+     "raw_rows": 149,
+     "duration_s": 12.0
+    },
+    "Veille concurrentielle": {
+     "status": "ok",
+     "since": "2023-01-01",
+     "records": 67,
+     "new": 36,
+     "per_firm": {
+      "A&O Shearman": 16,
+      "White & Case": 31,
+      "Watson Farley & Williams": 8,
+      "Dentons": 28,
+      "Norton Rose Fulbright": 10,
+      "Reed Smith": 4,
+      "Jeantet": 0,
+      "Gide": 0,
+      "August Debouzy": 0,
+      "Bredin Prat": 0,
+      "Darrois Villey Maillot Brochier": 0,
+      "Clifford Chance": 0,
+      "Freshfields": 0,
+      "BDGS Associés": 0,
+      "CMS Francis Lefebvre": 1
+     },
+     "errors": [],
+     "history_firms": [
+      "A&O Shearman",
+      "White & Case",
+      "Watson Farley & Williams",
+      "Dentons",
+      "Norton Rose Fulbright",
+      "Reed Smith"
+     ],
+     "history_keys": [
+      "A&O Shearman|A&O Shearman|Allen & Overy|Allen Overy Shearman Sterling|Shearman & Sterling",
+      "August Debouzy|August Debouzy|Debouzy",
+      "BDGS Associés|BDGS Associes|BDGS Associés",
+      "Bredin Prat|Bredin Prat",
+      "CMS Francis Lefebvre|CMS Francis Lefebvre",
+      "Clifford Chance|Clifford Chance",
+      "Darrois Villey Maillot Brochier|Darrois|Darrois Villey",
+      "Dentons|Dentons",
+      "Freshfields|Freshfields",
+      "Gide|Gide Loyrette|Gide Loyrette Nouel",
+      "Jeantet|Jeantet",
+      "Norton Rose Fulbright|Norton Rose|Norton Rose Fulbright",
+      "Reed Smith|Reed Smith",
+      "Watson Farley & Williams|Watson Farley",
+      "White & Case|White & Case"
+     ],
+     "duration_s": 137.7
+    },
+    "Saisie manuelle": {
+     "status": "ok",
+     "records": 22
+    }
+   },
+   "mode": "collect"
   }
  ],
  "sources_info": {
@@ -1393,11 +1481,11 @@
      "type": "award",
      "type_label": "veat",
      "family": "TED / JOUE",
-     "fetched_at": "2026-12-02T09:41:47+00:00"
+     "fetched_at": "2026-12-02T09:44:56+00:00"
     }
    ],
    "first_seen": "2026-12-02T08:05:40.296+00:00",
-   "last_seen": "2026-12-02T09:41:27.441+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-12-02T08:05:40.296+00:00",
    "score": 10,
    "priority": "low",
@@ -1456,11 +1544,11 @@
      "type": "call",
      "type_label": "cn-standard",
      "family": "TED / JOUE",
-     "fetched_at": "2026-12-02T09:41:47+00:00"
+     "fetched_at": "2026-12-02T09:44:56+00:00"
     }
    ],
    "first_seen": "2026-12-02T08:05:40.296+00:00",
-   "last_seen": "2026-12-02T09:41:27.441+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-12-02T08:05:40.296+00:00",
    "score": 33,
    "priority": "low",
@@ -1516,11 +1604,11 @@
      "type": "award",
      "type_label": "can-standard",
      "family": "TED / JOUE",
-     "fetched_at": "2026-12-02T09:41:47+00:00"
+     "fetched_at": "2026-12-02T09:44:56+00:00"
     }
    ],
    "first_seen": "2026-12-02T08:05:40.296+00:00",
-   "last_seen": "2026-12-02T09:41:27.441+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-12-02T08:05:40.296+00:00",
    "score": 23,
    "priority": "low",
@@ -1577,11 +1665,11 @@
      "type": "call",
      "type_label": "cn-standard",
      "family": "TED / JOUE",
-     "fetched_at": "2026-12-02T09:41:47+00:00"
+     "fetched_at": "2026-12-02T09:44:56+00:00"
     }
    ],
    "first_seen": "2026-12-01T08:11:08.920+00:00",
-   "last_seen": "2026-12-02T09:41:27.441+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-12-01T08:11:08.920+00:00",
    "score": 33,
    "priority": "low",
@@ -1654,11 +1742,11 @@
      "type": "call",
      "type_label": "cn-standard",
      "family": "TED / JOUE",
-     "fetched_at": "2026-12-02T09:41:47+00:00"
+     "fetched_at": "2026-12-02T09:44:56+00:00"
     }
    ],
    "first_seen": "2026-12-01T08:11:08.920+00:00",
-   "last_seen": "2026-12-02T09:41:27.441+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-12-01T08:11:08.920+00:00",
    "score": 38,
    "priority": "medium",
@@ -1727,11 +1815,11 @@
      "type": "call",
      "type_label": "cn-standard",
      "family": "TED / JOUE",
-     "fetched_at": "2026-12-02T09:41:47+00:00"
+     "fetched_at": "2026-12-02T09:44:56+00:00"
     }
    ],
    "first_seen": "2026-12-01T08:11:08.920+00:00",
-   "last_seen": "2026-12-02T09:41:27.441+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-12-01T08:11:08.920+00:00",
    "score": 33,
    "priority": "low",
@@ -1783,11 +1871,11 @@
      "type": "call",
      "type_label": "Avis de marché",
      "family": "Marchés <90 k€ (MAPA)",
-     "fetched_at": "2026-12-02T09:41:27+00:00"
+     "fetched_at": "2026-12-02T09:44:43+00:00"
     }
    ],
    "first_seen": "2026-12-02T08:05:40.296+00:00",
-   "last_seen": "2026-12-02T09:41:27.441+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-12-02T08:05:40.296+00:00",
    "score": 13,
    "priority": "low",
@@ -1896,7 +1984,7 @@
      "type": "award",
      "type_label": "Résultat de marché",
      "family": "Marchés européens",
-     "fetched_at": "2026-12-02T09:41:27+00:00"
+     "fetched_at": "2026-12-02T09:44:43+00:00"
     },
     {
      "source": "TED",
@@ -1906,11 +1994,11 @@
      "type": "award",
      "type_label": "can-standard",
      "family": "TED / JOUE",
-     "fetched_at": "2026-12-02T09:41:47+00:00"
+     "fetched_at": "2026-12-02T09:44:56+00:00"
     }
    ],
    "first_seen": "2026-12-01T08:11:08.920+00:00",
-   "last_seen": "2026-12-02T09:41:27.441+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-12-01T08:11:08.920+00:00",
    "score": 19,
    "priority": "low",
@@ -1975,11 +2063,11 @@
      "type": "call",
      "type_label": "cn-standard",
      "family": "TED / JOUE",
-     "fetched_at": "2026-12-02T09:41:47+00:00"
+     "fetched_at": "2026-12-02T09:44:56+00:00"
     }
    ],
    "first_seen": "2026-11-30T07:14:51.976+00:00",
-   "last_seen": "2026-12-02T09:41:27.441+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-11-30T07:14:51.976+00:00",
    "score": 34,
    "priority": "low",
@@ -2041,11 +2129,11 @@
      "type": "award",
      "type_label": "can-standard",
      "family": "TED / JOUE",
-     "fetched_at": "2026-12-02T09:41:47+00:00"
+     "fetched_at": "2026-12-02T09:44:56+00:00"
     }
    ],
    "first_seen": "2026-11-30T07:14:51.976+00:00",
-   "last_seen": "2026-12-02T09:41:27.441+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-11-30T07:14:51.976+00:00",
    "score": 25,
    "priority": "low",
@@ -2118,11 +2206,11 @@
      "type": "award",
      "type_label": "can-social",
      "family": "TED / JOUE",
-     "fetched_at": "2026-12-02T09:41:47+00:00"
+     "fetched_at": "2026-12-02T09:44:56+00:00"
     }
    ],
    "first_seen": "2026-11-30T07:14:51.976+00:00",
-   "last_seen": "2026-12-02T09:41:27.441+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-11-30T07:14:51.976+00:00",
    "score": 28,
    "priority": "low",
@@ -2195,11 +2283,11 @@
      "type": "call",
      "type_label": "cn-standard",
      "family": "TED / JOUE",
-     "fetched_at": "2026-12-02T09:41:47+00:00"
+     "fetched_at": "2026-12-02T09:44:56+00:00"
     }
    ],
    "first_seen": "2026-11-30T07:14:51.976+00:00",
-   "last_seen": "2026-12-02T09:41:27.441+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-11-30T07:14:51.976+00:00",
    "score": 33,
    "priority": "low",
@@ -2253,11 +2341,11 @@
      "type": "call",
      "type_label": "Avis de marché",
      "family": "Marchés entre 90 k€ et seuils européens",
-     "fetched_at": "2026-12-02T09:41:27+00:00"
+     "fetched_at": "2026-12-02T09:44:43+00:00"
     }
    ],
    "first_seen": "2026-12-01T08:11:08.920+00:00",
-   "last_seen": "2026-12-02T09:41:27.441+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-12-01T08:11:08.920+00:00",
    "score": 33,
    "priority": "low",
@@ -2321,11 +2409,11 @@
      "type": "call",
      "type_label": "Avis de marché",
      "family": "Marchés entre 90 k€ et seuils européens",
-     "fetched_at": "2026-12-02T09:41:27+00:00"
+     "fetched_at": "2026-12-02T09:44:43+00:00"
     }
    ],
    "first_seen": "2026-12-01T08:11:08.920+00:00",
-   "last_seen": "2026-12-02T09:41:27.441+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-12-01T08:11:08.920+00:00",
    "score": 22,
    "priority": "low",
@@ -2378,11 +2466,11 @@
      "type": "call",
      "type_label": "Avis de marché",
      "family": "Marchés <90 k€ (MAPA)",
-     "fetched_at": "2026-12-02T09:41:27+00:00"
+     "fetched_at": "2026-12-02T09:44:43+00:00"
     }
    ],
    "first_seen": "2026-11-30T13:50:29.018+00:00",
-   "last_seen": "2026-12-02T09:41:27.441+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-11-30T13:50:29.018+00:00",
    "score": 42,
    "priority": "medium",
@@ -2496,7 +2584,7 @@
      "type": "award",
      "type_label": "Résultat de marché",
      "family": "Marchés européens",
-     "fetched_at": "2026-12-02T09:41:27+00:00"
+     "fetched_at": "2026-12-02T09:44:43+00:00"
     },
     {
      "source": "TED",
@@ -2506,7 +2594,7 @@
      "type": "award",
      "type_label": "can-standard",
      "family": "TED / JOUE",
-     "fetched_at": "2026-12-02T09:41:47+00:00"
+     "fetched_at": "2026-12-02T09:44:56+00:00"
     },
     {
      "source": "BOAMP",
@@ -2530,7 +2618,7 @@
     }
    ],
    "first_seen": "2026-11-30T07:14:51.976+00:00",
-   "last_seen": "2026-12-02T09:41:27.441+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-11-30T07:14:51.976+00:00",
    "score": 31,
    "priority": "low",
@@ -2667,11 +2755,11 @@
      "type": "call",
      "type_label": "Avis de marché",
      "family": "Marchés européens",
-     "fetched_at": "2026-12-02T09:41:27+00:00"
+     "fetched_at": "2026-12-02T09:44:43+00:00"
     }
    ],
    "first_seen": "2026-11-30T07:14:51.976+00:00",
-   "last_seen": "2026-12-02T09:41:27.441+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-11-30T07:14:51.976+00:00",
    "score": 42,
    "priority": "medium",
@@ -2755,11 +2843,11 @@
      "type": "call",
      "type_label": "Avis de marché",
      "family": "Marchés européens",
-     "fetched_at": "2026-12-02T09:41:27+00:00"
+     "fetched_at": "2026-12-02T09:44:43+00:00"
     }
    ],
    "first_seen": "2026-11-30T07:14:51.976+00:00",
-   "last_seen": "2026-12-02T09:41:27.441+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-11-30T07:14:51.976+00:00",
    "score": 12,
    "priority": "low",
@@ -2822,11 +2910,11 @@
      "type": "call",
      "type_label": "cn-standard",
      "family": "TED / JOUE",
-     "fetched_at": "2026-12-02T09:41:47+00:00"
+     "fetched_at": "2026-12-02T09:44:56+00:00"
     }
    ],
    "first_seen": "2026-11-27T07:00:21.101+00:00",
-   "last_seen": "2026-12-02T09:41:27.441+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-11-27T07:00:21.101+00:00",
    "score": 20,
    "priority": "low",
@@ -2879,11 +2967,11 @@
      "type": "call",
      "type_label": "cn-standard",
      "family": "TED / JOUE",
-     "fetched_at": "2026-12-02T09:41:47+00:00"
+     "fetched_at": "2026-12-02T09:44:56+00:00"
     }
    ],
    "first_seen": "2026-11-27T07:00:21.101+00:00",
-   "last_seen": "2026-12-02T09:41:27.441+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-11-27T07:00:21.101+00:00",
    "score": 20,
    "priority": "low",
@@ -2937,11 +3025,11 @@
      "type": "award",
      "type_label": "can-social",
      "family": "TED / JOUE",
-     "fetched_at": "2026-12-02T09:41:47+00:00"
+     "fetched_at": "2026-12-02T09:45:08+00:00"
     }
    ],
    "first_seen": "2026-11-27T07:00:21.101+00:00",
-   "last_seen": "2026-12-02T09:41:27.441+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-11-27T07:00:21.101+00:00",
    "score": 20,
    "priority": "low",
@@ -2976,8 +3064,15 @@
     "CPV juridiques",
     "conseil juridique",
     "legal services",
-    "legal advisory"
+    "legal advisory",
+    "concurrent : Dentons"
    ],
+   "competitors": [
+    "Dentons"
+   ],
+   "competitor_evidence": {
+    "Dentons": "mentionné"
+   },
    "lot_count": 4,
    "description": "An Post intends to create a panel for Legal Services under the Light Touch Regime"
   },
@@ -3007,7 +3102,7 @@
      "type": "award",
      "type_label": "can-standard",
      "family": "TED / JOUE",
-     "fetched_at": "2026-12-02T09:41:47+00:00"
+     "fetched_at": "2026-12-02T09:44:56+00:00"
     },
     {
      "source": "TED",
@@ -3021,7 +3116,7 @@
     }
    ],
    "first_seen": "2026-11-27T07:00:21.101+00:00",
-   "last_seen": "2026-12-02T09:41:27.441+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-11-27T07:00:21.101+00:00",
    "score": 10,
    "priority": "low",
@@ -3082,11 +3177,11 @@
      "type": "award",
      "type_label": "can-standard",
      "family": "TED / JOUE",
-     "fetched_at": "2026-12-02T09:41:47+00:00"
+     "fetched_at": "2026-12-02T09:44:56+00:00"
     }
    ],
    "first_seen": "2026-11-27T07:00:21.101+00:00",
-   "last_seen": "2026-12-02T09:41:27.441+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-11-27T07:00:21.101+00:00",
    "score": 29,
    "priority": "low",
@@ -3154,7 +3249,7 @@
      "type": "award",
      "type_label": "can-social",
      "family": "TED / JOUE",
-     "fetched_at": "2026-12-02T09:41:47+00:00"
+     "fetched_at": "2026-12-02T09:44:56+00:00"
     },
     {
      "source": "TED",
@@ -3164,7 +3259,7 @@
      "type": "award",
      "type_label": "can-social",
      "family": "TED / JOUE",
-     "fetched_at": "2026-12-02T09:41:47+00:00"
+     "fetched_at": "2026-12-02T09:44:56+00:00"
     },
     {
      "source": "TED",
@@ -3174,11 +3269,11 @@
      "type": "award",
      "type_label": "can-social",
      "family": "TED / JOUE",
-     "fetched_at": "2026-12-02T09:41:47+00:00"
+     "fetched_at": "2026-12-02T09:44:56+00:00"
     }
    ],
    "first_seen": "2026-11-27T07:00:21.101+00:00",
-   "last_seen": "2026-12-02T09:41:27.441+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-11-27T07:00:21.101+00:00",
    "score": 15,
    "priority": "low",
@@ -3275,7 +3370,7 @@
      "type": "call",
      "type_label": "Avis de marché",
      "family": "Marchés européens",
-     "fetched_at": "2026-12-02T09:41:27+00:00"
+     "fetched_at": "2026-12-02T09:44:43+00:00"
     },
     {
      "source": "TED",
@@ -3285,11 +3380,11 @@
      "type": "call",
      "type_label": "cn-social",
      "family": "TED / JOUE",
-     "fetched_at": "2026-12-02T09:41:47+00:00"
+     "fetched_at": "2026-12-02T09:44:56+00:00"
     }
    ],
    "first_seen": "2026-11-27T07:00:21.101+00:00",
-   "last_seen": "2026-12-02T09:41:27.441+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-11-27T07:00:21.101+00:00",
    "score": 35,
    "priority": "low",
@@ -3359,11 +3454,11 @@
      "type": "call",
      "type_label": "cn-social",
      "family": "TED / JOUE",
-     "fetched_at": "2026-12-02T09:41:47+00:00"
+     "fetched_at": "2026-12-02T09:44:56+00:00"
     }
    ],
    "first_seen": "2026-11-26T06:59:02.197+00:00",
-   "last_seen": "2026-12-02T09:41:27.441+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-11-26T06:59:02.197+00:00",
    "score": 33,
    "priority": "low",
@@ -3425,11 +3520,11 @@
      "type": "award",
      "type_label": "can-standard",
      "family": "TED / JOUE",
-     "fetched_at": "2026-12-02T09:41:47+00:00"
+     "fetched_at": "2026-12-02T09:44:56+00:00"
     }
    ],
    "first_seen": "2026-11-26T06:59:02.197+00:00",
-   "last_seen": "2026-12-02T09:41:27.441+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-11-26T06:59:02.197+00:00",
    "score": 18,
    "priority": "low",
@@ -3487,11 +3582,11 @@
      "type": "award",
      "type_label": "can-standard",
      "family": "TED / JOUE",
-     "fetched_at": "2026-12-02T09:41:47+00:00"
+     "fetched_at": "2026-12-02T09:44:56+00:00"
     }
    ],
    "first_seen": "2026-11-26T06:59:02.197+00:00",
-   "last_seen": "2026-12-02T09:41:27.441+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-11-26T06:59:02.197+00:00",
    "score": 15,
    "priority": "low",
@@ -3646,7 +3741,7 @@
      "type": "award",
      "type_label": "Résultat de marché",
      "family": "Marchés européens",
-     "fetched_at": "2026-12-02T09:41:27+00:00"
+     "fetched_at": "2026-12-02T09:44:43+00:00"
     },
     {
      "source": "TED",
@@ -3656,11 +3751,11 @@
      "type": "award",
      "type_label": "can-standard",
      "family": "TED / JOUE",
-     "fetched_at": "2026-12-02T09:41:47+00:00"
+     "fetched_at": "2026-12-02T09:44:56+00:00"
     }
    ],
    "first_seen": "2026-11-26T06:59:02.197+00:00",
-   "last_seen": "2026-12-02T09:41:27.441+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-11-26T06:59:02.197+00:00",
    "score": 18,
    "priority": "low",
@@ -3741,7 +3836,7 @@
      "type": "call",
      "type_label": "Avis de marché",
      "family": "Marchés européens",
-     "fetched_at": "2026-12-02T09:41:27+00:00"
+     "fetched_at": "2026-12-02T09:44:43+00:00"
     },
     {
      "source": "TED",
@@ -3751,11 +3846,11 @@
      "type": "call",
      "type_label": "cn-standard",
      "family": "TED / JOUE",
-     "fetched_at": "2026-12-02T09:41:47+00:00"
+     "fetched_at": "2026-12-02T09:44:56+00:00"
     }
    ],
    "first_seen": "2026-11-26T06:59:02.197+00:00",
-   "last_seen": "2026-12-02T09:41:27.441+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-11-26T06:59:02.197+00:00",
    "score": 34,
    "priority": "low",
@@ -3827,7 +3922,7 @@
      "type": "award",
      "type_label": "Résultat de marché",
      "family": "Marchés européens",
-     "fetched_at": "2026-12-02T09:41:27+00:00"
+     "fetched_at": "2026-12-02T09:44:43+00:00"
     },
     {
      "source": "TED",
@@ -3837,11 +3932,11 @@
      "type": "award",
      "type_label": "can-standard",
      "family": "TED / JOUE",
-     "fetched_at": "2026-12-02T09:41:47+00:00"
+     "fetched_at": "2026-12-02T09:44:56+00:00"
     }
    ],
    "first_seen": "2026-11-26T06:59:02.197+00:00",
-   "last_seen": "2026-12-02T09:41:27.441+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-11-26T06:59:02.197+00:00",
    "score": 33,
    "priority": "low",
@@ -3921,11 +4016,11 @@
      "type": "call",
      "type_label": "Avis de marché",
      "family": "Marchés européens",
-     "fetched_at": "2026-12-02T09:41:27+00:00"
+     "fetched_at": "2026-12-02T09:44:43+00:00"
     }
    ],
    "first_seen": "2026-11-26T06:59:02.197+00:00",
-   "last_seen": "2026-12-02T09:41:27.441+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-11-26T06:59:02.197+00:00",
    "score": 28,
    "priority": "low",
@@ -3992,7 +4087,7 @@
      "type": "call",
      "type_label": "Avis de marché",
      "family": "Marchés européens",
-     "fetched_at": "2026-12-02T09:41:27+00:00"
+     "fetched_at": "2026-12-02T09:44:43+00:00"
     },
     {
      "source": "TED",
@@ -4002,11 +4097,11 @@
      "type": "call",
      "type_label": "cn-standard",
      "family": "TED / JOUE",
-     "fetched_at": "2026-12-02T09:41:47+00:00"
+     "fetched_at": "2026-12-02T09:44:56+00:00"
     }
    ],
    "first_seen": "2026-11-26T06:59:02.197+00:00",
-   "last_seen": "2026-12-02T09:41:27.441+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-11-26T06:59:02.197+00:00",
    "score": 47,
    "priority": "medium",
@@ -4088,11 +4183,11 @@
      "type": "call",
      "type_label": "cn-standard",
      "family": "TED / JOUE",
-     "fetched_at": "2026-12-02T09:41:47+00:00"
+     "fetched_at": "2026-12-02T09:44:56+00:00"
     }
    ],
    "first_seen": "2026-11-25T07:00:26.919+00:00",
-   "last_seen": "2026-12-02T09:41:27.441+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-11-25T07:00:26.919+00:00",
    "score": 20,
    "priority": "low",
@@ -4144,11 +4239,11 @@
      "type": "award",
      "type_label": "can-standard",
      "family": "TED / JOUE",
-     "fetched_at": "2026-12-02T09:41:47+00:00"
+     "fetched_at": "2026-12-02T09:44:56+00:00"
     }
    ],
    "first_seen": "2026-11-25T07:00:26.919+00:00",
-   "last_seen": "2026-12-02T09:41:27.441+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-11-25T07:00:26.919+00:00",
    "score": 24,
    "priority": "low",
@@ -4215,11 +4310,11 @@
      "type": "prior",
      "type_label": "pmc",
      "family": "TED / JOUE",
-     "fetched_at": "2026-12-02T09:41:47+00:00"
+     "fetched_at": "2026-12-02T09:44:56+00:00"
     }
    ],
    "first_seen": "2026-11-25T07:00:26.919+00:00",
-   "last_seen": "2026-12-02T09:41:27.441+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-11-25T07:00:26.919+00:00",
    "score": 23,
    "priority": "low",
@@ -4317,11 +4412,11 @@
      "type": "award",
      "type_label": "can-social",
      "family": "TED / JOUE",
-     "fetched_at": "2026-12-02T09:41:47+00:00"
+     "fetched_at": "2026-12-02T09:44:56+00:00"
     }
    ],
    "first_seen": "2026-11-24T06:57:33.776+00:00",
-   "last_seen": "2026-12-02T09:41:27.441+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-11-24T06:57:33.776+00:00",
    "score": 20,
    "priority": "low",
@@ -4384,11 +4479,11 @@
      "type": "call",
      "type_label": "cn-social",
      "family": "TED / JOUE",
-     "fetched_at": "2026-12-02T09:41:47+00:00"
+     "fetched_at": "2026-12-02T09:44:56+00:00"
     }
    ],
    "first_seen": "2026-11-24T06:57:33.776+00:00",
-   "last_seen": "2026-12-02T09:41:27.441+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-11-24T06:57:33.776+00:00",
    "score": 20,
    "priority": "low",
@@ -4440,11 +4535,11 @@
      "type": "award",
      "type_label": "can-standard",
      "family": "TED / JOUE",
-     "fetched_at": "2026-12-02T09:41:47+00:00"
+     "fetched_at": "2026-12-02T09:44:56+00:00"
     }
    ],
    "first_seen": "2026-11-24T06:57:33.776+00:00",
-   "last_seen": "2026-12-02T09:41:27.441+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-11-24T06:57:33.776+00:00",
    "score": 18,
    "priority": "low",
@@ -4638,11 +4733,11 @@
      "type": "call",
      "type_label": "Avis de marché",
      "family": "Marchés européens",
-     "fetched_at": "2026-12-02T09:41:27+00:00"
+     "fetched_at": "2026-12-02T09:44:43+00:00"
     }
    ],
    "first_seen": "2026-11-24T06:57:33.776+00:00",
-   "last_seen": "2026-12-02T09:41:27.441+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-11-24T06:57:33.776+00:00",
    "score": 11,
    "priority": "low",
@@ -4711,11 +4806,11 @@
      "type": "award",
      "type_label": "Résultat de marché",
      "family": "Marchés européens",
-     "fetched_at": "2026-12-02T09:41:27+00:00"
+     "fetched_at": "2026-12-02T09:44:43+00:00"
     }
    ],
    "first_seen": "2026-11-24T06:57:33.776+00:00",
-   "last_seen": "2026-12-02T09:41:27.441+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-11-24T06:57:33.776+00:00",
    "score": 19,
    "priority": "low",
@@ -4799,7 +4894,7 @@
      "type": "call",
      "type_label": "Avis de marché",
      "family": "Marchés européens",
-     "fetched_at": "2026-12-02T09:41:27+00:00"
+     "fetched_at": "2026-12-02T09:44:43+00:00"
     },
     {
      "source": "TED",
@@ -4809,11 +4904,11 @@
      "type": "call",
      "type_label": "cn-social",
      "family": "TED / JOUE",
-     "fetched_at": "2026-12-02T09:41:47+00:00"
+     "fetched_at": "2026-12-02T09:44:56+00:00"
     }
    ],
    "first_seen": "2026-11-24T06:57:33.776+00:00",
-   "last_seen": "2026-12-02T09:41:27.441+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-11-24T06:57:33.776+00:00",
    "score": 18,
    "priority": "low",
@@ -4880,11 +4975,11 @@
      "type": "call",
      "type_label": "cn-social",
      "family": "TED / JOUE",
-     "fetched_at": "2026-12-02T09:41:47+00:00"
+     "fetched_at": "2026-12-02T09:44:56+00:00"
     }
    ],
    "first_seen": "2026-11-23T07:13:15.409+00:00",
-   "last_seen": "2026-12-02T09:41:27.441+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-11-23T07:13:15.409+00:00",
    "score": 38,
    "priority": "medium",
@@ -4958,11 +5053,11 @@
      "type": "call",
      "type_label": "cn-standard",
      "family": "TED / JOUE",
-     "fetched_at": "2026-12-02T09:41:47+00:00"
+     "fetched_at": "2026-12-02T09:44:56+00:00"
     }
    ],
    "first_seen": "2026-11-23T07:13:15.409+00:00",
-   "last_seen": "2026-12-02T09:41:27.441+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-11-23T07:13:15.409+00:00",
    "score": 33,
    "priority": "low",
@@ -5019,11 +5114,11 @@
      "type": "call",
      "type_label": "cn-standard",
      "family": "TED / JOUE",
-     "fetched_at": "2026-12-02T09:41:47+00:00"
+     "fetched_at": "2026-12-02T09:44:56+00:00"
     }
    ],
    "first_seen": "2026-11-23T07:13:15.409+00:00",
-   "last_seen": "2026-12-02T09:41:27.441+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-11-23T07:13:15.409+00:00",
    "score": 14,
    "priority": "low",
@@ -5080,11 +5175,11 @@
      "type": "award",
      "type_label": "can-standard",
      "family": "TED / JOUE",
-     "fetched_at": "2026-12-02T09:42:36+00:00"
+     "fetched_at": "2026-12-02T09:47:13+00:00"
     }
    ],
    "first_seen": "2026-11-23T07:13:15.409+00:00",
-   "last_seen": "2026-12-02T09:41:27.441+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-11-23T07:13:15.409+00:00",
    "score": 43,
    "priority": "medium",
@@ -5467,11 +5562,11 @@
      "type": "call",
      "type_label": "cn-standard",
      "family": "TED / JOUE",
-     "fetched_at": "2026-12-02T09:41:47+00:00"
+     "fetched_at": "2026-12-02T09:44:56+00:00"
     }
    ],
    "first_seen": "2026-11-22T06:52:48.325+00:00",
-   "last_seen": "2026-12-02T09:41:27.441+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-11-22T06:52:48.325+00:00",
    "score": 33,
    "priority": "low",
@@ -8391,11 +8486,11 @@
      "type": "call",
      "type_label": "cn-standard",
      "family": "TED / JOUE",
-     "fetched_at": "2026-12-02T09:41:47+00:00"
+     "fetched_at": "2026-12-02T09:44:56+00:00"
     }
    ],
    "first_seen": "2026-11-20T10:15:58.451+00:00",
-   "last_seen": "2026-12-02T09:41:27.441+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-11-20T10:15:58.451+00:00",
    "score": 55,
    "priority": "high",
@@ -10828,11 +10923,11 @@
      "type": "award",
      "type_label": "can-standard",
      "family": "TED / JOUE",
-     "fetched_at": "2026-12-02T09:41:47+00:00"
+     "fetched_at": "2026-12-02T09:44:56+00:00"
     }
    ],
    "first_seen": "2026-11-20T10:15:58.451+00:00",
-   "last_seen": "2026-12-02T09:41:27.441+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-11-20T10:15:58.451+00:00",
    "score": 18,
    "priority": "low",
@@ -13680,7 +13775,7 @@
      "type": "call",
      "type_label": "cn-standard",
      "family": "TED / JOUE",
-     "fetched_at": "2026-12-02T09:41:47+00:00"
+     "fetched_at": "2026-12-02T09:44:56+00:00"
     },
     {
      "source": "TED",
@@ -13704,7 +13799,7 @@
     }
    ],
    "first_seen": "2026-11-20T10:15:58.451+00:00",
-   "last_seen": "2026-12-02T09:41:27.441+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-11-20T10:15:58.451+00:00",
    "score": 16,
    "priority": "low",
@@ -14736,11 +14831,11 @@
      "type": "call",
      "type_label": "cn-social",
      "family": "TED / JOUE",
-     "fetched_at": "2026-12-02T09:41:47+00:00"
+     "fetched_at": "2026-12-02T09:44:56+00:00"
     }
    ],
    "first_seen": "2026-11-20T10:15:58.451+00:00",
-   "last_seen": "2026-12-02T09:41:27.441+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-11-20T10:15:58.451+00:00",
    "score": 20,
    "priority": "low",
@@ -15593,11 +15688,11 @@
      "type": "call",
      "type_label": "cn-standard",
      "family": "TED / JOUE",
-     "fetched_at": "2026-12-02T09:41:47+00:00"
+     "fetched_at": "2026-12-02T09:44:56+00:00"
     }
    ],
    "first_seen": "2026-11-20T10:15:58.451+00:00",
-   "last_seen": "2026-12-02T09:41:27.441+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-11-20T10:15:58.451+00:00",
    "score": 30,
    "priority": "low",
@@ -16085,6 +16180,7 @@
      "fetched_at": "2026-11-20T13:41:16+00:00"
     }
    ],
+   "award_published": "2025-12-08",
    "first_seen": "2026-11-20T10:15:58.451+00:00",
    "last_seen": "2026-11-20T13:40:51.664+00:00",
    "last_changed": "2026-11-20T10:15:58.451+00:00",
@@ -16107,6 +16203,7 @@
    "matched_queries": [
     "CPV conseil financier"
    ],
+   "related_award": "TED:813819-2025",
    "description": "The National Treasury Management Agency (NTMA) is seeking tenders for appointment to a Multi-Party Framework for the provision of Corporate Finance Services and Financial Transaction Support Services. Please see the RFT attached to this notice for further information."
   },
   {
@@ -18675,12 +18772,12 @@
      "type": "award",
      "type_label": "can-standard",
      "family": "TED / JOUE",
-     "fetched_at": "2026-12-02T09:41:47+00:00"
+     "fetched_at": "2026-12-02T09:44:56+00:00"
     }
    ],
    "award_published": "2026-11-24",
    "first_seen": "2026-11-20T10:15:58.451+00:00",
-   "last_seen": "2026-12-02T09:41:27.441+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-11-24T06:57:33.776+00:00",
    "score": 30,
    "priority": "low",
@@ -22445,11 +22542,11 @@
      "type": "call",
      "type_label": "cn-standard",
      "family": "TED / JOUE",
-     "fetched_at": "2026-12-02T09:41:47+00:00"
+     "fetched_at": "2026-12-02T09:44:56+00:00"
     }
    ],
    "first_seen": "2026-11-20T10:15:58.451+00:00",
-   "last_seen": "2026-12-02T09:41:27.441+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-11-20T10:15:58.451+00:00",
    "score": 27,
    "priority": "low",
@@ -26669,7 +26766,7 @@
     }
    ],
    "first_seen": "2026-11-19T11:00:31.599+00:00",
-   "last_seen": "2026-12-02T09:44:10.652+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-11-20T10:15:58.451+00:00",
    "score": 65,
    "priority": "high",
@@ -29326,7 +29423,7 @@
      "type": "award",
      "type_label": "can-modif",
      "family": "TED / JOUE",
-     "fetched_at": "2026-12-02T09:41:47+00:00"
+     "fetched_at": "2026-12-02T09:44:56+00:00"
     },
     {
      "source": "TED",
@@ -29340,7 +29437,7 @@
     }
    ],
    "first_seen": "2026-11-20T10:15:58.451+00:00",
-   "last_seen": "2026-12-02T09:41:27.441+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-11-20T10:15:58.451+00:00",
    "score": 10,
    "priority": "low",
@@ -32353,7 +32450,7 @@
      "type": "call",
      "type_label": "cn-standard",
      "family": "TED / JOUE",
-     "fetched_at": "2026-12-02T09:41:47+00:00"
+     "fetched_at": "2026-12-02T09:44:56+00:00"
     },
     {
      "source": "TED",
@@ -32377,7 +32474,7 @@
     }
    ],
    "first_seen": "2026-11-20T10:15:58.451+00:00",
-   "last_seen": "2026-12-02T09:41:27.441+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-11-20T10:15:58.451+00:00",
    "score": 12,
    "priority": "low",
@@ -34295,11 +34392,11 @@
      "type": "call",
      "type_label": "cn-standard",
      "family": "TED / JOUE",
-     "fetched_at": "2026-12-02T09:41:47+00:00"
+     "fetched_at": "2026-12-02T09:44:56+00:00"
     }
    ],
    "first_seen": "2026-11-20T10:15:58.451+00:00",
-   "last_seen": "2026-12-02T09:41:27.441+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-11-20T10:15:58.451+00:00",
    "score": 38,
    "priority": "medium",
@@ -35380,11 +35477,11 @@
      "type": "call",
      "type_label": "Avis de marché",
      "family": "Marchés européens",
-     "fetched_at": "2026-12-02T09:41:27+00:00"
+     "fetched_at": "2026-12-02T09:44:43+00:00"
     }
    ],
    "first_seen": "2026-11-20T10:15:58.451+00:00",
-   "last_seen": "2026-12-02T09:41:27.441+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-11-20T10:15:58.451+00:00",
    "score": 23,
    "priority": "low",
@@ -39350,7 +39447,7 @@
      "type": "call",
      "type_label": "Avis de marché",
      "family": "Marchés européens",
-     "fetched_at": "2026-12-02T09:41:27+00:00"
+     "fetched_at": "2026-12-02T09:44:43+00:00"
     },
     {
      "source": "TED",
@@ -39360,11 +39457,11 @@
      "type": "call",
      "type_label": "cn-social",
      "family": "TED / JOUE",
-     "fetched_at": "2026-12-02T09:41:47+00:00"
+     "fetched_at": "2026-12-02T09:44:56+00:00"
     }
    ],
    "first_seen": "2026-11-20T10:15:58.451+00:00",
-   "last_seen": "2026-12-02T09:41:27.441+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-11-20T10:15:58.451+00:00",
    "score": 29,
    "priority": "low",
@@ -63801,7 +63898,7 @@
      "type": "award",
      "type_label": "can-social",
      "family": "TED / JOUE",
-     "fetched_at": "2026-12-02T09:41:47+00:00"
+     "fetched_at": "2026-12-02T09:45:08+00:00"
     },
     {
      "source": "TED",
@@ -63811,7 +63908,7 @@
      "type": "award",
      "type_label": "can-social",
      "family": "TED / JOUE",
-     "fetched_at": "2026-12-02T09:41:47+00:00"
+     "fetched_at": "2026-12-02T09:45:08+00:00"
     },
     {
      "source": "TED",
@@ -63821,11 +63918,31 @@
      "type": "award",
      "type_label": "can-social",
      "family": "TED / JOUE",
-     "fetched_at": "2026-12-01T13:19:48+00:00"
+     "fetched_at": "2026-12-02T09:45:08+00:00"
+    },
+    {
+     "source": "TED",
+     "source_id": "197589-2026",
+     "url": "https://ted.europa.eu/fr/notice/-/detail/197589-2026",
+     "pub": "2026-03-23",
+     "type": "award",
+     "type_label": "can-social",
+     "family": "TED / JOUE",
+     "fetched_at": "2026-12-02T09:45:08+00:00"
+    },
+    {
+     "source": "TED",
+     "source_id": "25863-2026",
+     "url": "https://ted.europa.eu/fr/notice/-/detail/25863-2026",
+     "pub": "2026-01-14",
+     "type": "award",
+     "type_label": "can-social",
+     "family": "TED / JOUE",
+     "fetched_at": "2026-12-02T09:45:08+00:00"
     }
    ],
    "first_seen": "2026-11-20T10:15:58.451+00:00",
-   "last_seen": "2026-12-02T09:41:27.441+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-11-20T10:15:58.451+00:00",
    "score": 24,
    "priority": "low",
@@ -63860,13 +63977,22 @@
     "CPV juridiques",
     "legal services",
     "legal advisory",
-    "concurrent : Clifford Chance"
+    "concurrent : Clifford Chance",
+    "concurrent : A&O Shearman",
+    "concurrent : White & Case",
+    "concurrent : Dentons"
    ],
    "competitors": [
-    "Clifford Chance"
+    "Clifford Chance",
+    "A&O Shearman",
+    "White & Case",
+    "Dentons"
    ],
    "competitor_evidence": {
-    "Clifford Chance": "mentionné"
+    "Clifford Chance": "mentionné",
+    "A&O Shearman": "mentionné",
+    "White & Case": "mentionné",
+    "Dentons": "mentionné"
    },
    "description": "Předmětem plnění veřejné zakázky je zejména (i) příprava smluvní dokumentace pro poskytování úvěrů a jiných bankovních produktů Zadavatele, včetně revize pojistných smluv s Exportní garanční a pojišťovací společností, a.s. či jinými pojistiteli komerčních a teritoriálních rizik působících na soukromém pojistném trhu, (ii) příprava zajišťovací dokumentace, (iii) příprava právních stanovisek a (iv) poskytování souvisejících právních služeb, vždy podle právního řádu státu určeného Zadavatelem. Požadované služby musí být ze strany dodavatelů poskytovány s přihlédnutím k relevantním ustanovením zákona č. 58/1995 Sb., o pojišťování a financování vývozu se státní podporou, ve znění pozdějších předp"
   },
@@ -65974,12 +66100,12 @@
      "type": "award",
      "type_label": "can-standard",
      "family": "TED / JOUE",
-     "fetched_at": "2026-12-02T09:41:47+00:00"
+     "fetched_at": "2026-12-02T09:44:56+00:00"
     }
    ],
    "award_published": "2026-11-25",
    "first_seen": "2026-11-20T10:15:58.451+00:00",
-   "last_seen": "2026-12-02T09:41:27.441+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-11-25T07:00:26.919+00:00",
    "score": 28,
    "priority": "low",
@@ -66595,11 +66721,11 @@
      "type": "award",
      "type_label": "can-standard",
      "family": "TED / JOUE",
-     "fetched_at": "2026-12-01T13:19:48+00:00"
+     "fetched_at": "2026-12-02T09:45:08+00:00"
     }
    ],
    "first_seen": "2026-11-20T10:15:58.451+00:00",
-   "last_seen": "2026-12-02T09:41:27.441+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-11-20T10:15:58.451+00:00",
    "score": 28,
    "priority": "low",
@@ -66638,13 +66764,19 @@
     "conseil juridique",
     "legal services",
     "legal advisory",
-    "concurrent : Clifford Chance"
+    "concurrent : Clifford Chance",
+    "concurrent : White & Case",
+    "concurrent : Dentons"
    ],
    "competitors": [
-    "Clifford Chance"
+    "Clifford Chance",
+    "White & Case",
+    "Dentons"
    ],
    "competitor_evidence": {
-    "Clifford Chance": "mentionné"
+    "Clifford Chance": "mentionné",
+    "White & Case": "mentionné",
+    "Dentons": "mentionné"
    },
    "description": "Předmětem této veřejné zakázky je uzavření rámcových dohod pro části A, B, C a D veřejné zakázky s více dodavateli pro účely poskytování právních služeb zadavateli, které jsou blíže vymezeny v zadávací dokumentaci. Část E veřejné zakázky je předmětem zadávacího řízení vedeného odděleně od tohoto zadávacího řízení pro části A, B, C a D."
   },
@@ -71226,7 +71358,7 @@
    ],
    "award_published": "2026-11-23",
    "first_seen": "2026-11-19T11:00:31.599+00:00",
-   "last_seen": "2026-12-02T09:44:10.652+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-12-02T09:38:45.679+00:00",
    "score": 53,
    "priority": "high",
@@ -78194,11 +78326,11 @@
      "type": "award",
      "type_label": "can-social",
      "family": "TED / JOUE",
-     "fetched_at": "2026-12-02T09:41:47+00:00"
+     "fetched_at": "2026-12-02T09:45:08+00:00"
     }
    ],
    "first_seen": "2026-12-02T09:38:45.679+00:00",
-   "last_seen": "2026-12-02T09:41:27.441+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-12-02T09:38:45.679+00:00",
    "score": 10,
    "priority": "low",
@@ -78221,8 +78353,18 @@
    ],
    "has_legal_signal": true,
    "matched_queries": [
-    "legal services"
+    "legal services",
+    "concurrent : A&O Shearman",
+    "concurrent : White & Case"
    ],
+   "competitors": [
+    "A&O Shearman",
+    "White & Case"
+   ],
+   "competitor_evidence": {
+    "A&O Shearman": "mentionné",
+    "White & Case": "mentionné"
+   },
    "description": "Předmětem Veřejné zakázky je uzavření Smlouvy o poskytování právních služeb s Vybranými dodavateli v EHP. S každým vybraným Dodavatelem uzavře každý člen sdružení zadavatelů dle odst. 3.1 ZD samostatnou Smlouvu."
   },
   {
@@ -78939,7 +79081,7 @@
     }
    ],
    "first_seen": "2026-11-19T11:00:31.599+00:00",
-   "last_seen": "2026-12-02T09:44:10.652+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-12-02T09:38:45.679+00:00",
    "score": 35,
    "priority": "low",
@@ -79266,6 +79408,68 @@
    "description": "Assurance « dommages-ouvrage, tous risques chantier et responsabilité civile du maitre d'ouvrage» pour garantir l'opération de réhabilitation / extension du centre hospitalier SAMUEL POZZI de BERGERAC Souscription de divers contrats d'Assurances pour garantir l'opération de réhabilitation / extension du centre hospitalier SAMUEL POZZI de Bergerac.\nLe marché est décomposé en deux lots :\n• Lot n°1 : Dommages-Ouvrage (DO) / CCRD :\no une assurance Dommages-Ouvrage et ses garanties complémentaires ;\no le cas échéant, un contrat collectif de responsabilité civile décennale (CCRD).\n• Lot n°2: TRC / RCMO :\no une assurance Tous Risques Chantier (TRC) et ses garanties complémentaires ;\no une assurance"
   },
   {
+   "id": "TED:452291-2026",
+   "origin": "auto",
+   "src": "TED",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/452291-2026",
+   "title": "Tchéquie – Services de conseil et d'évaluation – Posouzení využitelnosti evropských fondů v kombinaci s modely veřejně-soukromých partnerství (PPP) při implementaci dopravních projektů v programovém období 2028+",
+   "buyer": "Ministerstvo dopravy",
+   "country": "CZE",
+   "pub": "2026-07-01",
+   "type": "award",
+   "type_label": "can-standard",
+   "cpv": [
+    "79419000"
+   ],
+   "lots": "Posouzení využitelnosti evropských fondů v kombinaci s modely veřejně-soukromých partnerství (PPP) při implementaci dopravních projektů v programovém období 2028+ — Předmětem této veřejné zakázky je provedení analýzy možností využití evropských fondů v kombinaci s modely veřejně-soukromých partnerství (dále jen „PPP“ nebo „PPP projekty“) pro financování a realizaci projektů dopravní infrastruktury včetně vytvoření praktické příručky obsahující konkrétní doporučení pro implementaci projektů v souladu s aktuálními a připravovanými právními a administrativními požadavky Evropské unie nebo poskytovatelů dotace. Ze strany dodavatele bude dále vyžadována součinnost při vyjednávání relevantních podmínek víceletého finančního rámce formou poskytování poradenství po dobu účinnosti smlouvy na plnění této veřejné zakázky. Podrobná specifikace předmětu plnění je uvedena v příloze č. 2 zadávací dokumentace - návrh smlouvy.",
+   "family": "TED / JOUE",
+   "sources": [
+    {
+     "source": "TED",
+     "source_id": "452291-2026",
+     "url": "https://ted.europa.eu/fr/notice/-/detail/452291-2026",
+     "pub": "2026-07-01",
+     "type": "award",
+     "type_label": "can-standard",
+     "family": "TED / JOUE",
+     "fetched_at": "2026-12-02T09:45:08+00:00"
+    }
+   ],
+   "first_seen": "2026-12-02T09:44:43.704+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
+   "last_changed": "2026-12-02T09:44:43.704+00:00",
+   "score": 2,
+   "priority": "low",
+   "practices": [
+    "PPP & Concessions"
+   ],
+   "matched": [
+    "ppp"
+   ],
+   "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : PPP & Concessions · avis d'attribution (veille concurrentielle) · droit étranger (acheteur hors de France) : priorité plafonnée à moyenne.",
+   "breakdown": [
+    {
+     "label": "PPP & Concessions : ppp",
+     "points": 12
+    },
+    {
+     "label": "Type d'avis (award)",
+     "points": -10
+    }
+   ],
+   "has_legal_signal": false,
+   "matched_queries": [
+    "concurrent : White & Case"
+   ],
+   "competitors": [
+    "White & Case"
+   ],
+   "competitor_evidence": {
+    "White & Case": "mentionné"
+   },
+   "description": "Předmětem této veřejné zakázky je provedení analýzy možností využití evropských fondů v kombinaci s modely veřejně-soukromých partnerství (dále jen „PPP“ nebo „PPP projekty“) pro financování a realizaci projektů dopravní infrastruktury včetně vytvoření praktické příručky obsahující konkrétní doporučení pro implementaci projektů v souladu s aktuálními a připravovanými právními a administrativními požadavky Evropské unie nebo poskytovatelů dotace. Ze strany dodavatele bude dále vyžadována součinnost při vyjednávání relevantních podmínek víceletého finančního rámce formou poskytování poradenství po dobu účinnosti smlouvy na plnění této veřejné zakázky. Podrobná specifikace předmětu plnění je uv"
+  },
+  {
    "id": "BOAMP:26-62428",
    "origin": "auto",
    "src": "BOAMP",
@@ -79362,7 +79566,7 @@
     }
    ],
    "first_seen": "2026-11-19T11:00:31.599+00:00",
-   "last_seen": "2026-12-02T09:44:10.652+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-11-19T11:00:31.599+00:00",
    "score": 10,
    "priority": "low",
@@ -79419,7 +79623,7 @@
     }
    ],
    "first_seen": "2026-11-19T11:00:31.599+00:00",
-   "last_seen": "2026-12-02T09:44:10.652+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-11-19T11:00:31.599+00:00",
    "score": 30,
    "priority": "low",
@@ -79479,7 +79683,7 @@
     }
    ],
    "first_seen": "2026-11-19T11:00:31.599+00:00",
-   "last_seen": "2026-12-02T09:44:10.652+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-11-19T11:00:31.599+00:00",
    "score": 30,
    "priority": "low",
@@ -79511,6 +79715,132 @@
    ]
   },
   {
+   "id": "TED:363647-2026",
+   "origin": "auto",
+   "src": "TED",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/363647-2026",
+   "title": "Lituanie – Services juridiques – (2024-GSC-512) Teisinės paslaugos (teisės konsultacijos (patarimai teisės klausimais), teisinę reikšmę turinčių dokumentų rengimas, atstovavimas teisės klausimais (seno CVP IS numeris: 734697)",
+   "buyer": "UAB Ignitis grupės paslaugų centras (PV)",
+   "country": "LTU",
+   "pub": "2026-05-28",
+   "type": "award",
+   "type_label": "can-standard",
+   "cpv": [
+    "79100000"
+   ],
+   "lots": "Paslaugos (teisės konsultacijos (patarimai teisės klausimais), teisinę reikšmę turinčių dokumentų rengimas, atstovavimas teisės klausimais) verslo teisės srityje pagal Jungtinės Didžiosios Britanijos ir Šiaurės Airijos Karalystės, Lenkijos Respublikos teisę / Paslaugos (teisės konsultacijos (patarimai teisės klausimais), teisinę reikšmę turinčių dokumentų rengimas, atstovavimas teisės klausimais) verslo teisės srityje pagal Suomijos Respublikos, Švedijos Karalystės teisę / Paslaugos (teisės konsultacijos (patarimai teisės klausimais), teisinę reikšmę turinčių dokumentų rengimas, atstovavimas teisės klausimais) verslo teisės srityje pagal Liuksemburgo Didžiosios Hercogystės, Nyderlandų Karalystės, Vokietijos Federacinės Respublikos, Italijos Respublikos teisę",
+   "family": "TED / JOUE",
+   "sources": [
+    {
+     "source": "TED",
+     "source_id": "363647-2026",
+     "url": "https://ted.europa.eu/fr/notice/-/detail/363647-2026",
+     "pub": "2026-05-28",
+     "type": "award",
+     "type_label": "can-standard",
+     "family": "TED / JOUE",
+     "fetched_at": "2026-12-02T09:45:08+00:00"
+    }
+   ],
+   "first_seen": "2026-12-02T09:44:43.704+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
+   "last_changed": "2026-12-02T09:44:43.704+00:00",
+   "score": 10,
+   "priority": "low",
+   "practices": [
+    "Conseil juridique général"
+   ],
+   "matched": [
+    "services juridiques"
+   ],
+   "why": "Mission juridique/conseil (« services juridiques ») · avis d'attribution (veille concurrentielle) · droit étranger (acheteur hors de France) : priorité plafonnée à moyenne.",
+   "breakdown": [
+    {
+     "label": "Mission juridique : services juridiques",
+     "points": 20
+    },
+    {
+     "label": "Type d'avis (award)",
+     "points": -10
+    }
+   ],
+   "has_legal_signal": true,
+   "matched_queries": [
+    "concurrent : Dentons"
+   ],
+   "competitors": [
+    "Dentons"
+   ],
+   "competitor_evidence": {
+    "Dentons": "mentionné"
+   },
+   "lot_count": 3,
+   "description": "(2024-GSC-512) Teisinės paslaugos (teisės konsultacijos (patarimai teisės klausimais), teisinę reikšmę turinčių dokumentų rengimas, atstovavimas teisės klausimais (seno CVP IS numeris: 734697)"
+  },
+  {
+   "id": "TED:353844-2026",
+   "origin": "auto",
+   "src": "TED",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/353844-2026",
+   "title": "Belgique – Services de représentation légale – Raamovereenkomst voor juridische bijstand en vertegenwoordiging voor rechtbanken en andere instanties van geschillenbeslechting",
+   "buyer": "Vlaamse Overheid",
+   "country": "BEL",
+   "pub": "2026-05-26",
+   "type": "award",
+   "type_label": "can-standard",
+   "cpv": [
+    "79112000"
+   ],
+   "lots": "VEKA/Staf/KK/2025_01 - 1 / VEKA/Staf/KK/2025_01 - 2 / VEKA/Staf/KK/2025_01 - 3 / VEKA/Staf/KK/2025_01 - 4 — Perceel 1: Betwistingen betreffende administratieve sancties opgelegd door het VLAAMS ENERGIE- EN KLIMAATAGENTSCHAP Het VLAAMS ENERGIE- EN KLIMAATAGENTSCHAP is bevoegd voor het opleggen van de administratieve geldboetes, vermeld in hoofdstuk IV van Titel XIII van het Energiedecreet van 8 mei 2009. Dit betreffen o.a. en niet gelimiteerd tot de administratieve geldboetes betreffende: - Administratieve sancties wegens overtreding van de maatregelen en verplichtingen inzake de bevordering van het gebruik van hernieuwbare energiebronnen, warmtekrachtkoppeling en het rationeel energiegebruik; - Administratieve sancties wegens overtreding of niet-naleving van de energieprestatieregelgeving; - Administratieve sanctie wegens overtreding of niet-naleving van de energieprestatieregelgeving bij bestaande gebouwen; - Administratieve sanctie wegens de niet-naleving van het gebruiksverbod op bepaalde verwarmingsinstallaties, technische installaties en technische bouwsystemen, en gebouwautomatisering en -controlesystemen; - Administratieve sancties wegens overtreding of niet-naleving van de verplichtingen betreffende energieprestatiecertificaten; - Procedure en administratieve geldboete bij energiefraude; - Administratieve sanctie wegens niet-naleving van de eisen bij elektromobiliteit; - Administratieve sancties wegens overtreding van de voorwaarden waartegen de steunmaatregelen inzake energetische renovaties zijn verleend; - Administratieve sancties wegens overtreding of niet-naleving van de verplichtingen aangaande het rationaliseren en gebruik te maken van hernieuwbare energietechnologieën door ondernemingen, niet-commerciële instellingen en publiekrechtelijke rechtspersonen; - Administratieve sancties wegens niet-naleving van de verplichtingen inzake het publiek beschikbaar stellen van gegevens door openbare besturen; - Administratieve sancties wegens overtreding of niet",
+   "family": "TED / JOUE",
+   "sources": [
+    {
+     "source": "TED",
+     "source_id": "353844-2026",
+     "url": "https://ted.europa.eu/fr/notice/-/detail/353844-2026",
+     "pub": "2026-05-26",
+     "type": "award",
+     "type_label": "can-standard",
+     "family": "TED / JOUE",
+     "fetched_at": "2026-12-02T09:45:08+00:00"
+    }
+   ],
+   "first_seen": "2026-12-02T09:44:43.704+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
+   "last_changed": "2026-12-02T09:44:43.704+00:00",
+   "score": 0,
+   "priority": "low",
+   "practices": [
+    "Energie, Nucleaire & Renouvelables"
+   ],
+   "matched": [
+    "energie"
+   ],
+   "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : Energie, Nucleaire & Renouvelables · avis d'attribution (veille concurrentielle) · droit étranger (acheteur hors de France) : priorité plafonnée à moyenne.",
+   "breakdown": [
+    {
+     "label": "Energie, Nucleaire & Renouvelables : energie",
+     "points": 6
+    },
+    {
+     "label": "Type d'avis (award)",
+     "points": -10
+    }
+   ],
+   "has_legal_signal": false,
+   "matched_queries": [
+    "concurrent : Dentons"
+   ],
+   "competitors": [
+    "Dentons"
+   ],
+   "competitor_evidence": {
+    "Dentons": "mentionné"
+   },
+   "lot_count": 16,
+   "description": "Het voorwerp van deze raamovereenkomst bestaat uit het verlenen van juridische ondersteuning door advocaten. Het VLAAMS ENERGIE- EN KLIMAATAGENTSCHAP kan gedurende de looptijd van de overeenkomst, één van de advocaten/advocatenassociaties waarmee de opdracht wordt gesloten (beperkt aantal per perceel, die minstens een score van 65 behalen), ermee belasten om haar in een welbepaald geschil voor de gerechtelijke instanties of andere instanties van geschillenbeslechting te vertegenwoordigen (curatief), of om haar gericht juridisch advies te verstrekken met betrekking tot problematieken die mogelijks tot rechtszaken aanleiding kunnen geven (preventief), of om met betrekking tot deze materie alge"
+  },
+  {
    "id": "BOAMP:26-49321",
    "origin": "auto",
    "src": "BOAMP",
@@ -79537,7 +79867,7 @@
      "type": "award",
      "type_label": "Résultat de marché",
      "family": "Marchés européens",
-     "fetched_at": "2026-12-01T13:19:48+00:00"
+     "fetched_at": "2026-12-02T09:45:08+00:00"
     },
     {
      "source": "BOAMP",
@@ -79547,7 +79877,7 @@
      "type": "award",
      "type_label": "Résultat de marché",
      "family": "Marchés européens",
-     "fetched_at": "2026-12-01T13:19:48+00:00"
+     "fetched_at": "2026-12-02T09:45:08+00:00"
     },
     {
      "source": "TED",
@@ -79557,7 +79887,7 @@
      "type": "award",
      "type_label": "can-standard",
      "family": "TED / JOUE",
-     "fetched_at": "2026-12-01T13:19:48+00:00"
+     "fetched_at": "2026-12-02T09:45:08+00:00"
     },
     {
      "source": "TED",
@@ -79567,11 +79897,11 @@
      "type": "award",
      "type_label": "can-standard",
      "family": "TED / JOUE",
-     "fetched_at": "2026-12-01T13:19:48+00:00"
+     "fetched_at": "2026-12-02T09:45:08+00:00"
     }
    ],
    "first_seen": "2026-12-01T13:13:21.950+00:00",
-   "last_seen": "2026-12-01T13:19:11.855+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-12-01T13:13:21.950+00:00",
    "score": 50,
    "priority": "high",
@@ -79615,15 +79945,24 @@
    ],
    "has_legal_signal": true,
    "matched_queries": [
-    "concurrent : Clifford Chance"
+    "concurrent : Clifford Chance",
+    "concurrent : A&O Shearman",
+    "concurrent : White & Case",
+    "concurrent : Watson Farley & Williams",
+    "concurrent : Dentons",
+    "concurrent : Norton Rose Fulbright",
+    "concurrent : Reed Smith"
    ],
+   "dce_url": "https://www.achatpublic.com/sdm/ent2/gen/index.jsp",
+   "dce_kind": "profil",
    "competitors": [
     "Clifford Chance",
     "A&O Shearman",
     "White & Case",
     "Watson Farley & Williams",
     "Dentons",
-    "Norton Rose Fulbright"
+    "Norton Rose Fulbright",
+    "Reed Smith"
    ],
    "competitor_evidence": {
     "Clifford Chance": "mentionné",
@@ -79631,7 +79970,8 @@
     "White & Case": "mentionné",
     "Watson Farley & Williams": "mentionné",
     "Dentons": "mentionné",
-    "Norton Rose Fulbright": "mentionné"
+    "Norton Rose Fulbright": "mentionné",
+    "Reed Smith": "mentionné"
    },
    "lot_count": 17,
    "description": "Bpifrance Assurance Export SVMH AVOCATS LYON Allen Overy Shearman Sterling LLP White & Case LLP Watson Farley & Williams LLP Dentons UK and Middle East LLP Clifford Chance LLP Norton Rose Fulbright Stephenson Harwood AARPI f523a8e7-c7c8-40d4-93ae-a1750d68a192 Prestations de conseil et de représentation juridique liées à la mise en œuvre et au suivi du financement des avions Airbus La consultation a pour objet de selectionner des cabinets d'avocats pour réaliser : - des prestations de conseil juridique (i.) pour structurer et rédiger, examiner et négocier la documentation relative aux Transactions Airbus Concernées, et (ii.) en ce qui concerne le suivi et la gestion continus de ces Transactio"
@@ -79819,7 +80159,7 @@
     }
    ],
    "first_seen": "2026-11-19T11:00:31.599+00:00",
-   "last_seen": "2026-12-02T09:44:10.652+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-11-19T11:00:31.599+00:00",
    "score": 25,
    "priority": "low",
@@ -79872,7 +80212,7 @@
    ],
    "award_published": "2026-10-14",
    "first_seen": "2026-11-19T11:00:31.599+00:00",
-   "last_seen": "2026-12-02T09:44:10.652+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-11-19T11:00:31.599+00:00",
    "score": 34,
    "priority": "low",
@@ -79938,7 +80278,7 @@
     }
    ],
    "first_seen": "2026-11-19T11:00:31.599+00:00",
-   "last_seen": "2026-12-02T09:44:10.652+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-11-19T11:00:31.599+00:00",
    "score": 25,
    "priority": "low",
@@ -79988,7 +80328,7 @@
     }
    ],
    "first_seen": "2026-11-19T11:00:31.599+00:00",
-   "last_seen": "2026-12-02T09:44:10.652+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-11-19T11:00:31.599+00:00",
    "score": 30,
    "priority": "low",
@@ -80049,7 +80389,7 @@
     }
    ],
    "first_seen": "2026-11-19T11:00:31.599+00:00",
-   "last_seen": "2026-12-02T09:44:10.652+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-11-19T11:00:31.599+00:00",
    "score": 30,
    "priority": "low",
@@ -80081,6 +80421,143 @@
    ]
   },
   {
+   "id": "TED:280403-2026",
+   "origin": "auto",
+   "src": "TED",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/280403-2026",
+   "title": "Tchéquie – Services juridiques – Právní služby pro České dráhy, a.s. – 9 částí - část 7 - Finanční právo - minitendr č. 1",
+   "buyer": "České dráhy, a.s.",
+   "country": "CZE",
+   "pub": "2026-04-23",
+   "type": "award",
+   "type_label": "can-social",
+   "cpv": [
+    "79100000"
+   ],
+   "value": 4000000.0,
+   "lots": "Právní služby pro České dráhy, a.s. – 9 částí - část 7 - Finanční právo - minitendr č. 1 — Předmětem plnění je externí právní poradenství v oblasti finančního práva, tedy právní poradenství související s finančními transakcemi a zajišťováním financování společnosti České dráhy, a.s. zejména pak pokud jde o problematiku úvěrového financování, emise cenných papírů a obchodování na kapitálovém trhu, na základě uzavření Rámcových dohod vzešlých z veřejné zakázky s názvem Právní služby pro České dráhy, a.s. – 9 částí (ID TA - VZ0137859, ID v ISVZ - Z2022-014351), resp. k části 7 – Finanční právo.",
+   "family": "TED / JOUE",
+   "sources": [
+    {
+     "source": "TED",
+     "source_id": "280403-2026",
+     "url": "https://ted.europa.eu/fr/notice/-/detail/280403-2026",
+     "pub": "2026-04-23",
+     "type": "award",
+     "type_label": "can-social",
+     "family": "TED / JOUE",
+     "fetched_at": "2026-12-02T09:45:08+00:00"
+    },
+    {
+     "source": "TED",
+     "source_id": "57940-2026",
+     "url": "https://ted.europa.eu/fr/notice/-/detail/57940-2026",
+     "pub": "2026-01-27",
+     "type": "award",
+     "type_label": "can-social",
+     "family": "TED / JOUE",
+     "fetched_at": "2026-12-02T09:45:08+00:00"
+    },
+    {
+     "source": "TED",
+     "source_id": "693009-2025",
+     "url": "https://ted.europa.eu/fr/notice/-/detail/693009-2025",
+     "pub": "2025-10-21",
+     "type": "award",
+     "type_label": "can-social",
+     "family": "TED / JOUE",
+     "fetched_at": "2026-12-02T09:45:08+00:00"
+    },
+    {
+     "source": "TED",
+     "source_id": "469169-2025",
+     "url": "https://ted.europa.eu/fr/notice/-/detail/469169-2025",
+     "pub": "2025-07-17",
+     "type": "award",
+     "type_label": "can-social",
+     "family": "TED / JOUE",
+     "fetched_at": "2026-12-02T09:45:08+00:00"
+    },
+    {
+     "source": "TED",
+     "source_id": "417843-2025",
+     "url": "https://ted.europa.eu/fr/notice/-/detail/417843-2025",
+     "pub": "2025-06-27",
+     "type": "award",
+     "type_label": "can-social",
+     "family": "TED / JOUE",
+     "fetched_at": "2026-12-02T09:45:08+00:00"
+    },
+    {
+     "source": "TED",
+     "source_id": "389520-2025",
+     "url": "https://ted.europa.eu/fr/notice/-/detail/389520-2025",
+     "pub": "2025-06-17",
+     "type": "award",
+     "type_label": "can-social",
+     "family": "TED / JOUE",
+     "fetched_at": "2026-12-02T09:45:08+00:00"
+    },
+    {
+     "source": "TED",
+     "source_id": "255550-2025",
+     "url": "https://ted.europa.eu/fr/notice/-/detail/255550-2025",
+     "pub": "2025-04-18",
+     "type": "award",
+     "type_label": "can-social",
+     "family": "TED / JOUE",
+     "fetched_at": "2026-12-02T09:45:08+00:00"
+    },
+    {
+     "source": "TED",
+     "source_id": "434837-2024",
+     "url": "https://ted.europa.eu/fr/notice/-/detail/434837-2024",
+     "pub": "2024-07-19",
+     "type": "award",
+     "type_label": "can-social",
+     "family": "TED / JOUE",
+     "fetched_at": "2026-12-02T09:45:08+00:00"
+    }
+   ],
+   "first_seen": "2026-12-02T09:44:43.704+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
+   "last_changed": "2026-12-02T09:44:43.704+00:00",
+   "score": 18,
+   "priority": "low",
+   "practices": [
+    "Conseil juridique général"
+   ],
+   "matched": [
+    "services juridiques"
+   ],
+   "why": "Mission juridique/conseil (« services juridiques ») · avis d'attribution (veille concurrentielle) · droit étranger (acheteur hors de France) : priorité plafonnée à moyenne.",
+   "breakdown": [
+    {
+     "label": "Mission juridique : services juridiques",
+     "points": 20
+    },
+    {
+     "label": "Valeur ≥ 1 000 000 €",
+     "points": 8
+    },
+    {
+     "label": "Type d'avis (award)",
+     "points": -10
+    }
+   ],
+   "has_legal_signal": true,
+   "matched_queries": [
+    "concurrent : White & Case"
+   ],
+   "competitors": [
+    "White & Case"
+   ],
+   "competitor_evidence": {
+    "White & Case": "mentionné"
+   },
+   "description": "Předmětem plnění je externí právní poradenství v oblasti finančního práva, tedy právní poradenství související s finančními transakcemi a zajišťováním financování společnosti České dráhy, a.s. zejména pak pokud jde o problematiku úvěrového financování, emise cenných papírů a obchodování na kapitálovém trhu, na základě uzavření Rámcových dohod vzešlých z veřejné zakázky s názvem Právní služby pro České dráhy, a.s. – 9 částí (ID TA - VZ0137859, ID v ISVZ - Z2022-014351), resp. k části 7 – Finanční právo."
+  },
+  {
    "id": "TED:276665-2026",
    "origin": "manual",
    "src": "TED",
@@ -80110,7 +80587,7 @@
     }
    ],
    "first_seen": "2026-11-19T11:00:31.599+00:00",
-   "last_seen": "2026-12-02T09:44:10.652+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-11-19T11:00:31.599+00:00",
    "score": 30,
    "priority": "low",
@@ -80170,7 +80647,7 @@
     }
    ],
    "first_seen": "2026-11-19T11:00:31.599+00:00",
-   "last_seen": "2026-12-02T09:44:10.652+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-11-19T11:00:31.599+00:00",
    "score": 20,
    "priority": "low",
@@ -80329,7 +80806,7 @@
     }
    ],
    "first_seen": "2026-11-19T11:00:31.599+00:00",
-   "last_seen": "2026-12-02T09:44:10.652+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-11-19T11:00:31.599+00:00",
    "score": 25,
    "priority": "low",
@@ -80378,7 +80855,7 @@
     }
    ],
    "first_seen": "2026-11-19T11:00:31.599+00:00",
-   "last_seen": "2026-12-02T09:44:10.652+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-11-19T11:00:31.599+00:00",
    "score": 39,
    "priority": "medium",
@@ -80445,7 +80922,7 @@
     }
    ],
    "first_seen": "2026-11-19T11:00:31.599+00:00",
-   "last_seen": "2026-12-02T09:44:10.652+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-11-19T11:00:31.599+00:00",
    "score": 47,
    "priority": "medium",
@@ -80575,7 +81052,7 @@
     }
    ],
    "first_seen": "2026-11-19T11:00:31.599+00:00",
-   "last_seen": "2026-12-02T09:44:10.652+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-11-19T11:00:31.599+00:00",
    "score": 30,
    "priority": "low",
@@ -80636,7 +81113,7 @@
     }
    ],
    "first_seen": "2026-11-19T11:00:31.599+00:00",
-   "last_seen": "2026-12-02T09:44:10.652+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-11-19T11:00:31.599+00:00",
    "score": 30,
    "priority": "low",
@@ -80669,6 +81146,253 @@
    "lot_count": 3
   },
   {
+   "id": "TED:115595-2026",
+   "origin": "auto",
+   "src": "TED",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/115595-2026",
+   "title": "Tchéquie – Services juridiques – Právní služby_ČR",
+   "buyer": "ČEZ, a. s. ; ČEZ Distribuce, a. s. ; ČEZ Prodej, a.s. ; ČEZ ESCO, a.s. ; Elektrárna Temelín II, a. s. ; Elektrárna Dukovany II, a. s. ; Energotrans, a.s. ; ČEZ Obnovitelné zdroje, s.r.o. ; ČEZ Teplárenská, a.s.",
+   "country": "CZE",
+   "pub": "2026-02-18",
+   "type": "award",
+   "type_label": "can-social",
+   "cpv": [
+    "79100000"
+   ],
+   "value": 1.0,
+   "lots": "Právní služby_ČR — Předmětem Veřejné zakázky je uzavření Smlouvy o poskytování právních služeb s Vybranými dodavateli",
+   "family": "TED / JOUE",
+   "sources": [
+    {
+     "source": "TED",
+     "source_id": "115595-2026",
+     "url": "https://ted.europa.eu/fr/notice/-/detail/115595-2026",
+     "pub": "2026-02-18",
+     "type": "award",
+     "type_label": "can-social",
+     "family": "TED / JOUE",
+     "fetched_at": "2026-12-02T09:45:08+00:00"
+    }
+   ],
+   "first_seen": "2026-12-02T09:44:43.704+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
+   "last_changed": "2026-12-02T09:44:43.704+00:00",
+   "score": 10,
+   "priority": "low",
+   "practices": [
+    "Conseil juridique général"
+   ],
+   "matched": [
+    "services juridiques"
+   ],
+   "why": "Mission juridique/conseil (« services juridiques ») · avis d'attribution (veille concurrentielle) · droit étranger (acheteur hors de France) : priorité plafonnée à moyenne.",
+   "breakdown": [
+    {
+     "label": "Mission juridique : services juridiques",
+     "points": 20
+    },
+    {
+     "label": "Type d'avis (award)",
+     "points": -10
+    }
+   ],
+   "has_legal_signal": true,
+   "matched_queries": [
+    "concurrent : White & Case",
+    "concurrent : Dentons"
+   ],
+   "competitors": [
+    "White & Case",
+    "Dentons"
+   ],
+   "competitor_evidence": {
+    "White & Case": "mentionné",
+    "Dentons": "mentionné"
+   },
+   "description": "Předmětem Veřejné zakázky je uzavření Smlouvy o poskytování právních služeb s Vybranými dodavateli"
+  },
+  {
+   "id": "BOAMP:26-15046",
+   "origin": "auto",
+   "src": "BOAMP",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-15046",
+   "title": "-assurer des prestations d’assistance juridique transversale  en appui à la direction de l’énergie (DGEC) cf réglement consultation",
+   "buyer": "Direction Générale de l'Energie et du Climat",
+   "country": "FRA",
+   "pub": "2026-02-13",
+   "type": "award",
+   "type_label": "Résultat de marché",
+   "cpv": [
+    "79111000"
+   ],
+   "value": 4800000.0,
+   "lots": "winner-selection-status / received-submission-type / applicability / eu-funded / no-eu-funds / Cf règlement de la consultation / award-criterion-type / Critère3  PRIX 40% / Critère 1 Adéquation des profils de l'équipe proposée et de son organisation aux prestations à assurer 30% / Critère 2 -Pertinence de la méthodologie proposée pour répondre aux enjeux et problématiques se posant dans le cadre des prestations à assurer, évaluée à partir du mémoire technique / Le présent avis d'attribution vaut mesure de publicité pour les opérateurs économiques évincés de la conclusion du contrat, qui disposent de 2 mois à compter de la publication du présesnt avis pour en contester la validité auprès du TA compétent. Le contrat, expurgé des éléments portant atteinte au secret industriel et commercial (proposition du titulaire) , est disponible sur demande à l'adresse marchés-dgec@developpemet-durable.gouv.fr / buyer-categories / framework-agreement / dps-usage / Assistance juridique relative au financement et à la régulation d'installations de production, de transport, de distribution ou de stockage d'énergie / Prestations d'assistance juridique tranversale  (droit sectoriel français et européen, droit des aides d'Etat, droit des affaires et des contrats, droit de la commande publique, droit fiscal, droit de la concurrence, droit des consommateurs) / contract-nature",
+   "family": "Marchés européens",
+   "procedure_label": "Procédure Ouverte",
+   "sources": [
+    {
+     "source": "BOAMP",
+     "source_id": "26-15046",
+     "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-15046",
+     "pub": "2026-02-13",
+     "type": "award",
+     "type_label": "Résultat de marché",
+     "family": "Marchés européens",
+     "fetched_at": "2026-12-02T09:45:08+00:00"
+    },
+    {
+     "source": "TED",
+     "source_id": "106440-2026",
+     "url": "https://ted.europa.eu/fr/notice/-/detail/106440-2026",
+     "pub": "2026-02-13",
+     "type": "award",
+     "type_label": "can-standard",
+     "family": "TED / JOUE",
+     "fetched_at": "2026-12-02T09:45:08+00:00"
+    }
+   ],
+   "first_seen": "2026-12-02T09:44:43.704+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
+   "last_changed": "2026-12-02T09:44:43.704+00:00",
+   "score": 49,
+   "priority": "medium",
+   "practices": [
+    "Energie, Nucleaire & Renouvelables",
+    "Finance & Bancaire",
+    "Project Finance & Infrastructure"
+   ],
+   "matched": [
+    "assistance juridique",
+    "stockage d'energie",
+    "financement",
+    "transport"
+   ],
+   "why": "Mission juridique/conseil (CPV 79111000 + « assistance juridique ») · domaine(s) : Energie, Nucleaire & Renouvelables, Finance & Bancaire, Project Finance & Infrastructure · avis d'attribution (veille concurrentielle).",
+   "breakdown": [
+    {
+     "label": "CPV juridique 79111000",
+     "points": 25
+    },
+    {
+     "label": "Mission juridique : assistance juridique",
+     "points": 20
+    },
+    {
+     "label": "Plafond signal juridique",
+     "points": -15
+    },
+    {
+     "label": "Energie, Nucleaire & Renouvelables : stockage d'energie",
+     "points": 12
+    },
+    {
+     "label": "Finance & Bancaire : financement",
+     "points": 6
+    },
+    {
+     "label": "Project Finance & Infrastructure : transport",
+     "points": 3
+    },
+    {
+     "label": "Valeur ≥ 1 000 000 €",
+     "points": 8
+    },
+    {
+     "label": "Type d'avis (award)",
+     "points": -10
+    }
+   ],
+   "has_legal_signal": true,
+   "matched_queries": [
+    "concurrent : White & Case"
+   ],
+   "dce_url": "https://www.marches-publics.gouv.fr/entreprise",
+   "dce_kind": "profil",
+   "competitors": [
+    "White & Case"
+   ],
+   "competitor_evidence": {
+    "White & Case": "titulaire"
+   },
+   "lot_count": 17,
+   "description": "Tribunal Administratif de Cergy-Pontoise White & Case LLP bdf791d6-9d99-42dc-a892-eb7260a5361f Assistance juridique relative au financement et à la régulation d’installations de production, de transport, de distribution ou de stockage d’énergie Le présent marché a pour objet d’assurer des prestations d’assistance juridique transversale (droit sectoriel français et européen, droit des aides d’Etat, droit des affaires et des contrats, droit de la commande publique, droit fiscal, droit de la concurrence, droit des consommateurs) en appui à la direction de l’énergie (DGEC) dans la définition et la mise en œuvre de cadres de financement et de régulation d’installations de production, de transport"
+  },
+  {
+   "id": "TED:102864-2026",
+   "origin": "auto",
+   "src": "TED",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/102864-2026",
+   "title": "Pologne – Services de conseil juridique – Doradca prawny ds. pozyskania finansowania dłużnego na budowę lotniska CPK",
+   "buyer": "Centralny Port Komunikacyjny sp. z o.o.",
+   "country": "POL",
+   "pub": "2026-02-12",
+   "type": "award",
+   "type_label": "can-standard",
+   "cpv": [
+    "79111000"
+   ],
+   "lots": "Doradca prawny ds. pozyskania finansowania dłużnego na budowę lotniska CPK — Przedmiotem Zamówienia jest zapewnienie obsługi CPK i jej spółek zależnych w zakresie doradztwa prawnego w prowadzonym procesie pozyskania finansowania dłużnego w formule project finance dla CPK.Lotnisko.",
+   "family": "TED / JOUE",
+   "sources": [
+    {
+     "source": "TED",
+     "source_id": "102864-2026",
+     "url": "https://ted.europa.eu/fr/notice/-/detail/102864-2026",
+     "pub": "2026-02-12",
+     "type": "award",
+     "type_label": "can-standard",
+     "family": "TED / JOUE",
+     "fetched_at": "2026-12-02T09:45:08+00:00"
+    }
+   ],
+   "first_seen": "2026-12-02T09:44:43.704+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
+   "last_changed": "2026-12-02T09:44:43.704+00:00",
+   "score": 35,
+   "priority": "low",
+   "practices": [
+    "Project Finance & Infrastructure"
+   ],
+   "matched": [
+    "conseil juridique",
+    "project finance"
+   ],
+   "why": "Mission juridique/conseil (CPV 79111000 + « conseil juridique ») · domaine(s) : Project Finance & Infrastructure · avis d'attribution (veille concurrentielle) · droit étranger (acheteur hors de France) : priorité plafonnée à moyenne.",
+   "breakdown": [
+    {
+     "label": "CPV juridique 79111000",
+     "points": 25
+    },
+    {
+     "label": "Mission juridique : conseil juridique",
+     "points": 20
+    },
+    {
+     "label": "Plafond signal juridique",
+     "points": -15
+    },
+    {
+     "label": "Project Finance & Infrastructure : project finance",
+     "points": 15
+    },
+    {
+     "label": "Type d'avis (award)",
+     "points": -10
+    }
+   ],
+   "has_legal_signal": true,
+   "matched_queries": [
+    "concurrent : Watson Farley & Williams"
+   ],
+   "competitors": [
+    "Watson Farley & Williams"
+   ],
+   "competitor_evidence": {
+    "Watson Farley & Williams": "mentionné"
+   },
+   "description": "1. Przedmiotem Zamówienia jest zapewnienie obsługi CPK i jej spółek zależnych w zakresie doradztwa prawnego w prowadzonym procesie pozyskania finansowania dłużnego w formule project finance dla CPK.Lotnisko. 2. Szczegółowy opis zakresu doradztwa i świadczonych usług znajduje się w OPZ stanowiącym Załącznik nr 1 do SWZ."
+  },
+  {
    "id": "BOAMP:26-13787",
    "origin": "manual",
    "src": "BOAMP",
@@ -80698,7 +81422,7 @@
     }
    ],
    "first_seen": "2026-11-19T11:00:31.599+00:00",
-   "last_seen": "2026-12-02T09:44:10.652+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-11-19T11:00:31.599+00:00",
    "score": 42,
    "priority": "medium",
@@ -80765,7 +81489,7 @@
     }
    ],
    "first_seen": "2026-11-19T11:00:31.599+00:00",
-   "last_seen": "2026-12-02T09:44:10.652+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-11-19T11:00:31.599+00:00",
    "score": 34,
    "priority": "low",
@@ -80797,6 +81521,116 @@
    ]
   },
   {
+   "id": "BOAMP:26-9864",
+   "origin": "auto",
+   "src": "BOAMP",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-9864",
+   "title": "Assistance en matière de prestations juridiques de la SLNPCA  :\nlot n°1 : « droit des collectivités territoriales et de leurs établissements publics, commande publique, droit de l'urbanisme",
+   "buyer": "SOCIETE DE LA LIGNE NOUVELLE PROVENCE COTE D'AZUR",
+   "country": "FRA",
+   "pub": "2026-01-30",
+   "type": "award",
+   "type_label": "Résultat de marché",
+   "cpv": [
+    "79100000",
+    "79110000",
+    "79111000",
+    "79140000"
+   ],
+   "value": 732000.0,
+   "lots": "winner-selection-status / received-submission-type / applicability / not-known / tendering-party / eu-funded / no-eu-funds / number-weight / award-criterion-type / Valeur technique / organization / framework-agreement / dps-usage / InternalID / Financement / Montages complexes, contractualisation, droit bancaire et financier, marchés de capitaux / contract-nature / Reconductible trois fois pour une durée de 12 mois par tacite reconduction",
+   "family": "Marchés européens",
+   "procedure_label": "Procédure Ouverte",
+   "sources": [
+    {
+     "source": "BOAMP",
+     "source_id": "26-9864",
+     "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-9864",
+     "pub": "2026-01-30",
+     "type": "award",
+     "type_label": "Résultat de marché",
+     "family": "Marchés européens",
+     "fetched_at": "2026-12-02T09:45:08+00:00"
+    },
+    {
+     "source": "TED",
+     "source_id": "69259-2026",
+     "url": "https://ted.europa.eu/fr/notice/-/detail/69259-2026",
+     "pub": "2026-01-30",
+     "type": "award",
+     "type_label": "can-standard",
+     "family": "TED / JOUE",
+     "fetched_at": "2026-12-02T09:45:08+00:00"
+    }
+   ],
+   "first_seen": "2026-12-02T09:44:43.704+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
+   "last_changed": "2026-12-02T09:44:43.704+00:00",
+   "score": 54,
+   "priority": "high",
+   "practices": [
+    "Finance & Bancaire",
+    "Capital Markets & Dette",
+    "Construction & Immobilier"
+   ],
+   "matched": [
+    "prestations juridiques",
+    "financement",
+    "bancaire",
+    "marches de capitaux",
+    "construction"
+   ],
+   "why": "Mission juridique/conseil (CPV 79111000 + « prestations juridiques ») · domaine(s) : Finance & Bancaire, Capital Markets & Dette, Construction & Immobilier · avis d'attribution (veille concurrentielle).",
+   "breakdown": [
+    {
+     "label": "CPV juridique 79111000",
+     "points": 25
+    },
+    {
+     "label": "Mission juridique : prestations juridiques",
+     "points": 20
+    },
+    {
+     "label": "Plafond signal juridique",
+     "points": -15
+    },
+    {
+     "label": "Finance & Bancaire : financement, bancaire",
+     "points": 14
+    },
+    {
+     "label": "Capital Markets & Dette : marches de capitaux",
+     "points": 12
+    },
+    {
+     "label": "Construction & Immobilier : construction",
+     "points": 4
+    },
+    {
+     "label": "Valeur ≥ 300 000 €",
+     "points": 4
+    },
+    {
+     "label": "Type d'avis (award)",
+     "points": -10
+    }
+   ],
+   "has_legal_signal": true,
+   "matched_queries": [
+    "concurrent : Dentons"
+   ],
+   "dce_url": "https://www.slnpca.fr",
+   "dce_kind": "profil",
+   "competitors": [
+    "Dentons"
+   ],
+   "competitor_evidence": {
+    "Dentons": "mentionné"
+   },
+   "lot_count": 18,
+   "description": "Avenue-Web Systèmes 350BA8D3-F353-5B19-D1EE5C7EE2039A3D SOCIETE DE LA LIGNE NOUVELLE PROVENCE COTE D'AZUR Directeur Général Tribunal administratif de Marseille 350BA8F2-B12F-04DD-0D7AAC4F15F64E9B 350BA901-FF6B-9046-5E0A9C5FE725E9CD DENTONS EUROPE AARPI f45917d2-fe84-4746-a5db-7ae8bd76a0e1 Assistance en matière de prestations juridiques de la SLNPCA  :\nlot n°1 : « droit des collectivités territoriales et de leurs établissements publics, commande publique, droit de l'urbanisme et de la construction, droit de l'environnement »\nlot n°2 : « droit fiscal  »\nlot n°3 : «montages complexes, contractualisation, droit bancaire et financier, marchés de capitaux» Pour l'accord-cadre du lot n°3 :\nMontant "
+  },
+  {
    "id": "BOAMP:26-4445",
    "origin": "manual",
    "src": "BOAMP",
@@ -80826,7 +81660,7 @@
     }
    ],
    "first_seen": "2026-11-19T11:00:31.599+00:00",
-   "last_seen": "2026-12-02T09:44:10.652+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-11-19T11:00:31.599+00:00",
    "score": 30,
    "priority": "low",
@@ -80887,7 +81721,7 @@
     }
    ],
    "first_seen": "2026-11-19T11:00:31.599+00:00",
-   "last_seen": "2026-12-02T09:44:10.652+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-11-19T11:00:31.599+00:00",
    "score": 30,
    "priority": "low",
@@ -81169,6 +82003,144 @@
    "description": "Prestations juridiques (Conseils et assistance) Avenue-Web Systèmes 90736B07-98E7-DBF1-5AD838F2EF7F00D2 ACTION LOGEMENT GROUPE DIRECTRICE GENERALE 90736B27-F4DE-7AFA-69ADD3835C80CCB3 ACTION LOGEMENT IMMOBILIER 90736B36-F749-3085-9CC950F2B4175108 Fonciere de Transformation Immobilière 90736B45-CA25-A16C-C17E1A5F38ED45B2 Opérateur National de Vente 90736B54-DE2F-84A5-FDAE31FFC821AD12 IDHEAL-RECHERCHES 90736B63-C0CD-CC6A-F4DF8C89D0BE745F LES ATELIERS DE L'INSTITUT 90736B71-B0AA-8367-0BEC9FAC0F63C7C8 ASSOCIATION FONCIERE LOGEMENT 90736B80-B57E-CB31-D67A32E00E196370 ASSOCIATION POUR L'ACCES AUX GARANTIES LOCATIVES 90736B8F-FBB4-5CE2-AC18EDD975951D55 90736B9F-FE20-FD57-FAAD204B3FDAC29E 90736BAE-E9"
   },
   {
+   "id": "TED:835419-2025",
+   "origin": "auto",
+   "src": "TED",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/835419-2025",
+   "title": "Allemagne – Services de technologies de l'information, conseil, développement de logiciels, internet et appui – Innovationsmanagement, Projektmanagement, Testautomatisierung, Testmanagement und Kundenhotline, Customizing",
+   "buyer": "Wirtschafts- und Infrastrukturbank Hessen - rechtlich unselbstständige Anstalt in der Landesbank Hessen-Thüringen Girozentrale c/o Dentons Europe (Germany) GmbH & Co. KG",
+   "country": "DEU",
+   "pub": "2025-12-16",
+   "type": "award",
+   "type_label": "can-standard",
+   "cpv": [
+    "72000000",
+    "72260000",
+    "79410000",
+    "79421000",
+    "72254000",
+    "72200000",
+    "79400000",
+    "72253000"
+   ],
+   "lots": "Innovationsmanagement / Projektmanagement / Testautomatisierung / Testmanagement und Kundenhotline / Customizing — Die Wirtschafts- und Infrastrukturbank Hessen (WIBank) benötigt Unterstützung im Bereich des Innovationsmanagements. Dafür werden die Aufträge zur Begleitung von Maßnahmen zur Erfüllung der strategischen Ziele des Innovationsmanagements und der gesamten WIBank mithilfe eines definierten Innovationsprozesses und agiler Methoden an den Auftragnehmer vergeben. Die Unterstützung umfasst das Innovationsmanagement der WIBank, das der o.g. Disziplin zugeordnet sind. Die Unterstützung bezieht sich insbesondere auf die Begleitung und Durchführung von Innovationsprojekten, welche sich aus dem bestehenden Innovationsprozesses ableiten. Zudem sollen das Innovationsmanagement und dessen Prozesse nachhaltig in der Organisation verankert und strategisch ausgebaut werden. / Der Auftraggeber benötigt Unterstützung im Bereich Projektmanagement/Projektleitung. Die Unterstützung umfasst das Projektmanagement der WIBank Projekte, die der o.g. Disziplin zugeordnet sind. Die Leistungserbringung kann in linearen als auch in agilen Vorgehensmodellen erforderlich sein. Die in den folgenden Abschnitten näher beschriebenen Leistungen im Bereich des Projektmanagements, hier Projektunterstützung, werden vom Auftraggeber benötigt und sind von der Auftragnehmerin zur Verfügung zu stellen. / Die Wirtschafts- und Infrastrukturbank Hessen (WIBank) benötigt Unterstützung im Bereich Testautomatisierung von Softwaretests. Dafür werden die nachfolgenden ITDienstleistungen und IT-Werkleistungen für die Qualitätssicherung im Bereich der Testautomatisierung, an den Auftragnehmer vergeben. Die Unterstützung umfasst mehrere Teilbereiche, die der o.g. Disziplin zugeordnet sind. Die Unterstützung soll sowohl in neuen Softwareentwicklungsprojekten als auch bei der Software-/Verfahrenspflege in bestehenden Projekten erbracht werden, wobei die Leistungserbringung in linearen als auch in agilen Vorgehe",
+   "family": "TED / JOUE",
+   "sources": [
+    {
+     "source": "TED",
+     "source_id": "835419-2025",
+     "url": "https://ted.europa.eu/fr/notice/-/detail/835419-2025",
+     "pub": "2025-12-16",
+     "type": "award",
+     "type_label": "can-standard",
+     "family": "TED / JOUE",
+     "fetched_at": "2026-12-02T09:45:08+00:00"
+    }
+   ],
+   "first_seen": "2026-12-02T09:44:43.704+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
+   "last_changed": "2026-12-02T09:44:43.704+00:00",
+   "score": 0,
+   "priority": "low",
+   "why": "Pas de signal juridique explicite — à vérifier · avis d'attribution (veille concurrentielle) · droit étranger (acheteur hors de France) : priorité plafonnée à moyenne.",
+   "breakdown": [
+    {
+     "label": "Type d'avis (award)",
+     "points": -10
+    }
+   ],
+   "has_legal_signal": false,
+   "matched_queries": [
+    "concurrent : Dentons"
+   ],
+   "competitors": [
+    "Dentons"
+   ],
+   "competitor_evidence": {
+    "Dentons": "mentionné"
+   },
+   "lot_count": 9,
+   "description": "Ziel dieses Vergabeverfahrens ist der Abschluss von Rahmenvereinbarungen zwischen der WIBank und mehreren Dienstleistern für diverse IT-Leistungen, u.a. das Testmanagement und die Testautomation sowie für Beratungsleistungen der WIBank."
+  },
+  {
+   "id": "TED:813819-2025",
+   "origin": "auto",
+   "src": "TED",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/813819-2025",
+   "title": "Irlande – Services juridiques – 2025PR033 Request for Tenders (RFT) for appointment to a Multi-Party Framework for the provision of Legal Services to the NTMA",
+   "buyer": "National Treasury Management Agency (NTMA)",
+   "country": "IRL",
+   "pub": "2025-12-08",
+   "type": "award",
+   "type_label": "can-social",
+   "cpv": [
+    "79100000",
+    "79110000",
+    "79111000",
+    "79112000",
+    "79130000",
+    "79140000"
+   ],
+   "value": 0.0,
+   "lots": "2025PR033 Request for Tenders (RFT) for appointment to a Multi-Party Framework for the provision of Legal Services to the NTMA — The National Treasury Management Agency (NTMA) is seeking tenders for the provision of legal services in connection with matters governed by the laws of Luxembourg. Please see the RFT attached to this notice for further information.",
+   "family": "TED / JOUE",
+   "sources": [
+    {
+     "source": "TED",
+     "source_id": "813819-2025",
+     "url": "https://ted.europa.eu/fr/notice/-/detail/813819-2025",
+     "pub": "2025-12-08",
+     "type": "award",
+     "type_label": "can-social",
+     "family": "TED / JOUE",
+     "fetched_at": "2026-12-02T09:45:08+00:00"
+    }
+   ],
+   "first_seen": "2026-12-02T09:44:43.704+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
+   "last_changed": "2026-12-02T09:44:43.704+00:00",
+   "score": 20,
+   "priority": "low",
+   "practices": [
+    "Conseil juridique général"
+   ],
+   "matched": [
+    "services juridiques",
+    "legal services"
+   ],
+   "why": "Mission juridique/conseil (CPV 79111000 + « services juridiques ») · avis d'attribution (veille concurrentielle) · droit étranger (acheteur hors de France) : priorité plafonnée à moyenne.",
+   "breakdown": [
+    {
+     "label": "CPV juridique 79111000",
+     "points": 25
+    },
+    {
+     "label": "Mission juridique : services juridiques, legal services",
+     "points": 20
+    },
+    {
+     "label": "Plafond signal juridique",
+     "points": -15
+    },
+    {
+     "label": "Type d'avis (award)",
+     "points": -10
+    }
+   ],
+   "has_legal_signal": true,
+   "matched_queries": [
+    "concurrent : A&O Shearman"
+   ],
+   "competitors": [
+    "A&O Shearman"
+   ],
+   "competitor_evidence": {
+    "A&O Shearman": "mentionné"
+   },
+   "related_call": "TED:783408-2026",
+   "description": "The National Treasury Management Agency (NTMA) is seeking tenders for the provision of legal services in connection with matters governed by the laws of Luxembourg. Please see the RFT attached to this notice for further information."
+  },
+  {
    "id": "TED:784546-2025",
    "origin": "auto",
    "src": "TED",
@@ -81216,6 +82188,82 @@
    "description": "Beratung für den Vorstand im Kontext des S/4HANA-Projektes (Migration)"
   },
   {
+   "id": "TED:675900-2025",
+   "origin": "auto",
+   "src": "TED",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/675900-2025",
+   "title": "Pologne – Services juridiques – Świadczenie usług doradczych o charakterze prawnym w Projektach Drogowych, realizowanych w korytarzach autostrad A1, A2 i A4. [usługa społeczna]",
+   "buyer": "Skarb Państwa - Generalny Dyrektor Dróg Krajowych i Autostrad",
+   "country": "POL",
+   "pub": "2025-10-15",
+   "type": "award",
+   "type_label": "can-standard",
+   "cpv": [
+    "79100000",
+    "79111000"
+   ],
+   "value": 4800000.0,
+   "lots": "Świadczenie usług doradczych o charakterze prawnym w Projektach Drogowych, realizowanych w korytarzach autostrad A1, A2 i A4. [usługa społeczna] — Przedmiotem zamówienia jest Świadczenie usług doradczych o charakterze prawnym w Projektach Drogowych, realizowanych w korytarzach autostrad A1, A2 i A4. Do zadań Wykonawcy będzie należało: a) bieżące wsparcie Zamawiającego w relacjach kontraktowych z Koncesjonariuszami autostrad w korytarzu A1, A2 i A4 (między innymi: przygotowywanie stanowisk negocjacyjnych, udział w negocjacjach dot. zmian do umów koncesyjnych). b) doradztwo prawne przy realizacji inwestycji drogowych. c) ocena prawna materiałów przekazywanych przez Zamawiającego oraz przedstawicieli innych podmiotów wskazanych przez Zamawiającego, w tym w szczególności innych organów administracji publicznej oraz innych doradców zewnętrznych Zamawiającego, ze szczególnym uwzględnieniem konieczności ograniczenia ryzyka i zagrożeń dla Zamawiającego, d) udział w sporządzaniu lub ocenie umów kredytowych, umów zabezpieczeń zobowiązań finansowych, umów rozliczeń na wypadek nieważności umów bezpośrednich między Skarbem Państwa, spółkami a podmiotami finansującymi, e) doradztwo prawne przy prowadzeniu negocjacji umów i uzgodnień treści dokumentów związanych z projektami drogowymi, f) sporządzanie pisemnych opinii prawnych w zakresie związanym z realizacją projektów drogowych, g) doradztwo prawne przy prowadzeniu postępowań opartych o międzynarodowe umowy o popieraniu i wzajemnej ochronie inwestycji, h) przygotowanie projektów zmian umów o budowę, budowę i eksploatację lub tylko eksploatację autostrady, i) reprezentowanie GDDKiA przed sądami, organami administracji państwowej, samorządowej i przed innymi urzędami i instytucjami, w tym instytucjami europejskimi i międzynarodowymi, w zakresie prowadzonych postępowań, o ile nie będzie to sprzeczne z postanowieniami ustawy o Prokuratorii Generalnej. Liczba godzin pracy objętych zamówieniem wynosi: 3000 godzin.",
+   "family": "TED / JOUE",
+   "sources": [
+    {
+     "source": "TED",
+     "source_id": "675900-2025",
+     "url": "https://ted.europa.eu/fr/notice/-/detail/675900-2025",
+     "pub": "2025-10-15",
+     "type": "award",
+     "type_label": "can-standard",
+     "family": "TED / JOUE",
+     "fetched_at": "2026-12-02T09:45:08+00:00"
+    }
+   ],
+   "first_seen": "2026-12-02T09:44:43.704+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
+   "last_changed": "2026-12-02T09:44:43.704+00:00",
+   "score": 28,
+   "priority": "low",
+   "practices": [
+    "Conseil juridique général"
+   ],
+   "matched": [
+    "services juridiques"
+   ],
+   "why": "Mission juridique/conseil (CPV 79111000 + « services juridiques ») · avis d'attribution (veille concurrentielle) · droit étranger (acheteur hors de France) : priorité plafonnée à moyenne.",
+   "breakdown": [
+    {
+     "label": "CPV juridique 79111000",
+     "points": 25
+    },
+    {
+     "label": "Mission juridique : services juridiques",
+     "points": 20
+    },
+    {
+     "label": "Plafond signal juridique",
+     "points": -15
+    },
+    {
+     "label": "Valeur ≥ 1 000 000 €",
+     "points": 8
+    },
+    {
+     "label": "Type d'avis (award)",
+     "points": -10
+    }
+   ],
+   "has_legal_signal": true,
+   "matched_queries": [
+    "concurrent : Dentons"
+   ],
+   "competitors": [
+    "Dentons"
+   ],
+   "competitor_evidence": {
+    "Dentons": "mentionné"
+   },
+   "description": "Przedmiotem zamówienia jest Świadczenie usług doradczych o charakterze prawnym w Projektach Drogowych, realizowanych w korytarzach autostrad A1, A2 i A4. Do zadań Wykonawcy będzie należało: a) bieżące wsparcie Zamawiającego w relacjach kontraktowych z Koncesjonariuszami autostrad w korytarzu A1, A2 i A4 (między innymi: przygotowywanie stanowisk negocjacyjnych, udział w negocjacjach dot. zmian do umów koncesyjnych). b) doradztwo prawne przy realizacji inwestycji drogowych. c) ocena prawna materiałów przekazywanych przez Zamawiającego oraz przedstawicieli innych podmiotów wskazanych przez Zamawiającego, w tym w szczególności innych organów administracji publicznej oraz innych doradców zewnętrz"
+  },
+  {
    "id": "TED:671223-2025",
    "origin": "auto",
    "src": "TED",
@@ -81241,11 +82289,11 @@
      "type": "award",
      "type_label": "can-standard",
      "family": "TED / JOUE",
-     "fetched_at": "2026-12-01T13:19:48+00:00"
+     "fetched_at": "2026-12-02T09:45:08+00:00"
     }
    ],
    "first_seen": "2026-12-01T13:13:21.950+00:00",
-   "last_seen": "2026-12-01T13:19:11.855+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-12-01T13:13:21.950+00:00",
    "score": 26,
    "priority": "low",
@@ -81282,16 +82330,83 @@
    ],
    "has_legal_signal": true,
    "matched_queries": [
-    "concurrent : Freshfields"
+    "concurrent : Freshfields",
+    "concurrent : A&O Shearman",
+    "concurrent : Norton Rose Fulbright"
    ],
    "competitors": [
-    "Freshfields"
+    "Freshfields",
+    "A&O Shearman",
+    "Norton Rose Fulbright"
    ],
    "competitor_evidence": {
-    "Freshfields": "mentionné"
+    "Freshfields": "mentionné",
+    "A&O Shearman": "mentionné",
+    "Norton Rose Fulbright": "mentionné"
    },
    "lot_count": 6,
    "description": "The objective of this call for tenders is to award multipleoperator Framework Agreements for the provision of (i) legal advice for lending operations under German law, (ii) legal advice for venture debt operations and other similar equity or quasi equity operations under German law; and (iii) legal advice for (outofcourt and incourt) restructurings under German law"
+  },
+  {
+   "id": "TED:580808-2025",
+   "origin": "auto",
+   "src": "TED",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/580808-2025",
+   "title": "Malte – Services de conseil en matière d'acquisitions – HO/DO/2163/2025 (13414) - LEGAL CONSULTANCY SERVICES FOR THE PROCUREMENT OF LNG FOR ENEMALTA PLC",
+   "buyer": "Enemalta plc",
+   "country": "MLT",
+   "pub": "2025-09-05",
+   "type": "award",
+   "type_label": "veat",
+   "cpv": [
+    "79418000",
+    "79111000"
+   ],
+   "lots": "HO/DO/2163/2025 (13414) - LEGAL CONSULTANCY SERVICES FOR THE PROCUREMENT OF LNG FOR ENEMALTA PLC — The subject of this tender is the provision of legal consultancy services to Enemalta plc for the procurement of LNG.",
+   "family": "TED / JOUE",
+   "sources": [
+    {
+     "source": "TED",
+     "source_id": "580808-2025",
+     "url": "https://ted.europa.eu/fr/notice/-/detail/580808-2025",
+     "pub": "2025-09-05",
+     "type": "award",
+     "type_label": "veat",
+     "family": "TED / JOUE",
+     "fetched_at": "2026-12-02T09:45:08+00:00"
+    }
+   ],
+   "first_seen": "2026-12-02T09:44:43.704+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
+   "last_changed": "2026-12-02T09:44:43.704+00:00",
+   "score": 15,
+   "priority": "low",
+   "practices": [
+    "Conseil juridique général"
+   ],
+   "why": "Mission juridique/conseil (CPV 79111000) · avis d'attribution (veille concurrentielle) · droit étranger (acheteur hors de France) : priorité plafonnée à moyenne.",
+   "breakdown": [
+    {
+     "label": "CPV juridique 79111000",
+     "points": 25
+    },
+    {
+     "label": "Type d'avis (award)",
+     "points": -10
+    }
+   ],
+   "has_legal_signal": true,
+   "matched_queries": [
+    "concurrent : Norton Rose Fulbright"
+   ],
+   "competitors": [
+    "Norton Rose Fulbright"
+   ],
+   "competitor_evidence": {
+    "Norton Rose Fulbright": "mentionné"
+   },
+   "lot_count": 4,
+   "description": "The subject of this tender is the provision of legal consultancy services to Enemalta plc for the procurement of LNG."
   },
   {
    "id": "BOAMP:25-86378",
@@ -81414,6 +82529,69 @@
    "description": "Erreur dans l'avis d'attribution initial : Valeur maximale des accords-cadres dans cet avis (BT-118-NoticeResult) :  Au lieu de 2000000  lire 2400000 Mission d'assistance et de conseil juridique auprès de la sous-direction des services ferroviaires pour le projet de liaison ferroviaire « CDG Express » Tribunal administratif de Cergy-Pontoise CLIFFORD CHANCE EUROPE LLP 3349e6f9-f515-4a8c-846a-4d7cf567d48d La Direction des transports ferroviaires et fluviaux et des ports (DTFFP) de la Direction Générale des Infrastructures, des Transports et des Mobilités (DGITM) (ci après le « Pouvoir Adjudicateur » ou « Acheteur »), souhaite continuer à être assistée par un conseil juridique pour les quatre "
   },
   {
+   "id": "TED:407664-2025",
+   "origin": "auto",
+   "src": "TED",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/407664-2025",
+   "title": "France – Services de conseils et de représentation juridiques – Assistance juridique de l’Établissement de Retraite additionnelle de la Fonction publique (ERAFP)",
+   "buyer": "Etablissement de retraite additionnelle de la fonction publique",
+   "country": "FRA",
+   "pub": "2025-06-25",
+   "type": "award",
+   "type_label": "veat",
+   "cpv": [
+    "79110000"
+   ],
+   "lots": "Assistance juridique en droit des affaires / Assistance juridique en droit public — lot 1 / lot 2",
+   "family": "TED / JOUE",
+   "sources": [
+    {
+     "source": "TED",
+     "source_id": "407664-2025",
+     "url": "https://ted.europa.eu/fr/notice/-/detail/407664-2025",
+     "pub": "2025-06-25",
+     "type": "award",
+     "type_label": "veat",
+     "family": "TED / JOUE",
+     "fetched_at": "2026-12-02T09:45:08+00:00"
+    }
+   ],
+   "first_seen": "2026-12-02T09:44:43.704+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
+   "last_changed": "2026-12-02T09:44:43.704+00:00",
+   "score": 10,
+   "priority": "low",
+   "practices": [
+    "Conseil juridique général"
+   ],
+   "matched": [
+    "assistance juridique"
+   ],
+   "why": "Mission juridique/conseil (« assistance juridique ») · avis d'attribution (veille concurrentielle).",
+   "breakdown": [
+    {
+     "label": "Mission juridique : assistance juridique",
+     "points": 20
+    },
+    {
+     "label": "Type d'avis (award)",
+     "points": -10
+    }
+   ],
+   "has_legal_signal": true,
+   "matched_queries": [
+    "concurrent : A&O Shearman"
+   ],
+   "competitors": [
+    "A&O Shearman"
+   ],
+   "competitor_evidence": {
+    "A&O Shearman": "mentionné"
+   },
+   "lot_count": 3,
+   "description": "Par le présent accord-cadre, l’ERAFP souhaite faire appel à une assistance juridique pour le conseiller et, le cas échéant, le représenter dans les grands domaines d’intervention qui sont les siens : la gestion d’un régime de retraite par capitalisation dans le secteur public et la gestion financière."
+  },
+  {
    "id": "TED:390647-2025",
    "origin": "auto",
    "src": "TED",
@@ -81440,11 +82618,11 @@
      "type": "award",
      "type_label": "can-standard",
      "family": "TED / JOUE",
-     "fetched_at": "2026-12-01T13:19:48+00:00"
+     "fetched_at": "2026-12-02T09:45:08+00:00"
     }
    ],
    "first_seen": "2026-12-01T13:13:21.950+00:00",
-   "last_seen": "2026-12-01T13:19:11.855+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-12-01T13:13:21.950+00:00",
    "score": 84,
    "priority": "medium",
@@ -81507,13 +82685,22 @@
    ],
    "has_legal_signal": true,
    "matched_queries": [
-    "concurrent : Clifford Chance"
+    "concurrent : Clifford Chance",
+    "concurrent : A&O Shearman",
+    "concurrent : White & Case",
+    "concurrent : Watson Farley & Williams"
    ],
    "competitors": [
-    "Clifford Chance"
+    "Clifford Chance",
+    "A&O Shearman",
+    "White & Case",
+    "Watson Farley & Williams"
    ],
    "competitor_evidence": {
-    "Clifford Chance": "mentionné"
+    "Clifford Chance": "mentionné",
+    "A&O Shearman": "mentionné",
+    "White & Case": "mentionné",
+    "Watson Farley & Williams": "mentionné"
    },
    "lot_count": 11,
    "description": "The objective of this call for tenders is to award multiple-operator Framework Agreements for the provision of (i) legal services under English law and Italian law covering various operational areas of work for the Bank; and (ii) multi-jurisdiction legal services in respect of international project financing transactions."
@@ -81650,11 +82837,11 @@
      "type": "award",
      "type_label": "can-standard",
      "family": "TED / JOUE",
-     "fetched_at": "2026-12-01T13:19:48+00:00"
+     "fetched_at": "2026-12-02T09:45:08+00:00"
     }
    ],
    "first_seen": "2026-12-01T13:13:21.950+00:00",
-   "last_seen": "2026-12-01T13:19:11.855+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-12-01T13:13:21.950+00:00",
    "score": 44,
    "priority": "medium",
@@ -81700,13 +82887,16 @@
    ],
    "has_legal_signal": true,
    "matched_queries": [
-    "concurrent : Clifford Chance"
+    "concurrent : Clifford Chance",
+    "concurrent : A&O Shearman"
    ],
    "competitors": [
-    "Clifford Chance"
+    "Clifford Chance",
+    "A&O Shearman"
    ],
    "competitor_evidence": {
-    "Clifford Chance": "mentionné"
+    "Clifford Chance": "mentionné",
+    "A&O Shearman": "mentionné"
    },
    "lot_count": 5,
    "description": "The objective of this call for tenders is to award multiple-operator Framework Agreements for the provision of (i) legal advice for lending operations and other legal advice under Luxembourgish law, (ii) legal advice for investment fund operations and other similar equity operations under Luxembourgish law; and (iii) EU law legal advice"
@@ -81738,7 +82928,7 @@
      "type": "award",
      "type_label": "Résultat de marché",
      "family": "Marchés européens",
-     "fetched_at": "2026-12-01T13:19:48+00:00"
+     "fetched_at": "2026-12-02T09:45:08+00:00"
     },
     {
      "source": "TED",
@@ -81748,11 +82938,11 @@
      "type": "award",
      "type_label": "can-social",
      "family": "TED / JOUE",
-     "fetched_at": "2026-12-01T13:19:48+00:00"
+     "fetched_at": "2026-12-02T09:45:08+00:00"
     }
    ],
    "first_seen": "2026-12-01T13:13:21.950+00:00",
-   "last_seen": "2026-12-01T13:19:11.855+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-12-01T13:13:21.950+00:00",
    "score": 38,
    "priority": "medium",
@@ -81790,7 +82980,8 @@
    ],
    "has_legal_signal": true,
    "matched_queries": [
-    "concurrent : Clifford Chance"
+    "concurrent : Clifford Chance",
+    "concurrent : White & Case"
    ],
    "competitors": [
     "Clifford Chance",
@@ -81864,6 +83055,82 @@
     "CMS Francis Lefebvre": "mentionné"
    },
    "description": "« Prestations juridiques » - Droit social Le présent accord-cadre porte sur des prestations juridiques telles que décrites au\nCCP et destinées à répondre aux besoins du Client. Dans ce contexte, Informatique\nCDC souhaite faire appel à des prestataires externes spécialisés dans les domaines cidessous :\n- Droit social - volet individuel\n- Droit social - volet collectif\n- Droit social - volets individuel et collectif à caractère pénal"
+  },
+  {
+   "id": "TED:46172-2025",
+   "origin": "auto",
+   "src": "TED",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/46172-2025",
+   "title": "Pologne – Services de conseil juridique – Wybór doradcy prawnego do kontynuacji procesu aranżacji i pozyskania finansowania w formule project finance dla budowy morskiej farmy wiatrowej EW Baltica 2",
+   "buyer": "PGE Baltica 6 Sp. z o.o.",
+   "country": "POL",
+   "pub": "2025-01-22",
+   "type": "award",
+   "type_label": "can-standard",
+   "cpv": [
+    "79111000"
+   ],
+   "lots": "Wybór doradcy prawnego do kontynuacji procesu aranżacji i pozyskania finansowania w formule project finance dla budowy morskiej farmy wiatrowej EW Baltica 2 — POST/PGE/PGE/DZ/00358/2024",
+   "family": "TED / JOUE",
+   "sources": [
+    {
+     "source": "TED",
+     "source_id": "46172-2025",
+     "url": "https://ted.europa.eu/fr/notice/-/detail/46172-2025",
+     "pub": "2025-01-22",
+     "type": "award",
+     "type_label": "can-standard",
+     "family": "TED / JOUE",
+     "fetched_at": "2026-12-02T09:45:08+00:00"
+    }
+   ],
+   "first_seen": "2026-12-02T09:44:43.704+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
+   "last_changed": "2026-12-02T09:44:43.704+00:00",
+   "score": 35,
+   "priority": "low",
+   "practices": [
+    "Project Finance & Infrastructure"
+   ],
+   "matched": [
+    "conseil juridique",
+    "project finance"
+   ],
+   "why": "Mission juridique/conseil (CPV 79111000 + « conseil juridique ») · domaine(s) : Project Finance & Infrastructure · avis d'attribution (veille concurrentielle) · droit étranger (acheteur hors de France) : priorité plafonnée à moyenne.",
+   "breakdown": [
+    {
+     "label": "CPV juridique 79111000",
+     "points": 25
+    },
+    {
+     "label": "Mission juridique : conseil juridique",
+     "points": 20
+    },
+    {
+     "label": "Plafond signal juridique",
+     "points": -15
+    },
+    {
+     "label": "Project Finance & Infrastructure : project finance",
+     "points": 15
+    },
+    {
+     "label": "Type d'avis (award)",
+     "points": -10
+    }
+   ],
+   "has_legal_signal": true,
+   "matched_queries": [
+    "concurrent : Norton Rose Fulbright"
+   ],
+   "competitors": [
+    "Norton Rose Fulbright"
+   ],
+   "competitor_evidence": {
+    "Norton Rose Fulbright": "mentionné"
+   },
+   "lot_count": 6,
+   "description": "Przedmiotem umowy jest świadczenie przez Wykonawcę usług doradztwa prawnego w ramach uzyskania finansowania dla Projektu."
   },
   {
    "id": "TED:43771-2025",
@@ -82027,6 +83294,146 @@
    "description": "Région Auvergne Rhône-Alpes Tribunal Administratif de Lyon FIDUCIAL LEGAL BY LAMY Ernst & Young, Société d'Avocats SELARL Paillat Conti Bory SELARL CENTAURE AVOCATS Anna Maria SMOLINSKA (E.I.) SELARL LE ROY-GOURVENNEC-PRIEUR CMS Francis Lefebvre Lyon 8cdfdd80-fcb7-4fae-bd42-8b521592a3ef Procédure adaptée ouverte avec publicité et avec négociation Conseil juridique de la Région Auvergne Rhône-Alpes"
   },
   {
+   "id": "TED:37238-2025",
+   "origin": "auto",
+   "src": "TED",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/37238-2025",
+   "title": "Tchéquie – Services juridiques – Právní služby pro České dráhy, a.s. – 9 částí - část 7 - Finanční právo - minitendr č. 1",
+   "buyer": "České dráhy, a.s.",
+   "country": "CZE",
+   "pub": "2025-01-20",
+   "type": "award",
+   "type_label": "can-social",
+   "cpv": [
+    "79100000"
+   ],
+   "value": 4000000.0,
+   "lots": "Právní služby pro České dráhy, a.s. – 9 částí - část 7 - Finanční právo - minitendr č. 1 — Předmětem plnění je externí právní poradenství v oblasti finančního práva, tedy právní poradenství související s finančními transakcemi a zajišťováním financování společnosti České dráhy, a.s. zejména pak pokud jde o problematiku úvěrového financování, emise cenných papírů a obchodování na kapitálovém trhu, na základě uzavření Rámcových dohod vzešlých z veřejné zakázky s názvem Právní služby pro České dráhy, a.s. – 9 částí (ID TA - VZ0137859, ID v ISVZ - Z2022-014351), resp. k části 7 – Finanční právo.",
+   "family": "TED / JOUE",
+   "sources": [
+    {
+     "source": "TED",
+     "source_id": "37238-2025",
+     "url": "https://ted.europa.eu/fr/notice/-/detail/37238-2025",
+     "pub": "2025-01-20",
+     "type": "award",
+     "type_label": "can-social",
+     "family": "TED / JOUE",
+     "fetched_at": "2026-12-02T09:45:08+00:00"
+    }
+   ],
+   "first_seen": "2026-12-02T09:44:43.704+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
+   "last_changed": "2026-12-02T09:44:43.704+00:00",
+   "score": 18,
+   "priority": "low",
+   "practices": [
+    "Conseil juridique général"
+   ],
+   "matched": [
+    "services juridiques"
+   ],
+   "why": "Mission juridique/conseil (« services juridiques ») · avis d'attribution (veille concurrentielle) · droit étranger (acheteur hors de France) : priorité plafonnée à moyenne.",
+   "breakdown": [
+    {
+     "label": "Mission juridique : services juridiques",
+     "points": 20
+    },
+    {
+     "label": "Valeur ≥ 1 000 000 €",
+     "points": 8
+    },
+    {
+     "label": "Type d'avis (award)",
+     "points": -10
+    }
+   ],
+   "has_legal_signal": true,
+   "matched_queries": [
+    "concurrent : White & Case"
+   ],
+   "competitors": [
+    "White & Case"
+   ],
+   "competitor_evidence": {
+    "White & Case": "mentionné"
+   },
+   "description": "Předmětem plnění je externí právní poradenství v oblasti finančního práva, tedy právní poradenství související s finančními transakcemi a zajišťováním financování společnosti České dráhy, a.s. zejména pak pokud jde o problematiku úvěrového financování, emise cenných papírů a obchodování na kapitálovém trhu, na základě uzavření Rámcových dohod vzešlých z veřejné zakázky s názvem Právní služby pro České dráhy, a.s. – 9 částí (ID TA - VZ0137859, ID v ISVZ - Z2022-014351), resp. k části 7 – Finanční právo."
+  },
+  {
+   "id": "TED:1622-2025",
+   "origin": "auto",
+   "src": "TED",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/1622-2025",
+   "title": "Italie – Services juridiques – SERVIZI DI ASSISTENZA ALLA NEGOZIAZIONE DI ACCORDI CONTRATTUALI PRELIMINARI NON VINCOLANTI, SERVIZI DI DUE DILIGENCE LEGALE E ASSISTENZA LEGALE STRAGIUDIZIALE",
+   "buyer": "Enea Tech e Biomedical",
+   "country": "ITA",
+   "pub": "2025-01-02",
+   "type": "award",
+   "type_label": "can-standard",
+   "cpv": [
+    "79100000"
+   ],
+   "value": 5454500.0,
+   "lots": "SERVIZI DI ASSISTENZA ALLA NEGOZIAZIONE DI ACCORDI CONTRATTUALI PRELIMINARI NON VINCOLANTI, SERVIZI DI DUE DILIGENCE LEGALE E ASSISTENZA LEGALE STRAGIUDIZIALE -BIOMEDICO. / SERVIZI DI ASSISTENZA ALLA NEGOZIAZIONE DI ACCORDI CONTRATTUALI PRELIMINARI NON VINCOLANTI, SERVIZI DI DUE DILIGENCE LEGALE E ASSISTENZA LEGALE STRAGIUDIZIALE -TRASFERIMENTO TECNOLOGICO. — SERVIZI DI ASSISTENZA ALLA NEGOZIAZIONE DI ACCORDI CONTRATTUALI PRELIMINARI NON VINCOLANTI, SERVIZI DI DUE DILIGENCE LEGALE E ASSISTENZA LEGALE STRAGIUDIZIALE - BIOMEDICO. / SERVIZI DI ASSISTENZA ALLA NEGOZIAZIONE DI ACCORDI CONTRATTUALI PRELIMINARI NON VINCOLANTI, SERVIZI DI DUE DILIGENCE LEGALE E ASSISTENZA LEGALE STRAGIUDIZIALE-TRASFERIMENTO TECNOLOGICO.",
+   "family": "TED / JOUE",
+   "sources": [
+    {
+     "source": "TED",
+     "source_id": "1622-2025",
+     "url": "https://ted.europa.eu/fr/notice/-/detail/1622-2025",
+     "pub": "2025-01-02",
+     "type": "award",
+     "type_label": "can-standard",
+     "family": "TED / JOUE",
+     "fetched_at": "2026-12-02T09:45:08+00:00"
+    }
+   ],
+   "first_seen": "2026-12-02T09:44:43.704+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
+   "last_changed": "2026-12-02T09:44:43.704+00:00",
+   "score": 30,
+   "priority": "low",
+   "practices": [
+    "Corporate / M&A"
+   ],
+   "matched": [
+    "services juridiques",
+    "due diligence"
+   ],
+   "why": "Mission juridique/conseil (« services juridiques ») · domaine(s) : Corporate / M&A · avis d'attribution (veille concurrentielle) · droit étranger (acheteur hors de France) : priorité plafonnée à moyenne.",
+   "breakdown": [
+    {
+     "label": "Mission juridique : services juridiques",
+     "points": 20
+    },
+    {
+     "label": "Corporate / M&A : due diligence",
+     "points": 12
+    },
+    {
+     "label": "Valeur ≥ 1 000 000 €",
+     "points": 8
+    },
+    {
+     "label": "Type d'avis (award)",
+     "points": -10
+    }
+   ],
+   "has_legal_signal": true,
+   "matched_queries": [
+    "concurrent : Dentons"
+   ],
+   "competitors": [
+    "Dentons"
+   ],
+   "competitor_evidence": {
+    "Dentons": "mentionné"
+   },
+   "lot_count": 3,
+   "description": "SERVIZI DI ASSISTENZA ALLA NEGOZIAZIONE DI ACCORDI CONTRATTUALI PRELIMINARI NON VINCOLANTI, SERVIZI DI DUE DILIGENCE LEGALE E ASSISTENZA LEGALE STRAGIUDIZIALE"
+  },
+  {
    "id": "BOAMP:24-145477",
    "origin": "auto",
    "src": "BOAMP",
@@ -82116,6 +83523,92 @@
    },
    "lot_count": 31,
    "description": "Société d'Economie Mixte Locale Sorégies (86) TRIBUNAL ADMINISTRATIF DE POITIERS CMS FRANCIS LEFEBVRE SEBAN ET ASSOCIES d88e6d47-cf43-4f21-abd2-28b62c82cdfd spec-rights-entity Prestations d’assistances juridiques Cf. dossier de consultation"
+  },
+  {
+   "id": "BOAMP:24-138375",
+   "origin": "auto",
+   "src": "BOAMP",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:24-138375",
+   "title": "Mission d'assistance juridique aux prêteurs dans le cadre de la levée de financement de la SPL Actifs Ferroviaires régionale",
+   "buyer": "Région Auvergne-Rhône-Alpes",
+   "country": "FRA",
+   "pub": "2024-12-11",
+   "type": "award",
+   "type_label": "Résultat de marché",
+   "cpv": [
+    "66171000"
+   ],
+   "value": 350000.0,
+   "lots": "winner-selection-status / received-submission-type / eu-funded / no-eu-funds / number-weight / award-criterion-type / Description de l'équipe dédiée et expérience / Méthodologie de gestion et d'animation - modalité de collaboration avec la collectivité / buyer-categories / framework-agreement / dps-usage / Mission d'assistance juridique aux prêteurs dans le cadre de la levée de financement de la SPL Actifs Ferroviaires régionale. / contract-nature / Région Auvergne Rhône-Alpes",
+   "family": "Marchés européens",
+   "procedure_label": "Procédure Négociée",
+   "sources": [
+    {
+     "source": "BOAMP",
+     "source_id": "24-138375",
+     "url": "https://www.boamp.fr/pages/avis/?q=idweb:24-138375",
+     "pub": "2024-12-11",
+     "type": "award",
+     "type_label": "Résultat de marché",
+     "family": "Marchés européens",
+     "fetched_at": "2026-12-02T09:45:08+00:00"
+    },
+    {
+     "source": "TED",
+     "source_id": "755690-2024",
+     "url": "https://ted.europa.eu/fr/notice/-/detail/755690-2024",
+     "pub": "2024-12-11",
+     "type": "award",
+     "type_label": "can-social",
+     "family": "TED / JOUE",
+     "fetched_at": "2026-12-02T09:45:08+00:00"
+    }
+   ],
+   "first_seen": "2026-12-02T09:44:43.704+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
+   "last_changed": "2026-12-02T09:44:43.704+00:00",
+   "score": 20,
+   "priority": "low",
+   "practices": [
+    "Finance & Bancaire"
+   ],
+   "matched": [
+    "assistance juridique",
+    "financement"
+   ],
+   "why": "Mission juridique/conseil (« assistance juridique ») · domaine(s) : Finance & Bancaire · avis d'attribution (veille concurrentielle).",
+   "breakdown": [
+    {
+     "label": "Mission juridique : assistance juridique",
+     "points": 20
+    },
+    {
+     "label": "Finance & Bancaire : financement",
+     "points": 6
+    },
+    {
+     "label": "Valeur ≥ 300 000 €",
+     "points": 4
+    },
+    {
+     "label": "Type d'avis (award)",
+     "points": -10
+    }
+   ],
+   "has_legal_signal": true,
+   "matched_queries": [
+    "concurrent : Dentons"
+   ],
+   "dce_url": "https://marchesonline.achatpublic.com/sdm/ent/gen/ent_recherche.do",
+   "dce_kind": "profil",
+   "competitors": [
+    "Dentons"
+   ],
+   "competitor_evidence": {
+    "Dentons": "mentionné"
+   },
+   "lot_count": 14,
+   "description": "Mission d'assistance juridique aux prêteurs dans le cadre de la levée de financement de la SPL Actifs Ferroviaires régionale Région Auvergne-Rhône-Alpes Tribunal Administratif de Lyon DENTONS EUROPE AARPI bbb71097-ecae-4ba7-8c8c-602f198d26b1 Procédure adaptée ouverte avec publicité et avec négociation Région Auvergne Rhône-Alpes"
   },
   {
    "id": "BOAMP:24-137103",
@@ -82454,6 +83947,73 @@
    "description": "Prestations d'assistance et de conseil juridique en droit de la propriété intellectuelle Prestations d'assistance et de conseil juridique en droit fiscal Prestations d'assistance, de conseil juridique en droit social Avenue-Web Systèmes A3443D96-B654-0D45-51170761DFF3C54B Union des Groupements d'Achats Publics Président-Directeur général Tribunal administratif de Melun A3443DB5-A78D-4790-4B434DC74F1C0814 Union des Groupements d'Achats Public A3443DC4-91D6-A5A9-22B4B76914600955 CMS Francis Lefebvre Avocats OGLETREE DEAKINS f3e5c103-5ae8-4148-b4f6-9ce1ade2c477 Prestations d'assistance, de conseil juridique et de représentation en justice devant les juridictions pour les besoins de fonctionneme"
   },
   {
+   "id": "TED:632915-2024",
+   "origin": "auto",
+   "src": "TED",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/632915-2024",
+   "title": "Tchéquie – Services juridiques – Právní služby pro České dráhy, a.s. – 9 částí - část 7 - Finanční právo - minitendr č. 1",
+   "buyer": "České dráhy, a.s.",
+   "country": "CZE",
+   "pub": "2024-10-18",
+   "type": "award",
+   "type_label": "can-social",
+   "cpv": [
+    "79100000"
+   ],
+   "value": 4000000.0,
+   "lots": "Právní služby pro České dráhy, a.s. – 9 částí - část 7 - Finanční právo - minitendr č. 1 — Předmětem plnění je externí právní poradenství v oblasti finančního práva, tedy právní poradenství související s finančními transakcemi a zajišťováním financování společnosti České dráhy, a.s. zejména pak pokud jde o problematiku úvěrového financování, emise cenných papírů a obchodování na kapitálovém trhu, na základě uzavření Rámcových dohod vzešlých z veřejné zakázky s názvem Právní služby pro České dráhy, a.s. – 9 částí (ID TA - VZ0137859, ID v ISVZ - Z2022-014351), resp. k části 7 – Finanční právo.",
+   "family": "TED / JOUE",
+   "sources": [
+    {
+     "source": "TED",
+     "source_id": "632915-2024",
+     "url": "https://ted.europa.eu/fr/notice/-/detail/632915-2024",
+     "pub": "2024-10-18",
+     "type": "award",
+     "type_label": "can-social",
+     "family": "TED / JOUE",
+     "fetched_at": "2026-12-02T09:45:08+00:00"
+    }
+   ],
+   "first_seen": "2026-12-02T09:44:43.704+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
+   "last_changed": "2026-12-02T09:44:43.704+00:00",
+   "score": 18,
+   "priority": "low",
+   "practices": [
+    "Conseil juridique général"
+   ],
+   "matched": [
+    "services juridiques"
+   ],
+   "why": "Mission juridique/conseil (« services juridiques ») · avis d'attribution (veille concurrentielle) · droit étranger (acheteur hors de France) : priorité plafonnée à moyenne.",
+   "breakdown": [
+    {
+     "label": "Mission juridique : services juridiques",
+     "points": 20
+    },
+    {
+     "label": "Valeur ≥ 1 000 000 €",
+     "points": 8
+    },
+    {
+     "label": "Type d'avis (award)",
+     "points": -10
+    }
+   ],
+   "has_legal_signal": true,
+   "matched_queries": [
+    "concurrent : White & Case"
+   ],
+   "competitors": [
+    "White & Case"
+   ],
+   "competitor_evidence": {
+    "White & Case": "mentionné"
+   },
+   "description": "Předmětem plnění je externí právní poradenství v oblasti finančního práva, tedy právní poradenství související s finančními transakcemi a zajišťováním financování společnosti České dráhy, a.s. zejména pak pokud jde o problematiku úvěrového financování, emise cenných papírů a obchodování na kapitálovém trhu, na základě uzavření Rámcových dohod vzešlých z veřejné zakázky s názvem Právní služby pro České dráhy, a.s. – 9 částí (ID TA - VZ0137859, ID v ISVZ - Z2022-014351), resp. k části 7 – Finanční právo."
+  },
+  {
    "id": "TED:603928-2024",
    "origin": "auto",
    "src": "TED",
@@ -82481,11 +84041,11 @@
      "type": "award",
      "type_label": "can-standard",
      "family": "TED / JOUE",
-     "fetched_at": "2026-12-01T13:19:48+00:00"
+     "fetched_at": "2026-12-02T09:45:08+00:00"
     }
    ],
    "first_seen": "2026-12-01T13:19:11.855+00:00",
-   "last_seen": "2026-12-01T13:19:11.855+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
    "last_changed": "2026-12-01T13:19:11.855+00:00",
    "score": 28,
    "priority": "low",
@@ -82520,13 +84080,19 @@
    ],
    "has_legal_signal": true,
    "matched_queries": [
-    "concurrent : Clifford Chance"
+    "concurrent : Clifford Chance",
+    "concurrent : A&O Shearman",
+    "concurrent : White & Case"
    ],
    "competitors": [
-    "Clifford Chance"
+    "Clifford Chance",
+    "A&O Shearman",
+    "White & Case"
    ],
    "competitor_evidence": {
-    "Clifford Chance": "mentionné"
+    "Clifford Chance": "mentionné",
+    "A&O Shearman": "mentionné",
+    "White & Case": "mentionné"
    },
    "description": "Předmětem této veřejné zakázky je uzavření rámcové dohody pro část E veřejné zakázky s více dodavateli pro účely poskytování právních služeb zadavateli, které jsou blíže vymezeny v zadávací dokumentaci. Části A, B, C a D veřejné zakázky jsou předmětem zadávacího řízení vedeného odděleně od tohoto zadávacího řízení pro část E."
   },
@@ -82581,6 +84147,159 @@
     "Clifford Chance": "mentionné"
    },
    "description": "Acuerdo Marco Para El Asesoramiento Y Defensa Jurídica Del Grupo Aena, Sme, S.A."
+  },
+  {
+   "id": "BOAMP:24-96371",
+   "origin": "auto",
+   "src": "BOAMP",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:24-96371",
+   "title": "Mission d'assistance à maîtrise d'ouvrage dans le cadre de l'opération de réhabilitation et reconstruction des infrastructures de la gendarmerie sur le plateau de Satory  (CapSatory_marché AMO 2)",
+   "buyer": "COMSOPGN",
+   "country": "FRA",
+   "pub": "2024-08-22",
+   "type": "award",
+   "type_label": "Résultat de marché",
+   "cpv": [
+    "79100000",
+    "66171000"
+   ],
+   "value": 707595.0,
+   "lots": "winner-selection-status / eu-funded / no-eu-funds / award-criterion-type / Responsabilité Sociétale des Entreprises : 10 points\nToutes les informations sont indiquées dans le DCE / Valeur technique : 60 points\nToutes les informations sont indiquées dans le DCE / valeur prix : 30 points\nToutes les informations sont indiquées dans le DCE / buyer-categories / framework-agreement / dps-usage / Mission de prestations de conseil à caractère juridique et financier pour l'opération de réhabilitation et de reconstruction des infrastructures de la gendarmerie nationale sur le plateau de Satory / Assistance et le conseil en matière juridique, financière et stratégique durant les différentes phases du projet / contract-nature / La durée du marché est estimée à 48 mois (septembre 2024 à septembre 2028).\nLa mission s'exécute en une tranche ferme et trois tranches optionnelles, tranches elles-mêmes constituées de phases définies (cf. DCE). / 4,Rue Claude Bernard / Issy-les-Moulineaux",
+   "family": "Marchés européens",
+   "procedure_label": "Procédure Ouverte",
+   "sources": [
+    {
+     "source": "BOAMP",
+     "source_id": "24-96371",
+     "url": "https://www.boamp.fr/pages/avis/?q=idweb:24-96371",
+     "pub": "2024-08-22",
+     "type": "award",
+     "type_label": "Résultat de marché",
+     "family": "Marchés européens",
+     "fetched_at": "2026-12-02T09:45:08+00:00"
+    },
+    {
+     "source": "TED",
+     "source_id": "505792-2024",
+     "url": "https://ted.europa.eu/fr/notice/-/detail/505792-2024",
+     "pub": "2024-08-22",
+     "type": "award",
+     "type_label": "can-standard",
+     "family": "TED / JOUE",
+     "fetched_at": "2026-12-02T09:45:08+00:00"
+    }
+   ],
+   "first_seen": "2026-12-02T09:44:43.704+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
+   "last_changed": "2026-12-02T09:44:43.704+00:00",
+   "score": 22,
+   "priority": "low",
+   "practices": [
+    "Project Finance & Infrastructure"
+   ],
+   "matched": [
+    "juridique et financier",
+    "infrastructures"
+   ],
+   "why": "Mission juridique/conseil (« juridique et financier ») · domaine(s) : Project Finance & Infrastructure · avis d'attribution (veille concurrentielle).",
+   "breakdown": [
+    {
+     "label": "Mission juridique : juridique et financier",
+     "points": 20
+    },
+    {
+     "label": "Project Finance & Infrastructure : infrastructures",
+     "points": 8
+    },
+    {
+     "label": "Valeur ≥ 300 000 €",
+     "points": 4
+    },
+    {
+     "label": "Type d'avis (award)",
+     "points": -10
+    }
+   ],
+   "has_legal_signal": true,
+   "matched_queries": [
+    "concurrent : Dentons"
+   ],
+   "competitors": [
+    "Dentons"
+   ],
+   "competitor_evidence": {
+    "Dentons": "mentionné"
+   },
+   "lot_count": 16,
+   "description": "Modification de la DLDO Le RPA modifie la date limite de dépôt des offres\nAu lieu de lire : le 7 mai 2024  à 12 h00\nLire : le 14 mai 2024 à 12h00 Tribunal administratif de CERGY-PONTOISE Groupement DENTONS f4f3e41e-4954-4dae-be98-e4ab732b0159 Mission d'assistance à maîtrise d'ouvrage dans le cadre de l'opération de réhabilitation et reconstruction des infrastructures de la gendarmerie sur le plateau de Satory  (CapSatory_marché AMO 2)"
+  },
+  {
+   "id": "TED:461851-2024",
+   "origin": "auto",
+   "src": "TED",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/461851-2024",
+   "title": "Pologne – Services de conseils et de représentation juridiques – Wybór doradcy prawnego do kontynuacji procesu aranżacji i pozyskania finansowania w formule project finance dla budowy morskiej farmy wiatrowej EW Baltica 2",
+   "buyer": "PGE Baltica 6 Sp. z o.o.",
+   "country": "POL",
+   "pub": "2024-07-31",
+   "type": "award",
+   "type_label": "can-standard",
+   "cpv": [
+    "79110000"
+   ],
+   "lots": "Wybór doradcy prawnego do kontynuacji procesu aranżacji i pozyskania finansowania w formule project finance dla budowy morskiej farmy wiatrowej EW Baltica 2 — Jak w opisie wyżej.",
+   "family": "TED / JOUE",
+   "sources": [
+    {
+     "source": "TED",
+     "source_id": "461851-2024",
+     "url": "https://ted.europa.eu/fr/notice/-/detail/461851-2024",
+     "pub": "2024-07-31",
+     "type": "award",
+     "type_label": "can-standard",
+     "family": "TED / JOUE",
+     "fetched_at": "2026-12-02T09:45:08+00:00"
+    }
+   ],
+   "first_seen": "2026-12-02T09:44:43.704+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
+   "last_changed": "2026-12-02T09:44:43.704+00:00",
+   "score": 17,
+   "priority": "low",
+   "practices": [
+    "Project Finance & Infrastructure",
+    "Corporate / M&A"
+   ],
+   "matched": [
+    "project finance",
+    "due diligence"
+   ],
+   "why": "Pas de signal juridique explicite — à vérifier · domaine(s) : Project Finance & Infrastructure, Corporate / M&A · avis d'attribution (veille concurrentielle) · droit étranger (acheteur hors de France) : priorité plafonnée à moyenne.",
+   "breakdown": [
+    {
+     "label": "Project Finance & Infrastructure : project finance",
+     "points": 15
+    },
+    {
+     "label": "Corporate / M&A : due diligence",
+     "points": 12
+    },
+    {
+     "label": "Type d'avis (award)",
+     "points": -10
+    }
+   ],
+   "has_legal_signal": false,
+   "matched_queries": [
+    "concurrent : Norton Rose Fulbright"
+   ],
+   "competitors": [
+    "Norton Rose Fulbright"
+   ],
+   "competitor_evidence": {
+    "Norton Rose Fulbright": "mentionné"
+   },
+   "description": "Zakres prac wsparcia prawnego („Prace”) dla Baltica 2 („Projekt Baltica 2”)– dokończenie do zamknięcia finansowego: 1. Aktywny udział w spotkaniach statusowych Projektu Baltica 2 oraz w dodatkowych spotkaniach organizowanych przez PGE 2. Analiza bankowalności całości dokumentacji projektowej oraz wsparcie PGE w finalizacji umowy SHA i LECA 3. Odpowiadanie na pytania banków w procesie kredytowym 4. Aktualizacja raportu prawnego due diligence, współpraca z doradcą prawnym banków 5. Opracowanie porozumień zawierających zastrzeżenie odpowiedzialności („reliance letter”) dotyczących raportu prawnego due diligence (reliance letter będzie skierowany do banków, inwestorów, innych instytucji zaintere"
   },
   {
    "id": "BOAMP:24-89704",
@@ -82680,6 +84399,205 @@
    },
    "lot_count": 24,
    "description": "Prestations Juridiques (Conseils et assistance) Droit de la propriété intellectuelle - Droit de l'informatique - Protection des données Formalités légales Avenue-Web Systèmes ACTION LOGEMENT GROUPE DIRECTRICE GENERALE ACTION LOGEMENT IMMOBILIER ACTION LOGEMENT SERVICES Fonciere de Transformation Immobilière ASSOCIATION POUR L'ACCES AUX GARANTIES LOCATIVES Opérateur National de Vente LES ATELIERS DE L'INSTITUT IDHEAL-RECHERCHES Tribunal judiciaire de Paris SEBAN ET ASSOCIES DLA PIPER FRANCE LLP VERDUN VERNIOLE SELARL selarl CLOIX & MENDES-GIL Weil, Gotshal, Manges LLP LACOURTE RAQUIN TATAR McDermott Will & Emery SCP CHARREL ET ASSOCIES OGLETREE DEAKINS INTERNATIONAL LLP ALAIN BENSOUSSAN SELAS"
+  },
+  {
+   "id": "TED:368528-2024",
+   "origin": "auto",
+   "src": "TED",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/368528-2024",
+   "title": "Bulgarie – Services de conseils et de représentation juridiques – Процесуално представителство и правно консултиране пред Общия Съд на Европейския Съюз",
+   "buyer": "БУЛГАРТРАНСГАЗ ЕАД",
+   "country": "BGR",
+   "pub": "2024-06-21",
+   "type": "award",
+   "type_label": "can-standard",
+   "cpv": [
+    "79110000"
+   ],
+   "value": 410000.0,
+   "lots": "Процесуално представителство и правно консултиране пред Общия Съд на Европейския Съюз — а) Преглед и детайлен анализ с цел подготовка за изготвяне на отговор на жалба; б) Изготвена на отговор на жалба; в) Анализ на отговора  и изготвяне на реплика с оглед отговора; г) Изготвяне на писмени изложения в отговор на възможна жалба; д) Изготвяне на запитвания, въпроси и организационни мерки от Съда на ЕС или друго съществено развитие на процеса, ако е необходимо; е) Изготвяне на отговор на писмените изложения на трета страна в съдебното производство (по-рано встъпили лица); ж) Aдминистриране на преписката; з) Участие и пледиране  на устното изслушване в Съда на Европейския Съюз; и) Правно съдействие относно позицията на българската държава при изрично поискване от страна на Клиента; й) Изготвяне на информация за правните разноски в хода на производството пред Общия Съд на ЕС и изпращане на писмо; k) Други свързани с предмета на споразумението дейности.",
+   "family": "TED / JOUE",
+   "sources": [
+    {
+     "source": "TED",
+     "source_id": "368528-2024",
+     "url": "https://ted.europa.eu/fr/notice/-/detail/368528-2024",
+     "pub": "2024-06-21",
+     "type": "award",
+     "type_label": "can-standard",
+     "family": "TED / JOUE",
+     "fetched_at": "2026-12-02T09:45:08+00:00"
+    }
+   ],
+   "first_seen": "2026-12-02T09:44:43.704+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
+   "last_changed": "2026-12-02T09:44:43.704+00:00",
+   "score": 0,
+   "priority": "low",
+   "why": "Pas de signal juridique explicite — à vérifier · avis d'attribution (veille concurrentielle) · droit étranger (acheteur hors de France) : priorité plafonnée à moyenne.",
+   "breakdown": [
+    {
+     "label": "Valeur ≥ 300 000 €",
+     "points": 4
+    },
+    {
+     "label": "Type d'avis (award)",
+     "points": -10
+    }
+   ],
+   "has_legal_signal": false,
+   "matched_queries": [
+    "concurrent : White & Case"
+   ],
+   "competitors": [
+    "White & Case"
+   ],
+   "competitor_evidence": {
+    "White & Case": "mentionné"
+   },
+   "description": "а) Преглед и детайлен анализ с цел подготовка за изготвяне на отговор на жалба; б) Изготвена на отговор на жалба; в) Анализ на отговора  и изготвяне на реплика с оглед отговора; г) Изготвяне на писмени изложения в отговор на възможна жалба; д) Изготвяне на запитвания, въпроси и организационни мерки от Съда на ЕС или друго съществено развитие на процеса, ако е необходимо; е) Изготвяне на отговор на писмените изложения на трета страна в съдебното производство (по-рано встъпили лица); ж) Aдминистриране на преписката; з) Участие и пледиране  на устното изслушване в Съда на Европейския Съюз; и) Правно съдействие относно позицията на българската държава при изрично поискване от страна на Клиента; "
+  },
+  {
+   "id": "TED:346621-2024",
+   "origin": "auto",
+   "src": "TED",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/346621-2024",
+   "title": "Espagne – Services juridiques – Acuerdo marco para la contratación del servicio de asesoramiento jurídico para la preparación y/o ejecución de dispositivos de resolución",
+   "buyer": "Comisión Rectora del Fondo de Reestructuración Ordenada Bancaria",
+   "country": "ESP",
+   "pub": "2024-06-12",
+   "type": "award",
+   "type_label": "can-social",
+   "cpv": [
+    "79100000"
+   ],
+   "lots": "Acuerdo marco para la contratación del servicio de asesoramiento jurídico para la preparación y/o ejecución de dispositivos de resolución — El objeto del acuerdo marco es la fijación de las condiciones generales básicas a las que habrán de ajustarse los contratos basados a adjudicar durante su periodo de vigencia para la prestación del servicio de asesoramiento jurídico para la preparación y/o ejecución de dispositivos de resolución",
+   "family": "TED / JOUE",
+   "sources": [
+    {
+     "source": "TED",
+     "source_id": "346621-2024",
+     "url": "https://ted.europa.eu/fr/notice/-/detail/346621-2024",
+     "pub": "2024-06-12",
+     "type": "award",
+     "type_label": "can-social",
+     "family": "TED / JOUE",
+     "fetched_at": "2026-12-02T09:45:08+00:00"
+    }
+   ],
+   "first_seen": "2026-12-02T09:44:43.704+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
+   "last_changed": "2026-12-02T09:44:43.704+00:00",
+   "score": 10,
+   "priority": "low",
+   "practices": [
+    "Conseil juridique général"
+   ],
+   "matched": [
+    "services juridiques"
+   ],
+   "why": "Mission juridique/conseil (« services juridiques ») · avis d'attribution (veille concurrentielle) · droit étranger (acheteur hors de France) : priorité plafonnée à moyenne.",
+   "breakdown": [
+    {
+     "label": "Mission juridique : services juridiques",
+     "points": 20
+    },
+    {
+     "label": "Type d'avis (award)",
+     "points": -10
+    }
+   ],
+   "has_legal_signal": true,
+   "matched_queries": [
+    "concurrent : A&O Shearman"
+   ],
+   "competitors": [
+    "A&O Shearman"
+   ],
+   "competitor_evidence": {
+    "A&O Shearman": "mentionné"
+   },
+   "lot_count": 3,
+   "description": "El objeto del acuerdo marco es la fijación de las condiciones generales básicas a las que habrán de ajustarse los contratos basados a adjudicar durante su periodo de vigencia para la prestación del servicio de asesoramiento jurídico para la preparación y/o ejecución de dispositivos de resolución"
+  },
+  {
+   "id": "TED:320016-2024",
+   "origin": "auto",
+   "src": "TED",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/320016-2024",
+   "title": "Tchéquie – Services de conseil en matière d'autoroutes – Poskytování služeb právního, finančního, ekonomického a technického poradenství před a v průběhu zadávacího řízení na výběr koncesionáře pro projekt PPP D35",
+   "buyer": "Česká republika - Ministerstvo dopravy ; Ředitelství silnic a dálnic s. p. ; Státní fond dopravní infrastruktury",
+   "country": "CZE",
+   "pub": "2024-05-30",
+   "type": "award",
+   "type_label": "can-standard",
+   "cpv": [
+    "71311210",
+    "79400000",
+    "79140000",
+    "79412000",
+    "79111000",
+    "79100000",
+    "66171000",
+    "71356300",
+    "71356100"
+   ],
+   "value": 52241280.0,
+   "lots": "Poskytování služeb právního, finančního, ekonomického a technického poradenství před a v průběhu zadávacího řízení na výběr koncesionáře pro projekt PPP D35 — Předmětem této veřejné zakázky na služby je poskytování komplexního právního, finančního, ekonomického a technického poradenství před a v průběhu zadávacího řízení na výběr koncesionáře pro projekt definovaný v ZD, včetně poradenství pro možnost uzavření příslušných smluv zadavatelem. Rozsah služeb je blíže specifikován v ZD.",
+   "family": "TED / JOUE",
+   "sources": [
+    {
+     "source": "TED",
+     "source_id": "320016-2024",
+     "url": "https://ted.europa.eu/fr/notice/-/detail/320016-2024",
+     "pub": "2024-05-30",
+     "type": "award",
+     "type_label": "can-standard",
+     "family": "TED / JOUE",
+     "fetched_at": "2026-12-02T09:45:08+00:00"
+    }
+   ],
+   "first_seen": "2026-12-02T09:44:43.704+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
+   "last_changed": "2026-12-02T09:44:43.704+00:00",
+   "score": 35,
+   "priority": "low",
+   "practices": [
+    "PPP & Concessions"
+   ],
+   "matched": [
+    "ppp"
+   ],
+   "why": "Mission juridique/conseil (CPV 79111000) · domaine(s) : PPP & Concessions · avis d'attribution (veille concurrentielle) · droit étranger (acheteur hors de France) : priorité plafonnée à moyenne.",
+   "breakdown": [
+    {
+     "label": "CPV juridique 79111000",
+     "points": 25
+    },
+    {
+     "label": "PPP & Concessions : ppp",
+     "points": 12
+    },
+    {
+     "label": "Valeur ≥ 1 000 000 €",
+     "points": 8
+    },
+    {
+     "label": "Type d'avis (award)",
+     "points": -10
+    }
+   ],
+   "has_legal_signal": true,
+   "matched_queries": [
+    "concurrent : White & Case"
+   ],
+   "competitors": [
+    "White & Case"
+   ],
+   "competitor_evidence": {
+    "White & Case": "mentionné"
+   },
+   "description": "Předmětem této veřejné zakázky na služby je poskytování komplexního právního, finančního, ekonomického a technického poradenství před a v průběhu zadávacího řízení na výběr koncesionáře pro projekt definovaný v ZD, včetně poradenství pro možnost uzavření příslušných smluv zadavatelem. Rozsah služeb je blíže specifikován v ZD."
   },
   {
    "id": "TED:261809-2024",
@@ -82849,6 +84767,95 @@
    "description": "ACCORD-CADRE POUR DES PRESTATIONS DE CONSEIL ET D'ASSISTANCE JURIDIQUE"
   },
   {
+   "id": "BOAMP:24-34546",
+   "origin": "auto",
+   "src": "BOAMP",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:24-34546",
+   "title": "Mission d'assistance et de conseil juridique auprès de la Direction des Mobilités Routières (DMR) pour l'attribution des contrats autoroutiers et le suivi du réseau routier national",
+   "buyer": "Ministère de la Transition écologique et de la cohésion des territoires (MTECT) / DGITM/DMR/FCA",
+   "country": "FRA",
+   "pub": "2024-03-24",
+   "type": "award",
+   "type_label": "Résultat de marché",
+   "cpv": [
+    "79111000",
+    "79100000"
+   ],
+   "value": 5100000.0,
+   "lots": "winner-selection-status / number-weight / award-criterion-type / Pertinence de la méthodologie proposée / Adéquation des profils de l'équipe proposée et de son organisation aux prestations à assurer / Prix de l'offre / Mission d'assistance et de conseil juridique auprès de la Direction des Mobilités Routières (DMR) pour l'attribution des contrats autoroutiers et le suivi du réseau routier national / contract-nature",
+   "family": "Marchés européens",
+   "procedure_label": "Procédure NC",
+   "sources": [
+    {
+     "source": "BOAMP",
+     "source_id": "24-34546",
+     "url": "https://www.boamp.fr/pages/avis/?q=idweb:24-34546",
+     "pub": "2024-03-24",
+     "type": "award",
+     "type_label": "Résultat de marché",
+     "family": "Marchés européens",
+     "fetched_at": "2026-12-02T09:45:08+00:00"
+    },
+    {
+     "source": "TED",
+     "source_id": "176084-2024",
+     "url": "https://ted.europa.eu/fr/notice/-/detail/176084-2024",
+     "pub": "2024-03-25",
+     "type": "award",
+     "type_label": "can-social",
+     "family": "TED / JOUE",
+     "fetched_at": "2026-12-02T09:45:08+00:00"
+    }
+   ],
+   "first_seen": "2026-12-02T09:44:43.704+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
+   "last_changed": "2026-12-02T09:44:43.704+00:00",
+   "score": 28,
+   "priority": "low",
+   "practices": [
+    "Conseil juridique général"
+   ],
+   "matched": [
+    "conseil juridique",
+    "avocats"
+   ],
+   "why": "Mission juridique/conseil (CPV 79111000 + « conseil juridique ») · avis d'attribution (veille concurrentielle).",
+   "breakdown": [
+    {
+     "label": "CPV juridique 79111000",
+     "points": 25
+    },
+    {
+     "label": "Mission juridique : conseil juridique, avocats",
+     "points": 20
+    },
+    {
+     "label": "Plafond signal juridique",
+     "points": -15
+    },
+    {
+     "label": "Valeur ≥ 1 000 000 €",
+     "points": 8
+    },
+    {
+     "label": "Type d'avis (award)",
+     "points": -10
+    }
+   ],
+   "has_legal_signal": true,
+   "matched_queries": [
+    "concurrent : Norton Rose Fulbright"
+   ],
+   "competitors": [
+    "Norton Rose Fulbright"
+   ],
+   "competitor_evidence": {
+    "Norton Rose Fulbright": "mentionné"
+   },
+   "lot_count": 8,
+   "description": "Groupement LPA-CGR avocats / Norton Rose Fulbright LLP dont LPA-CGR avocats est le mandataire Ministère de la Transition écologique et de la cohésion des territoires (MTECT) / DGITM/DMR/FCA Tribunal administratif de CergyPontoise e1580dec-33d0-4ccf-ad9c-fca4c3101ac7 Mission d'assistance et de conseil juridique auprès de la Direction des Mobilités Routières (DMR) pour l'attribution des contrats autoroutiers et le suivi du réseau routier national Le marché a été passé selon une procédure adaptée ayant pour objet des services sociaux et autres services spécifiques selon les dispositions des articles L2123-1, R2123-1-3 à R2123 7 du code de la commande publique."
+  },
+  {
    "id": "BOAMP:24-31173",
    "origin": "auto",
    "src": "BOAMP",
@@ -82939,6 +84946,192 @@
    },
    "lot_count": 14,
    "description": "Direction générale de l'aviation civile (DGAC) Tribunal administratif de Paris a3a0febb-9904-4321-a12b-5dff9388fd73 Prestations de conseil juridique et stratégique relatives à la concession des aérodromes de Nantes-Atlantique et de Saint-Nazaire Montoir L'accord-cadre a pour objet la réalisation d'un ensemble de prestations de conseil juridique et stratégique auprès de la direction générale de l'aviation civile (DGAC), direction des transports aériens (DTA), relatives à la concession des aérodromes de Nantes-Atlantique (NA) et de Saint-Nazaire Montoir (SNM). Ces prestations s'inscrivent plus généralement dans le cadre du projet de réaménagement de l'aéroport Nantes-Atlantique"
+  },
+  {
+   "id": "TED:47029-2024",
+   "origin": "auto",
+   "src": "TED",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/47029-2024",
+   "title": "Tchéquie-Prague: Services juridiques",
+   "buyer": "České dráhy, a.s.",
+   "country": "CZE",
+   "pub": "2024-01-24",
+   "type": "award",
+   "type_label": "can-social",
+   "cpv": [
+    "79100000"
+   ],
+   "family": "TED / JOUE",
+   "sources": [
+    {
+     "source": "TED",
+     "source_id": "47029-2024",
+     "url": "https://ted.europa.eu/fr/notice/-/detail/47029-2024",
+     "pub": "2024-01-24",
+     "type": "award",
+     "type_label": "can-social",
+     "family": "TED / JOUE",
+     "fetched_at": "2026-12-02T09:45:08+00:00"
+    }
+   ],
+   "first_seen": "2026-12-02T09:44:43.704+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
+   "last_changed": "2026-12-02T09:44:43.704+00:00",
+   "score": 10,
+   "priority": "low",
+   "practices": [
+    "Conseil juridique général"
+   ],
+   "matched": [
+    "services juridiques"
+   ],
+   "why": "Mission juridique/conseil (« services juridiques ») · avis d'attribution (veille concurrentielle) · droit étranger (acheteur hors de France) : priorité plafonnée à moyenne.",
+   "breakdown": [
+    {
+     "label": "Mission juridique : services juridiques",
+     "points": 20
+    },
+    {
+     "label": "Type d'avis (award)",
+     "points": -10
+    }
+   ],
+   "has_legal_signal": true,
+   "matched_queries": [
+    "concurrent : White & Case"
+   ],
+   "competitors": [
+    "White & Case"
+   ],
+   "competitor_evidence": {
+    "White & Case": "mentionné"
+   }
+  },
+  {
+   "id": "TED:46877-2024",
+   "origin": "auto",
+   "src": "TED",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/46877-2024",
+   "title": "Tchéquie-Prague: Services juridiques",
+   "buyer": "České dráhy, a.s.",
+   "country": "CZE",
+   "pub": "2024-01-24",
+   "type": "award",
+   "type_label": "can-social",
+   "cpv": [
+    "79100000"
+   ],
+   "family": "TED / JOUE",
+   "sources": [
+    {
+     "source": "TED",
+     "source_id": "46877-2024",
+     "url": "https://ted.europa.eu/fr/notice/-/detail/46877-2024",
+     "pub": "2024-01-24",
+     "type": "award",
+     "type_label": "can-social",
+     "family": "TED / JOUE",
+     "fetched_at": "2026-12-02T09:45:08+00:00"
+    }
+   ],
+   "first_seen": "2026-12-02T09:44:43.704+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
+   "last_changed": "2026-12-02T09:44:43.704+00:00",
+   "score": 10,
+   "priority": "low",
+   "practices": [
+    "Conseil juridique général"
+   ],
+   "matched": [
+    "services juridiques"
+   ],
+   "why": "Mission juridique/conseil (« services juridiques ») · avis d'attribution (veille concurrentielle) · droit étranger (acheteur hors de France) : priorité plafonnée à moyenne.",
+   "breakdown": [
+    {
+     "label": "Mission juridique : services juridiques",
+     "points": 20
+    },
+    {
+     "label": "Type d'avis (award)",
+     "points": -10
+    }
+   ],
+   "has_legal_signal": true,
+   "matched_queries": [
+    "concurrent : White & Case",
+    "concurrent : Dentons"
+   ],
+   "competitors": [
+    "White & Case",
+    "Dentons"
+   ],
+   "competitor_evidence": {
+    "White & Case": "mentionné",
+    "Dentons": "mentionné"
+   }
+  },
+  {
+   "id": "TED:44012-2024",
+   "origin": "auto",
+   "src": "TED",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/44012-2024",
+   "title": "Tchéquie-Prague: Services juridiques",
+   "buyer": "České dráhy, a.s.",
+   "country": "CZE",
+   "pub": "2024-01-23",
+   "type": "award",
+   "type_label": "can-social",
+   "cpv": [
+    "79100000"
+   ],
+   "family": "TED / JOUE",
+   "sources": [
+    {
+     "source": "TED",
+     "source_id": "44012-2024",
+     "url": "https://ted.europa.eu/fr/notice/-/detail/44012-2024",
+     "pub": "2024-01-23",
+     "type": "award",
+     "type_label": "can-social",
+     "family": "TED / JOUE",
+     "fetched_at": "2026-12-02T09:45:08+00:00"
+    }
+   ],
+   "first_seen": "2026-12-02T09:44:43.704+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
+   "last_changed": "2026-12-02T09:44:43.704+00:00",
+   "score": 10,
+   "priority": "low",
+   "practices": [
+    "Conseil juridique général"
+   ],
+   "matched": [
+    "services juridiques"
+   ],
+   "why": "Mission juridique/conseil (« services juridiques ») · avis d'attribution (veille concurrentielle) · droit étranger (acheteur hors de France) : priorité plafonnée à moyenne.",
+   "breakdown": [
+    {
+     "label": "Mission juridique : services juridiques",
+     "points": 20
+    },
+    {
+     "label": "Type d'avis (award)",
+     "points": -10
+    }
+   ],
+   "has_legal_signal": true,
+   "matched_queries": [
+    "concurrent : White & Case",
+    "concurrent : Dentons"
+   ],
+   "competitors": [
+    "White & Case",
+    "Dentons"
+   ],
+   "competitor_evidence": {
+    "White & Case": "mentionné",
+    "Dentons": "mentionné"
+   }
   },
   {
    "id": "TED:35326-2024",
@@ -83493,6 +85686,435 @@
    }
   },
   {
+   "id": "TED:489808-2023",
+   "origin": "auto",
+   "src": "TED",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/489808-2023",
+   "title": "France-Paris: Services juridiques",
+   "buyer": "direction Générale du Trésor",
+   "country": "FRA",
+   "pub": "2023-08-11",
+   "type": "award",
+   "type_label": "can-standard",
+   "cpv": [
+    "71621000",
+    "79100000"
+   ],
+   "family": "TED / JOUE",
+   "sources": [
+    {
+     "source": "TED",
+     "source_id": "489808-2023",
+     "url": "https://ted.europa.eu/fr/notice/-/detail/489808-2023",
+     "pub": "2023-08-11",
+     "type": "award",
+     "type_label": "can-standard",
+     "family": "TED / JOUE",
+     "fetched_at": "2026-12-02T09:45:08+00:00"
+    }
+   ],
+   "first_seen": "2026-12-02T09:44:43.704+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
+   "last_changed": "2026-12-02T09:44:43.704+00:00",
+   "score": 16,
+   "priority": "low",
+   "practices": [
+    "Conseil juridique général"
+   ],
+   "matched": [
+    "services juridiques"
+   ],
+   "why": "Mission juridique/conseil (« services juridiques ») · acheteur stratégique · avis d'attribution (veille concurrentielle).",
+   "breakdown": [
+    {
+     "label": "Mission juridique : services juridiques",
+     "points": 20
+    },
+    {
+     "label": "Acheteur stratégique : direction generale du tresor",
+     "points": 6
+    },
+    {
+     "label": "Type d'avis (award)",
+     "points": -10
+    }
+   ],
+   "has_legal_signal": true,
+   "matched_queries": [
+    "concurrent : Dentons"
+   ],
+   "competitors": [
+    "Dentons"
+   ],
+   "competitor_evidence": {
+    "Dentons": "mentionné"
+   }
+  },
+  {
+   "id": "BOAMP:23-112239",
+   "origin": "auto",
+   "src": "BOAMP",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:23-112239",
+   "title": "avenant au marche de prestations de conseil en matiere technique, economique, juridique et financiere pour le renouvellement de la concession du stade de france",
+   "buyer": "Direction Générale du Trésor",
+   "country": "FRA",
+   "pub": "2023-08-09",
+   "type": "award",
+   "type_label": "Résultat de marché",
+   "cpv": [
+    "79100000",
+    "71621000"
+   ],
+   "value": 1510317.0,
+   "lots": "assistance en matière juridique et financière - Avenant / expertise sur l'ensemble des aspects juridiques (notamment droit public, droit bancaire et financier, droit immobilier, droit fiscal et droit social) et financiers (notamment modalités de financement du projet et modélisation financière) du projet. / Critèdes qualité / assistance en matière technique et économique  - Avenant / expertise sur l'ensemble des aspects techniques (notamment techniques de construction, d'état du bâti, d'entretien-maintenance de ce type d'infrastructures) et économiques (notamment exploitation commerciale d'enceintes sportives ou de spectacle et économie du sport) du projet. / crière qualité",
+   "family": "Marchés européens",
+   "procedure_label": "Procédure Ouverte",
+   "sources": [
+    {
+     "source": "BOAMP",
+     "source_id": "23-112239",
+     "url": "https://www.boamp.fr/pages/avis/?q=idweb:23-112239",
+     "pub": "2023-08-09",
+     "type": "award",
+     "type_label": "Résultat de marché",
+     "family": "Marchés européens",
+     "fetched_at": "2026-12-02T09:45:08+00:00"
+    }
+   ],
+   "first_seen": "2026-12-02T09:44:43.704+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
+   "last_changed": "2026-12-02T09:44:43.704+00:00",
+   "score": 49,
+   "priority": "medium",
+   "practices": [
+    "Finance & Bancaire",
+    "Construction & Immobilier",
+    "Project Finance & Infrastructure"
+   ],
+   "matched": [
+    "juridique et financiere",
+    "financement",
+    "bancaire",
+    "construction",
+    "immobilier",
+    "infrastructures"
+   ],
+   "why": "Mission juridique/conseil (« juridique et financiere ») · domaine(s) : Finance & Bancaire, Construction & Immobilier, Project Finance & Infrastructure · acheteur stratégique · pénalisé : maintenance · avis d'attribution (veille concurrentielle).",
+   "breakdown": [
+    {
+     "label": "Mission juridique : juridique et financiere",
+     "points": 20
+    },
+    {
+     "label": "Finance & Bancaire : financement, bancaire",
+     "points": 14
+    },
+    {
+     "label": "Construction & Immobilier : construction, immobilier",
+     "points": 9
+    },
+    {
+     "label": "Project Finance & Infrastructure : infrastructures",
+     "points": 8
+    },
+    {
+     "label": "Acheteur stratégique : direction generale du tresor",
+     "points": 6
+    },
+    {
+     "label": "Valeur ≥ 1 000 000 €",
+     "points": 8
+    },
+    {
+     "label": "Hors cible : maintenance",
+     "points": -6
+    },
+    {
+     "label": "Type d'avis (award)",
+     "points": -10
+    }
+   ],
+   "has_legal_signal": true,
+   "matched_queries": [
+    "concurrent : Dentons"
+   ],
+   "competitors": [
+    "Dentons"
+   ],
+   "competitor_evidence": {
+    "Dentons": "titulaire"
+   },
+   "lot_count": 6,
+   "description": "fourniture à l'etat de prestations de conseil en matière technique, économique, juridique et financière pour le renouvellement de la concession du Stade de France, c'est-à-dire lors de la préparation, de la passation et du démarrage de l'exécution de la nouvelle concession (publication d'attribution au JOUE : 2023/S 124-389019) assistance en matière juridique et financière - Avenant assistance en matière technique et économique  - Avenant"
+  },
+  {
+   "id": "TED:460230-2023",
+   "origin": "auto",
+   "src": "TED",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/460230-2023",
+   "title": "Allemagne-Ibbenbüren: Services de relations publiques",
+   "buyer": "SWTE Kommunal GmbH & Co. KG",
+   "country": "DEU",
+   "pub": "2023-07-28",
+   "type": "award",
+   "type_label": "can-standard",
+   "cpv": [
+    "79340000",
+    "79416000"
+   ],
+   "family": "TED / JOUE",
+   "sources": [
+    {
+     "source": "TED",
+     "source_id": "460230-2023",
+     "url": "https://ted.europa.eu/fr/notice/-/detail/460230-2023",
+     "pub": "2023-07-28",
+     "type": "award",
+     "type_label": "can-standard",
+     "family": "TED / JOUE",
+     "fetched_at": "2026-12-02T09:45:08+00:00"
+    }
+   ],
+   "first_seen": "2026-12-02T09:44:43.704+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
+   "last_changed": "2026-12-02T09:44:43.704+00:00",
+   "score": 0,
+   "priority": "low",
+   "why": "Pas de signal juridique explicite — à vérifier · avis d'attribution (veille concurrentielle) · droit étranger (acheteur hors de France) : priorité plafonnée à moyenne.",
+   "breakdown": [
+    {
+     "label": "Type d'avis (award)",
+     "points": -10
+    }
+   ],
+   "has_legal_signal": false,
+   "matched_queries": [
+    "concurrent : Dentons"
+   ],
+   "competitors": [
+    "Dentons"
+   ],
+   "competitor_evidence": {
+    "Dentons": "mentionné"
+   }
+  },
+  {
+   "id": "TED:389019-2023",
+   "origin": "auto",
+   "src": "TED",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/389019-2023",
+   "title": "France-Paris: Services juridiques",
+   "buyer": "direction Générale du Trésor",
+   "country": "FRA",
+   "pub": "2023-06-30",
+   "type": "award",
+   "type_label": "can-standard",
+   "cpv": [
+    "66171000",
+    "71311300",
+    "71621000",
+    "79100000"
+   ],
+   "family": "TED / JOUE",
+   "sources": [
+    {
+     "source": "TED",
+     "source_id": "389019-2023",
+     "url": "https://ted.europa.eu/fr/notice/-/detail/389019-2023",
+     "pub": "2023-06-30",
+     "type": "award",
+     "type_label": "can-standard",
+     "family": "TED / JOUE",
+     "fetched_at": "2026-12-02T09:45:08+00:00"
+    }
+   ],
+   "first_seen": "2026-12-02T09:44:43.704+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
+   "last_changed": "2026-12-02T09:44:43.704+00:00",
+   "score": 16,
+   "priority": "low",
+   "practices": [
+    "Conseil juridique général"
+   ],
+   "matched": [
+    "services juridiques"
+   ],
+   "why": "Mission juridique/conseil (« services juridiques ») · acheteur stratégique · avis d'attribution (veille concurrentielle).",
+   "breakdown": [
+    {
+     "label": "Mission juridique : services juridiques",
+     "points": 20
+    },
+    {
+     "label": "Acheteur stratégique : direction generale du tresor",
+     "points": 6
+    },
+    {
+     "label": "Type d'avis (award)",
+     "points": -10
+    }
+   ],
+   "has_legal_signal": true,
+   "matched_queries": [
+    "concurrent : Dentons"
+   ],
+   "competitors": [
+    "Dentons"
+   ],
+   "competitor_evidence": {
+    "Dentons": "mentionné"
+   }
+  },
+  {
+   "id": "BOAMP:23-89144",
+   "origin": "auto",
+   "src": "BOAMP",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:23-89144",
+   "title": "marche de prestations de conseil en matiere technique, economique, juridique et financiere pour le renouvellement de la concession du stade de france.",
+   "buyer": "Direction Générale du Trésor",
+   "country": "FRA",
+   "pub": "2023-06-29",
+   "type": "award",
+   "type_label": "Résultat de marché",
+   "cpv": [
+    "79100000",
+    "66171000",
+    "71621000",
+    "71311300"
+   ],
+   "value": 1510317.0,
+   "lots": "Assistance en matière juridique et financière / Expertise sur lensemble des aspects juridiques (notamment droit public, droit bancaire et financier, droit immobilier, droit fiscal et droit social) et financiers (notamment modalités de financement du projet et modélisation financière) du projet. / Compréhension des enjeux et facteurs clefs de succès / Qualité de léquipe et des profils proposés et références sur des prestations similaires / Qualité de la méthodologie proposée / Assistance en matière technique et économique / Expertise sur lensemble des aspects techniques (notamment techniques de construction, détat du bâti, dentretien-maintenance de ce type dinfrastructures) et économiques (notamment exploitation commerciale denceintes sportives ou de spectacle et économie du sport) du projet.",
+   "family": "Marchés européens",
+   "procedure_label": "Procédure Ouverte",
+   "sources": [
+    {
+     "source": "BOAMP",
+     "source_id": "23-89144",
+     "url": "https://www.boamp.fr/pages/avis/?q=idweb:23-89144",
+     "pub": "2023-06-29",
+     "type": "award",
+     "type_label": "Résultat de marché",
+     "family": "Marchés européens",
+     "fetched_at": "2026-12-02T09:45:08+00:00"
+    }
+   ],
+   "first_seen": "2026-12-02T09:44:43.704+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
+   "last_changed": "2026-12-02T09:44:43.704+00:00",
+   "score": 49,
+   "priority": "medium",
+   "practices": [
+    "Finance & Bancaire",
+    "Construction & Immobilier",
+    "Project Finance & Infrastructure"
+   ],
+   "matched": [
+    "juridique et financiere",
+    "financement",
+    "bancaire",
+    "construction",
+    "immobilier",
+    "infrastructures"
+   ],
+   "why": "Mission juridique/conseil (« juridique et financiere ») · domaine(s) : Finance & Bancaire, Construction & Immobilier, Project Finance & Infrastructure · acheteur stratégique · pénalisé : maintenance · avis d'attribution (veille concurrentielle).",
+   "breakdown": [
+    {
+     "label": "Mission juridique : juridique et financiere",
+     "points": 20
+    },
+    {
+     "label": "Finance & Bancaire : financement, bancaire",
+     "points": 14
+    },
+    {
+     "label": "Construction & Immobilier : construction, immobilier",
+     "points": 9
+    },
+    {
+     "label": "Project Finance & Infrastructure : infrastructures",
+     "points": 8
+    },
+    {
+     "label": "Acheteur stratégique : direction generale du tresor",
+     "points": 6
+    },
+    {
+     "label": "Valeur ≥ 1 000 000 €",
+     "points": 8
+    },
+    {
+     "label": "Hors cible : maintenance",
+     "points": -6
+    },
+    {
+     "label": "Type d'avis (award)",
+     "points": -10
+    }
+   ],
+   "has_legal_signal": true,
+   "matched_queries": [
+    "concurrent : Dentons"
+   ],
+   "competitors": [
+    "Dentons"
+   ],
+   "competitor_evidence": {
+    "Dentons": "titulaire"
+   },
+   "lot_count": 7,
+   "description": "Fourniture à lEtat de prestations de conseil en matière technique, économique, juridique et financière pour le renouvellement de la concession du Stade de France, cest-à-dire lors de la préparation, de la passation et du démarrage de lexécution de la nouvelle concession. Assistance en matière juridique et financière Assistance en matière technique et économique"
+  },
+  {
+   "id": "TED:292989-2023",
+   "origin": "auto",
+   "src": "TED",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/292989-2023",
+   "title": "Belgique-Bruxelles: Prestation de conseils juridiques — SRB/OP/3/2022",
+   "buyer": "Conseil de résolution unique (CRU)",
+   "country": "BEL",
+   "pub": "2023-05-17",
+   "type": "award",
+   "type_label": "can-standard",
+   "cpv": [
+    "79100000"
+   ],
+   "family": "TED / JOUE",
+   "sources": [
+    {
+     "source": "TED",
+     "source_id": "292989-2023",
+     "url": "https://ted.europa.eu/fr/notice/-/detail/292989-2023",
+     "pub": "2023-05-17",
+     "type": "award",
+     "type_label": "can-standard",
+     "family": "TED / JOUE",
+     "fetched_at": "2026-12-02T09:45:08+00:00"
+    }
+   ],
+   "first_seen": "2026-12-02T09:44:43.704+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
+   "last_changed": "2026-12-02T09:44:43.704+00:00",
+   "score": 0,
+   "priority": "low",
+   "why": "Pas de signal juridique explicite — à vérifier · avis d'attribution (veille concurrentielle) · droit étranger (acheteur hors de France) : priorité plafonnée à moyenne.",
+   "breakdown": [
+    {
+     "label": "Type d'avis (award)",
+     "points": -10
+    }
+   ],
+   "has_legal_signal": false,
+   "matched_queries": [
+    "concurrent : A&O Shearman"
+   ],
+   "competitors": [
+    "A&O Shearman"
+   ],
+   "competitor_evidence": {
+    "A&O Shearman": "mentionné"
+   }
+  },
+  {
    "id": "TED:204316-2023",
    "origin": "auto",
    "src": "TED",
@@ -83641,6 +86263,194 @@
    },
    "lot_count": 3,
    "description": "Marché d'assistance administrative méthodologique et juridique pour les opérations d'aménagement et de construction du GHT de la Loire. Marché d'assistance administrative méthodologique et juridique pour les opérations d'aménagement et de construction du GHT de la Loire"
+  },
+  {
+   "id": "TED:183122-2023",
+   "origin": "auto",
+   "src": "TED",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/183122-2023",
+   "title": "Italie-Rome: Services de conseil juridique",
+   "buyer": "Investimenti Immobiliari Italiani SGR S.p.A.",
+   "country": "ITA",
+   "pub": "2023-03-28",
+   "type": "award",
+   "type_label": "can-standard",
+   "cpv": [
+    "79111000"
+   ],
+   "family": "TED / JOUE",
+   "sources": [
+    {
+     "source": "TED",
+     "source_id": "183122-2023",
+     "url": "https://ted.europa.eu/fr/notice/-/detail/183122-2023",
+     "pub": "2023-03-28",
+     "type": "award",
+     "type_label": "can-standard",
+     "family": "TED / JOUE",
+     "fetched_at": "2026-12-02T09:45:08+00:00"
+    }
+   ],
+   "first_seen": "2026-12-02T09:44:43.704+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
+   "last_changed": "2026-12-02T09:44:43.704+00:00",
+   "score": 20,
+   "priority": "low",
+   "practices": [
+    "Conseil juridique général"
+   ],
+   "matched": [
+    "conseil juridique"
+   ],
+   "why": "Mission juridique/conseil (CPV 79111000 + « conseil juridique ») · avis d'attribution (veille concurrentielle) · droit étranger (acheteur hors de France) : priorité plafonnée à moyenne.",
+   "breakdown": [
+    {
+     "label": "CPV juridique 79111000",
+     "points": 25
+    },
+    {
+     "label": "Mission juridique : conseil juridique",
+     "points": 20
+    },
+    {
+     "label": "Plafond signal juridique",
+     "points": -15
+    },
+    {
+     "label": "Type d'avis (award)",
+     "points": -10
+    }
+   ],
+   "has_legal_signal": true,
+   "matched_queries": [
+    "concurrent : Dentons"
+   ],
+   "competitors": [
+    "Dentons"
+   ],
+   "competitor_evidence": {
+    "Dentons": "mentionné"
+   }
+  },
+  {
+   "id": "TED:21339-2023",
+   "origin": "auto",
+   "src": "TED",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/21339-2023",
+   "title": "France-Paris: Services de conseils et de représentation juridiques",
+   "buyer": "soc de livraison ouvrages olympiques",
+   "country": "FRA",
+   "pub": "2023-01-13",
+   "type": "award",
+   "type_label": "can-social",
+   "cpv": [
+    "79110000"
+   ],
+   "family": "TED / JOUE",
+   "sources": [
+    {
+     "source": "TED",
+     "source_id": "21339-2023",
+     "url": "https://ted.europa.eu/fr/notice/-/detail/21339-2023",
+     "pub": "2023-01-13",
+     "type": "award",
+     "type_label": "can-social",
+     "family": "TED / JOUE",
+     "fetched_at": "2026-12-02T09:45:08+00:00"
+    }
+   ],
+   "first_seen": "2026-12-02T09:44:43.704+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
+   "last_changed": "2026-12-02T09:44:43.704+00:00",
+   "score": 0,
+   "priority": "low",
+   "why": "Pas de signal juridique explicite — à vérifier · avis d'attribution (veille concurrentielle).",
+   "breakdown": [
+    {
+     "label": "Type d'avis (award)",
+     "points": -10
+    }
+   ],
+   "has_legal_signal": false,
+   "matched_queries": [
+    "concurrent : Watson Farley & Williams"
+   ],
+   "competitors": [
+    "Watson Farley & Williams"
+   ],
+   "competitor_evidence": {
+    "Watson Farley & Williams": "mentionné"
+   }
+  },
+  {
+   "id": "BOAMP:23-4127",
+   "origin": "auto",
+   "src": "BOAMP",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:23-4127",
+   "title": "Prestations de conseil juridique et représentation en justice pour les besoins de la SOLIDEO",
+   "buyer": "SOC DE LIVRAISON OUVRAGES OLYMPIQUES",
+   "country": "FRA",
+   "pub": "2023-01-12",
+   "type": "award",
+   "type_label": "Résultat de marché",
+   "cpv": [
+    "79110000"
+   ],
+   "value": 1383300.0,
+   "lots": "Droit de la propriété intellectuelle et artistique, droit de la propriété industrielle, gestion et protection des marques et des noms de domaine / Fiscalité / Droit de la commande publique / Droit des affaires et droit des contrats privés (France et international) / Droit pénal / Droit de la presse, des médias, technologies et télécommunications / RGPD et accompagnement CNIL / Droit de la responsabilité et des assurances",
+   "family": "Marchés européens",
+   "procedure_label": "Procédure Ouverte",
+   "sources": [
+    {
+     "source": "BOAMP",
+     "source_id": "23-4127",
+     "url": "https://www.boamp.fr/pages/avis/?q=idweb:23-4127",
+     "pub": "2023-01-12",
+     "type": "award",
+     "type_label": "Résultat de marché",
+     "family": "Marchés européens",
+     "fetched_at": "2026-12-02T09:45:08+00:00"
+    }
+   ],
+   "first_seen": "2026-12-02T09:44:43.704+00:00",
+   "last_seen": "2026-12-02T09:44:43.704+00:00",
+   "last_changed": "2026-12-02T09:44:43.704+00:00",
+   "score": 18,
+   "priority": "low",
+   "practices": [
+    "Conseil juridique général"
+   ],
+   "matched": [
+    "conseil juridique",
+    "representation en justice"
+   ],
+   "why": "Mission juridique/conseil (« conseil juridique ») · avis d'attribution (veille concurrentielle).",
+   "breakdown": [
+    {
+     "label": "Mission juridique : conseil juridique, representation en justice",
+     "points": 20
+    },
+    {
+     "label": "Valeur ≥ 1 000 000 €",
+     "points": 8
+    },
+    {
+     "label": "Type d'avis (award)",
+     "points": -10
+    }
+   ],
+   "has_legal_signal": true,
+   "matched_queries": [
+    "concurrent : Watson Farley & Williams"
+   ],
+   "competitors": [
+    "Watson Farley & Williams"
+   ],
+   "competitor_evidence": {
+    "Watson Farley & Williams": "titulaire"
+   },
+   "lot_count": 8,
+   "description": "Prestations de conseil juridique et représentation en justice pour les besoins de la SOLIDEO Prestations de conseil juridique et de représentation juridique de la SOLIDEO - Lot 1 : Droit de la propriété intellectuelle et artistique, droit de la propriété industrielle, gestion et protection des marques et des noms de domaine Prestations de conseil juridique et de représentation juridique de la SOLIDEO - Lot 2 : Fiscalité Prestations de conseil juridique et de représentation juridique de la SOLIDEO - Lot 4 : Droit de la commande publique Prestations de conseil juridique et de représentation juridique de la SOLIDEO - Lot 6 : Social Prestations de conseil juridique et de représentation juridique"
   }
  ],
  "competition": {
@@ -84191,7 +87001,7 @@
    "Norton Rose Fulbright",
    "Reed Smith"
   ],
-  "last_run": "2026-12-02T09:41:27.441+00:00",
+  "last_run": "2026-12-02T09:44:43.704+00:00",
   "status": "ok",
   "since": "2023-01-01",
   "errors": []
