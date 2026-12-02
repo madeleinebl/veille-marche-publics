@@ -215,6 +215,13 @@ button.fi{cursor:pointer}
 .link-badge{display:inline-block;font-size:.63rem;padding:.1rem .4rem;border-radius:4px;margin-top:.2rem;cursor:pointer;text-decoration:none;font-weight:600}
 .link-call{background:#e3f2fd;color:#1565c0;border:1px solid #90caf9}
 .link-award{background:#e8f5e9;color:#2e7d32;border:1px solid #a5d6a7}
+/* --- lien dossier de consultation --- */
+td.links{white-space:nowrap}
+td.links .bv{display:block;text-align:center;margin-bottom:.3rem}
+.bv-dce{background:#fff3e0!important;color:#e65100!important;border:1px solid #ffcc80}
+.bv-dce:hover{background:#e65100!important;color:#fff!important}
+.bv-dce-none{display:block;text-align:center;font-size:.68rem;color:var(--text-3);text-decoration:none}
+.bv-dce-none:hover{color:var(--acc);text-decoration:underline}
 /* --- veille concurrentielle --- */
 .cw-info{font-size:.78rem;color:var(--text-2);background:#f5f7fb;border:1px solid var(--border);border-radius:8px;padding:.6rem .8rem;margin:.85rem 0 .6rem}
 .cw-chips{display:flex;gap:.4rem;flex-wrap:wrap;margin-bottom:.75rem}
@@ -447,6 +454,15 @@ function resultFilter(items){var rf=$("rf")?$("rf").value:"hide",tf=$("tf")?$("t
   if(rf==="only")return items.filter(isResult);
   if(rf==="hide"&&tf!=="award")return items.filter(function(n){return!isResult(n);});
   return items;}
+/* lien vers le dossier de consultation (DCE) */
+var DCE_LABEL={"documents":["📂 Dossier de consultation","Documents de la consultation : règlement, cahier des charges (CCTP/CCAP), conditions de candidature"],
+  "profil":["📂 DCE sur la plateforme","Plateforme de l'acheteur où télécharger le dossier de consultation"],
+  "depot":["📂 Plateforme de dépôt","Plateforme de dépôt des offres (le dossier de consultation y est en général téléchargeable)"]};
+function dceLink(n){
+  if(n.dce_url){var L=DCE_LABEL[n.dce_kind]||DCE_LABEL.documents;
+    return '<a href="'+esc(n.dce_url)+'" target="_blank" rel="noopener" class="bv bv-dce" title="'+esc(L[1])+'">'+L[0]+' ↗</a>';}
+  return '<a href="'+esc(n.url)+'" target="_blank" rel="noopener" class="bv-dce-none" title="Lien vers le dossier non fourni dans les données : voir la rubrique « Documents de marché » de l\'avis officiel">📂 DCE : voir l\'avis</a>';
+}
 function row(n){
   var dl=daysLeft(n.dl),t=trackingFor(n.id);
   var cls="nr"+(dl!==null&&dl<0?" exp":"")+(n.priority==="high"&&!isResult(n)?" kw-row":"")+(isResult(n)?" res":"");
@@ -479,7 +495,7 @@ function row(n){
     '<td><select class="status-select '+stClass(t.status)+'" data-id="'+esc(n.id)+'">'+opts+'</select>'+
       '<button class="note-btn" data-note="'+esc(n.id)+'">&#9998; Note</button>'+
       (t.note?'<span class="row-note">'+esc(String(t.note).slice(0,160))+'</span>':'')+'</td>'+
-    '<td><a href="'+esc(n.url)+'" target="_blank" rel="noopener" class="bv">Voir ↗</a></td></tr>';
+    '<td class="links"><a href="'+esc(n.url)+'" target="_blank" rel="noopener" class="bv">Voir l\'avis ↗</a>'+dceLink(n)+'</td></tr>';
 }
 
 /* ---------- filtres ---------- */

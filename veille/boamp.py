@@ -63,6 +63,55 @@ def _walk(obj, path=()):
         yield path, obj
 
 
+URL_RE = re.compile(r"https?://[^\s\"'<>()\]\[]+", re.I)
+DCE_PLATFORMS = ("marches-publics.gouv.fr", "marchespublics", "achatpublic", "maximilien", "marches-securises",
+                 "megalis", "e-marchespublics", "klekoon", "aws-achat", "awsolutions", "marches-publics.info",
+                 "synapse", "marchesonline", "francemarches", "e-bourgogne", "ternum", "atexo", "marches.",
+                 "achats.", "salledesmarches", "projets-achats", "omnikles", "dematis", "centraledesmarches",
+                 "safetender", "eu-supply", "plateforme")
+NOT_DCE = ("boamp.fr", "ted.europa.eu", "legifrance", "telerecours", "conseil-etat", "juradm", "tribunal",
+           "service-public", "insee.fr", "impots.gouv", "urssaf", "europa.eu/legal", "eur-lex", "w3.org", "schemas")
+
+
+def _clean_url(u):
+    return u.rstrip(".,;:)]}>")
+
+
+def extract_doc_url(donnees):
+    """Adresse d'accès au dossier de consultation (DCE) trouvée dans les données de l'avis.
+    Renvoie (url, nature) : nature = 'documents' (adresse des documents de marché),
+    'profil' (profil d'acheteur / plateforme) ou 'depot' (adresse de dépôt des offres) ; (None, None) sinon."""
+    obj = _as_obj(donnees)
+    if obj in (None, ""):
+        return None, None
+    found = {"documents": [], "profil": [], "depot": [], "autre": []}
+    pairs = [((), obj)] if isinstance(obj, str) else list(_walk(obj))
+    for path, val in pairs:
+        if val is None:
+            continue
+        keys = "/".join(path).lower()
+        for u in URL_RE.findall(str(val)):
+            u = _clean_url(u)
+            lu = u.lower()
+            if any(x in lu for x in NOT_DCE):
+                continue
+            if re.search(r"(callfortendersdocument|documentreference|dce|document|url_doc|adresse_doc|cahier)", keys):
+                found["documents"].append(u)
+            elif re.search(r"(buyerprofile|profil|url_acheteur|adresse_acheteur|website|url_internet)", keys):
+                found["profil"].append(u)
+            elif re.search(r"(tenderrecipient|endpoint|submission|remise|depot|dépôt|offre)", keys):
+                found["depot"].append(u)
+            elif any(x in lu for x in DCE_PLATFORMS):
+                found["autre"].append(u)
+    for kind, label in (("documents", "documents"), ("profil", "profil"), ("autre", "profil"), ("depot", "depot")):
+        if found[kind]:
+            # préférer une adresse qui pointe vers une consultation précise plutôt qu'une page d'accueil
+            best = sorted(found[kind], key=lambda u: (("consultation" not in u.lower() and "refpub" not in u.lower()
+                                                       and "id=" not in u.lower()), -len(u)))[0]
+            return best, label
+    return None, None
+
+
 def extract_from_donnees(donnees):
     """Extrait CPV, description, lots, valeur, identifiant de procédure (UUID) du champ 'donnees' (eForms/JSON)."""
     obj = _as_obj(donnees)
@@ -133,6 +182,7 @@ def parse_record(r, fetched_at):
     if not idweb:
         return None
     d = extract_from_donnees(r.get("donnees"))
+    dce = extract_doc_url(r.get("donnees"))
     nature = r.get("nature")
     libelle = r.get("nature_libelle")
     typ = _type_from_nature(nature, libelle)
@@ -167,6 +217,8 @@ def parse_record(r, fetched_at):
         "description": " ".join(d["description"])[:3000],
         "lots": " / ".join(lots)[:2000] if lots else None,
         "procedure_id": d["procedure_id"],
+        "dce_url": dce[0],
+        "dce_kind": dce[1],
         "uuids": d["uuids"],
         "linked_ids": linked_idwebs(r.get("gestion"), idweb),
         "fetched_at": fetched_at,

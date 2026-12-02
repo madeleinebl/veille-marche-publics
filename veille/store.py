@@ -124,6 +124,7 @@ class Store:
             "description": rec.get("description") or "", "lots": rec.get("lots"),
             "procedure_id": rec.get("procedure_id"), "uuids": sorted(set(rec.get("uuids") or [])),
             "family": rec.get("family"), "procedure_label": rec.get("procedure_label"),
+            "dce_url": rec.get("dce_url"), "dce_kind": rec.get("dce_kind"),
             "sources": [self._src(rec)], "corrigenda": [],
             "first_seen": run_id, "last_seen": run_id, "last_changed": run_id, "changes": [],
             "matched_queries": rec.get("matched_queries", []),
@@ -139,6 +140,10 @@ class Store:
         for f in ("value", "lots", "description", "procedure_id", "family", "procedure_label"):
             if not n.get(f) and rec.get(f):
                 n[f] = rec[f]
+        # lien vers le dossier de consultation : on garde le plus précis (documents > profil > dépôt)
+        rank = {"documents": 3, "profil": 2, "depot": 1}
+        if rec.get("dce_url") and rank.get(rec.get("dce_kind"), 0) >= rank.get(n.get("dce_kind"), 0):
+            n["dce_url"], n["dce_kind"] = rec["dce_url"], rec.get("dce_kind")
         n["uuids"] = sorted(set(n.get("uuids", [])) | set(rec.get("uuids") or []))
         for q in rec.get("matched_queries", []):
             if q not in n.setdefault("matched_queries", []):

@@ -9,6 +9,7 @@ from datetime import datetime, timezone
 from .enrich import extract_winners_from_ted
 from .http import SourceError, request_json
 
+DOC_FIELDS = ["document-url-lot", "submission-url-lot"]  # adresse des documents de marché (BT-15) / de dépôt (BT-18)
 FIELD_SETS = [
     ["publication-number", "publication-date", "notice-title", "buyer-name", "buyer-country",
      "classification-cpv", "deadline-receipt-tender-date-lot", "notice-type", "form-type",
@@ -18,6 +19,7 @@ FIELD_SETS = [
      "classification-cpv", "deadline-receipt-tender-date-lot", "notice-type", "links"],
     ["publication-number", "publication-date", "notice-title", "buyer-name", "buyer-country"],
 ]
+FIELD_SETS.insert(0, FIELD_SETS[0] + DOC_FIELDS)
 LANG_PREF = ["fra", "FRA", "fr", "eng", "ENG", "en"]
 
 
@@ -97,6 +99,9 @@ def parse_notice(n, fetched_at):
     lots_t = pick(n.get("title-lot"), " / ")
     lots_d = pick(n.get("description-lot"), " / ")
     proc = as_list(n.get("procedure-identifier"))
+    docs = [u for u in as_list(n.get("document-url-lot")) if str(u).lower().startswith("http")]
+    subs = [u for u in as_list(n.get("submission-url-lot")) if str(u).lower().startswith("http")]
+    doc_url, doc_kind = (docs[0], "documents") if docs else ((subs[0], "depot") if subs else (None, None))
     typ = map_type(nt, ft)
     rec = {
         "uid": f"TED:{pn}",
@@ -117,6 +122,8 @@ def parse_notice(n, fetched_at):
         "description": pick(n.get("description-proc"))[:3000],
         "lots": (lots_t + (" — " + lots_d if lots_d and lots_d != lots_t else ""))[:2000] or None,
         "procedure_id": proc[0].lower() if proc else None,
+        "dce_url": doc_url,
+        "dce_kind": doc_kind,
         "uuids": [p.lower() for p in proc],
         "linked_ids": [],
         "fetched_at": fetched_at,

@@ -316,3 +316,26 @@ def test_country_filter_for_ambiguous_acronym():
     assert compmod.tag_notice(de, comp) and "competitors" not in de
     fr = {"type": "award", "title": "Conseil juridique", "cpv": ["79111000"], "country": "FRA", "description": "XYZ avocats"}
     assert compmod.tag_notice(fr, comp) and fr["competitors"] == ["Sigle"]
+
+
+# ---------------- lien vers le dossier de consultation ----------------
+def test_boamp_doc_url_extraction():
+    d = {"EFORMS": {"ContractNotice": {
+        "cac:ContractingParty": {"cac:BuyerProfileURI": "https://www.ville-exemple.fr"},
+        "cac:TenderingTerms": {"cac:CallForTendersDocumentReference": {
+            "cac:Attachment": {"cac:ExternalReference": {
+                "cbc:URI": "https://www.marches-publics.gouv.fr/app.php/entreprise/consultation/3104642?orgAcronyme=s2d"}}}},
+        "cac:TenderRecipientParty": {"cbc:EndpointID": "https://www.marches-publics.gouv.fr"},
+        "cac:AppealTerms": {"cbc:URI": "https://www.telerecours.fr"}}}}
+    url, kind = boamp.extract_doc_url(json.dumps(d))
+    assert kind == "documents" and url.endswith("consultation/3104642?orgAcronyme=s2d")
+    url2, kind2 = boamp.extract_doc_url(json.dumps({"IDENTITE": {"URL_PROFIL_ACHETEUR": "https://www.achatpublic.com/sdm/ent/gen/ent_detail.do?PCSLID=CSL_2026_XYZ"}}))
+    assert kind2 == "profil" and "achatpublic" in url2
+    assert boamp.extract_doc_url(json.dumps({"RECOURS": {"URL": "https://www.telerecours.fr"}})) == (None, None)
+
+
+def test_ted_doc_url():
+    rec = ted.parse_notice({"publication-number": "1-2026", "notice-title": {"fra": ["TEST"]},
+                            "document-url-lot": ["https://www.marches-publics.gouv.fr/entreprise/consultation/1"],
+                            "submission-url-lot": ["https://www.marches-publics.gouv.fr"]}, "t")
+    assert rec["dce_url"].endswith("/consultation/1") and rec["dce_kind"] == "documents"
