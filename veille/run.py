@@ -111,6 +111,13 @@ def main(argv=None):
             f"{info['updated']} mis à jour, {info['corrigenda']} rectificatifs, {info['merged']} fusionnés, "
             f"{info['filtered_low_score']} écartés (score faible) en {info['duration_s']} s")
 
+    if not args.offline:
+        try:
+            from .diag import run_if_requested
+            run_if_requested(data_dir, store, cfg, session, log)
+        except Exception as e:  # le diagnostic ne doit jamais bloquer la collecte
+            log(f"Diagnostic ignoré : {e}")
+
     # Veille concurrentielle : attributions remportées par les cabinets suivis (config/competitors.json)
     comp_cfg = load_competitors()
     if comp_cfg.get("enabled") and comp_cfg.get("firms") and not args.offline and (not wanted or "CONCURRENCE" in wanted):
