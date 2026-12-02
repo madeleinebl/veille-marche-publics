@@ -561,7 +561,7 @@ function getFiltered(tab){
     if(sf==="pub_asc")return(a.pub||"").localeCompare(b.pub||"");
     if(sf==="dl_asc")return(a.dl||"9999").localeCompare(b.dl||"9999");
     if(sf==="val_desc")return(b.value||0)-(a.value||0);
-    return(PRANK[b.priority]||0)-(PRANK[a.priority]||0)||(b.score||0)-(a.score||0)||(b.pub||"").localeCompare(a.pub||"");
+    return(PRANK[b.priority]||0)-(PRANK[a.priority]||0)||(b.pub||"").localeCompare(a.pub||"")||(b.score||0)-(a.score||0);  /* priorité, puis date la plus récente */
   });
   return items;
 }
