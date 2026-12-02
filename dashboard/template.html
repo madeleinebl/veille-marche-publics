@@ -234,6 +234,12 @@ details.fiche tr{display:block;border-bottom:1px solid #fff3e0;padding:.3rem .55
 details.fiche th{display:block;text-align:left;color:#bf360c;font-weight:700;padding:0 0 .1rem;text-transform:uppercase;letter-spacing:.03em;font-size:.63rem;background:none;border:none;cursor:default;white-space:normal}
 details.fiche td{display:block;padding:0;border:none;color:var(--text);line-height:1.45}
 details.fiche ul{margin:0;padding-left:1rem}
+/* --- valeur affichée --- */
+.vmain{font-weight:600}
+.vsub{font-size:.64rem;color:var(--text-3);font-weight:500;white-space:nowrap}
+.val-edit{border:none;background:none;color:var(--text-3);cursor:pointer;font-size:.7rem;padding:0 .15rem}
+.val-edit:hover{color:var(--acc)}
+details.fiche li.lot-me{font-weight:700;color:#bf360c}
 /* --- veille concurrentielle --- */
 .cw-info{font-size:.78rem;color:var(--text-2);background:#f5f7fb;border:1px solid var(--border);border-radius:8px;padding:.6rem .8rem;margin:.85rem 0 .6rem}
 .cw-chips{display:flex;gap:.4rem;flex-wrap:wrap;margin-bottom:.75rem}
@@ -488,7 +494,11 @@ function ficheBlock(n){
   add("Objet",f.objet?esc(f.objet):"");
   add("Lots",(!n.lots&&f.nb_lots)?f.nb_lots+" lots":"");
   add("Durée",esc(f.duree||""));
-  add("Montant estimé",n.value?fmtVal(n.value):"");
+  add("Montant estimé (appel d'offres)",n.value?fmtVal(n.value):"");
+  if(f.lots_detail&&f.lots_detail.length){var foc=n.lot_focus||{};
+    add("Lots",'<ul>'+f.lots_detail.map(function(l){var me=foc.id&&l.id===foc.id&&l.titre===foc.titre;
+      return'<li'+(me?' class="lot-me"':'')+'>'+(me?'🎯 ':'')+esc(l.id||"")+(l.titre?' — '+esc(l.titre):'')+(l.valeur?' — <b>'+fmtVal(l.valeur)+'</b>':'')+'</li>';}).join("")+'</ul>'+
+      (foc.id?'<div class="small">🎯 Lot le plus proche de nos domaines ('+esc(foc.pourquoi||"")+').</div>':''));}
   add("Procédure",esc(f.procedure||n.procedure_label||""));
   add("Date limite",esc(f.date_limite||(n.dl?fmtDate(n.dl):"")));
   add("Référence",f.reference?'<b>'+esc(f.reference)+'</b> <button class="copy-ref" data-copy="'+esc(f.reference)+'" title="Copier">⧉</button>':"");
@@ -501,6 +511,19 @@ function ficheBlock(n){
   if(!rows.length)rows.push('<tr><td colspan="2" class="small">Détails non disponibles dans les données : ouvrez l\'avis complet (PDF) ou l\'avis officiel.</td></tr>');
   return '<details class="fiche"><summary>📋 Ce qui est demandé &amp; conditions pour postuler</summary><table>'+rows.join("")+'</table></details>';
 }
+/* valeur affichée : saisie manuelle > valeur du lot qui nous concerne > valeur globale */
+function shownValue(n){var t=trackingFor(n.id);
+  if(t.value!==undefined&&t.value!==null&&t.value!=="")return{v:+t.value,kind:"manual"};
+  if(n.lot_focus&&n.lot_focus.valeur)return{v:n.lot_focus.valeur,kind:"lot"};
+  return{v:n.value,kind:"global"};}
+function valCell(n){var s=shownValue(n),h='<span class="vmain">'+fmtVal(s.v)+'</span>';
+  if(s.kind==="manual")h+='<div class="vsub">✎ valeur saisie</div>';
+  else if(s.kind==="lot")h+='<div class="vsub" title="'+esc((n.lot_focus.titre||"")+(n.lot_focus.pourquoi?" — "+n.lot_focus.pourquoi:""))+'">🎯 '+esc(n.lot_focus.id||"lot")+'</div>';
+  if(s.kind!=="global"&&n.value&&n.value!==s.v)h+='<div class="vsub">total AO : '+fmtVal(n.value)+'</div>';
+  return h+'<button class="val-edit" data-val="'+esc(n.id)+'" title="Modifier la valeur affichée">✎</button>';}
+function parseAmount(txt){var t=String(txt||"").trim().toLowerCase().replace(/€|eur|ht|ttc/g,"").replace(/\s/g,"").replace(",",".");
+  if(!t)return"";var m=t.match(/^([0-9]*\.?[0-9]+)(k|m|md)?$/);if(!m)return null;
+  var v=parseFloat(m[1])*(m[2]==="k"?1e3:m[2]==="m"?1e6:m[2]==="md"?1e9:1);return isFinite(v)?Math.round(v):null;}
 function row(n){
   var dl=daysLeft(n.dl),t=trackingFor(n.id);
   var cls="nr"+(dl!==null&&dl<0?" exp":"")+(n.priority==="high"&&!isResult(n)?" kw-row":"")+(isResult(n)?" res":"");
@@ -528,7 +551,7 @@ function row(n){
       (matchesAlert(n)?'<span style="display:inline-block;font-size:.6rem;font-weight:800;padding:.05rem .35rem;border-radius:4px;background:#e53935;color:#fff;margin-left:.3rem;vertical-align:middle">🔔 ALERTE</span>':'')+
       srcBadges(n)+'</td>'+
     '<td class="cty"><span class="tb '+(TCLS[n.type]||"tb-other")+'">'+esc(TLABELS[n.type]||n.type)+'</span></td>'+
-    '<td class="cv">'+fmtVal(n.value)+'</td>'+
+    '<td class="cv">'+valCell(n)+'</td>'+
     '<td class="cdl">'+dlBadge(n.dl)+'</td>'+
     '<td><select class="status-select '+stClass(t.status)+'" data-id="'+esc(n.id)+'">'+opts+'</select>'+
       '<button class="note-btn" data-note="'+esc(n.id)+'">&#9998; Note</button>'+
@@ -645,7 +668,7 @@ function buildCpv(){
 function exportCSV(){
   var rows=getFiltered(curTab);
   var headers=["ID","Publication","Domaines","Mots-clés","Titre","Acheteur","Pays","Type","CPV","Valeur EUR","Échéance","Sources","URL","Statut suivi","Note"];
-  var csv=[headers].concat(rows.map(function(n){var t=trackingFor(n.id);return[n.id,n.pub,(n.practices||[]).join(" | "),(n.matched||[]).join(" | "),n.title,n.buyer,n.country,TLABELS[n.type]||n.type,(n.cpv||[]).join(" | "),n.value||"",n.dl||"",(n.sources||[]).map(function(s){return s.source+" "+s.source_id;}).join(" | "),n.url,t.status,t.note];}));
+  var csv=[headers].concat(rows.map(function(n){var t=trackingFor(n.id);return[n.id,n.pub,(n.practices||[]).join(" | "),(n.matched||[]).join(" | "),n.title,n.buyer,n.country,TLABELS[n.type]||n.type,(n.cpv||[]).join(" | "),shownValue(n).v||"",n.dl||"",(n.sources||[]).map(function(s){return s.source+" "+s.source_id;}).join(" | "),n.url,t.status,t.note];}));
   var content=csv.map(function(r){return r.map(function(v){return'"'+String(v==null?"":v).replace(/"/g,'""')+'"';}).join(";");}).join("\r\n");
   saveFile("veille-marches-publics.csv","﻿"+content,"text/csv;charset=utf-8");
 }
@@ -658,7 +681,7 @@ function buildExportTable(){
     '<div class="sub">Export du '+esc(date)+' — France — '+rows.length+' avis</div>'+
     '<table><tr><th>Date</th><th>Titre</th><th>Acheteur</th><th>Type</th><th>Valeur</th><th>Échéance</th><th>Domaines</th><th>Suivi</th></tr>';
   rows.forEach(function(n){var t=trackingFor(n.id);
-    h+='<tr><td>'+esc(fmtDate(n.pub))+'</td><td>'+esc(String(n.title).slice(0,120))+'</td><td>'+esc(n.buyer||"")+'</td><td>'+esc(TLABELS[n.type]||n.type)+'</td><td>'+esc(fmtVal(n.value))+'</td><td>'+esc(n.dl?fmtDate(n.dl):"—")+'</td><td>'+esc((n.practices||[]).join(", "))+'</td><td>'+esc(t.status||"—")+'</td></tr>';});
+    h+='<tr><td>'+esc(fmtDate(n.pub))+'</td><td>'+esc(String(n.title).slice(0,120))+'</td><td>'+esc(n.buyer||"")+'</td><td>'+esc(TLABELS[n.type]||n.type)+'</td><td>'+esc(fmtVal(shownValue(n).v))+'</td><td>'+esc(n.dl?fmtDate(n.dl):"—")+'</td><td>'+esc((n.practices||[]).join(", "))+'</td><td>'+esc(t.status||"—")+'</td></tr>';});
   h+='</table></body></html>';
   return h;
 }
@@ -678,7 +701,7 @@ function exportPDF(){
     '<div class="sub">Export du '+esc(date)+' — France — '+rows.length+' avis</div>'+
     '<table><tr><th>Date</th><th>Titre</th><th>Acheteur</th><th>Type</th><th>Valeur</th><th>Échéance</th><th>Domaines</th><th>Suivi</th></tr>');
   rows.forEach(function(n){var t=trackingFor(n.id);
-    w.document.write('<tr><td>'+esc(fmtDate(n.pub))+'</td><td>'+esc(String(n.title).slice(0,120))+'</td><td>'+esc(n.buyer||"")+'</td><td>'+esc(TLABELS[n.type]||n.type)+'</td><td>'+esc(fmtVal(n.value))+'</td><td>'+esc(n.dl?fmtDate(n.dl):"—")+'</td><td>'+esc((n.practices||[]).join(", "))+'</td><td>'+esc(t.status||"—")+'</td></tr>');});
+    w.document.write('<tr><td>'+esc(fmtDate(n.pub))+'</td><td>'+esc(String(n.title).slice(0,120))+'</td><td>'+esc(n.buyer||"")+'</td><td>'+esc(TLABELS[n.type]||n.type)+'</td><td>'+esc(fmtVal(shownValue(n).v))+'</td><td>'+esc(n.dl?fmtDate(n.dl):"—")+'</td><td>'+esc((n.practices||[]).join(", "))+'</td><td>'+esc(t.status||"—")+'</td></tr>');});
   w.document.write('</table></body></html>');
   w.document.close();
   setTimeout(function(){w.print();},400);
@@ -787,6 +810,11 @@ function buildCompetition(){
 
 document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest("[data-copy]");if(!b)return;e.preventDefault();
   var t=b.getAttribute("data-copy");try{navigator.clipboard.writeText(t).then(function(){b.textContent="✓";setTimeout(function(){b.textContent="⧉";},1200);});}catch(err){}});
+document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest("[data-val]");if(!b)return;
+  var id=b.getAttribute("data-val"),t=trackingFor(id),cur=(t.value!==undefined&&t.value!=="")?t.value:"";
+  var txt=window.prompt("Valeur à afficher pour cet avis (ex. 250000, 250 k, 1,2 M).\nLaissez vide pour revenir à la valeur automatique.",cur);
+  if(txt===null)return;var v=parseAmount(txt);if(v===null)return;
+  if(v==="")delete t.value;else t.value=v;TRACKING[id]=t;saveTracking();refresh();});
 /* ---------- veille concurrentielle ---------- */
 var cwFirm=null;
 function buildCW(){

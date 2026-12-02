@@ -24,6 +24,8 @@ FIELD_SETS.insert(0, FIELD_SETS[0] + DOC_FIELDS)
 # conditions de participation, référence de l'acheteur, procédure (fiche « conditions pour postuler »)
 FICHE_FIELDS = ["selection-criterion-description-lot", "internal-identifier-proc", "internal-identifier-lot", "procedure-type"]
 FIELD_SETS.insert(0, FIELD_SETS[0] + FICHE_FIELDS)
+# valeur estimée et identifiant de chaque lot (repli automatique si TED refuse ces champs)
+FIELD_SETS.insert(0, FIELD_SETS[0] + ["estimated-value-lot", "lot-identifier"])
 LANG_PREF = ["fra", "FRA", "fr", "eng", "ENG", "en"]
 
 

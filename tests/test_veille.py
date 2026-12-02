@@ -399,3 +399,31 @@ def test_fiche_ted_and_links():
     assert not fichemod.is_deep_link("https://www.marches-securises.fr")
     assert not fichemod.is_deep_link("https://www.marches-publics.gouv.fr/entreprise")
     assert fichemod.platform_name("https://territoires.achatpublic.com/sdm") == "achatpublic.com"
+
+
+# ---------------- valeur du lot qui nous concerne ----------------
+from veille.scoring import best_lot
+
+
+def _lot(i, name, val):
+    return {"cbc:ID": {"#text": f"LOT-000{i}"}, "cac:ProcurementProject": {"cbc:Name": name,
+            "cac:RequestedTenderTotal": {"cbc:EstimatedOverallContractAmount": {"@currencyID": "EUR", "#text": str(val)}}}}
+
+
+def test_lot_values_and_best_lot():
+    ef = {"EFORMS": {"ContractNotice": {"cac:ProcurementProject": {"cbc:ID": "2026-1"}, "cac:ProcurementProjectLot": [
+        _lot(1, "Droit social", 200000), _lot(2, "Droit bancaire et financier, financement de projet", 150000),
+        _lot(3, "Droit de l'environnement", 90000)]}}}
+    f = fichemod.from_boamp({"idweb": "99-9", "dateparution": "2026-11-01", "donnees": json.dumps(ef)})
+    assert [l["valeur"] for l in f["lots_detail"]] == [200000, 150000, 90000]
+    bl = best_lot({"fiche": f}, SCFG)
+    assert bl["id"] == "LOT-0002" and bl["valeur"] == 150000 and "financement de projet" in bl["pourquoi"]
+    # aucun lot ne se démarque → valeur globale conservée
+    f2 = {"lots_detail": [{"id": "1", "titre": "Nettoyage", "valeur": 1}, {"id": "2", "titre": "Gardiennage", "valeur": 2}]}
+    assert best_lot({"fiche": f2}, SCFG) is None
+
+
+def test_ted_lots_aligned():
+    f = fichemod.from_ted({"title-lot": {"fra": ["Lot conseil juridique", "Lot audit"]},
+                           "estimated-value-lot": [300000, 50000], "lot-identifier": ["LOT-0001", "LOT-0002"]})
+    assert f["lots_detail"][0] == {"id": "LOT-0001", "titre": "Lot conseil juridique", "valeur": 300000}

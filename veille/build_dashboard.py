@@ -50,6 +50,10 @@ def _payload(notices, runs, cfg, scfg):
     slim = []
     for n in notices:
         d = {k: n.get(k) for k in DASH_FIELDS if n.get(k) not in (None, [], "")}
+        from .scoring import best_lot
+        bl = best_lot(n, scfg)
+        if bl:
+            d["lot_focus"] = bl
         if n.get("dce_url"):
             from .fiche import is_deep_link, platform_name
             d["dce_deep"] = is_deep_link(n["dce_url"])

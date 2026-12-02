@@ -152,3 +152,32 @@ def _explain(has_legal, practices, buyers, legal_kw, cpvs, neg, n, fl_kw=False):
     if (n.get("country") or "").upper() not in ("FRA", "") and not fl_kw:
         bits.append("droit étranger (acheteur hors de France) : priorité plafonnée à moyenne")
     return " · ".join(bits) + "."
+
+
+def best_lot(n, cfg):
+    """Lot le plus proche de nos domaines de pratique (mots-clés juridiques + domaines), ou None.
+    Ne choisit que s'il y a plusieurs lots et qu'un lot se démarque."""
+    lots = (n.get("fiche") or {}).get("lots_detail") or []
+    if len(lots) < 2:
+        return None
+    scored = []
+    for i, lot in enumerate(lots):
+        text = normalize(" ".join(str(lot.get(k) or "") for k in ("titre", "description")))
+        pts, hits = 0, []
+        legal = find_keywords(text, cfg["legal_signal"]["keywords"].keys())
+        if legal:
+            pts += max(cfg["legal_signal"]["keywords"][k] for k in legal)
+            hits += legal
+        for name, p in cfg["practices"].items():
+            h = find_keywords(text, p["keywords"].keys())
+            if h:
+                pts += min(sum(p["keywords"][k] for k in h), 25)
+                hits += h
+        scored.append((pts, -i, lot, hits))
+    scored.sort(key=lambda x: (x[0], x[1]), reverse=True)
+    top = scored[0]
+    if top[0] <= 0 or (len(scored) > 1 and scored[1][0] == top[0]):
+        return None  # aucun lot ne se démarque : on garde la valeur globale
+    lot = top[2]
+    return {"id": lot.get("id"), "titre": lot.get("titre"), "valeur": lot.get("valeur"),
+            "pourquoi": ", ".join(dict.fromkeys(top[3]))[:120]}

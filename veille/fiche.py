@@ -85,6 +85,15 @@ def _as_list(v):
     return v if isinstance(v, list) else ([] if v is None else [v])
 
 
+def _num(v):
+    t = _txt(v).replace(" ", "").replace(",", ".")
+    try:
+        x = float(t)
+        return x if 0 < x < 5e10 else None
+    except ValueError:
+        return None
+
+
 def _clip(s, n=700):
     s = _txt(s)
     return s if len(s) <= n else s[:n].rsplit(" ", 1)[0] + "…"
@@ -178,8 +187,16 @@ def _eforms(cn):
         f["objet"] = _clip(_get(pp, "cbc:Description"))
     lots = _as_list(cn.get("cac:ProcurementProjectLot"))
     durees, crit, conds, in_dce = [], [], [], False
+    detail = []
     for lot in lots:
         lpp = lot.get("cac:ProcurementProject") or {}
+        amt = _get(lpp, "cac:RequestedTenderTotal", "cbc:EstimatedOverallContractAmount")
+        val = _num(amt)
+        lid = _txt(_get(lot, "cbc:ID"))
+        name = _txt(_get(lpp, "cbc:Name"))
+        if lid or name:
+            detail.append({"id": lid, "titre": _clip(name, 200), "description": _clip(_get(lpp, "cbc:Description"), 300),
+                           "valeur": val})
         dm = _get(lpp, "cac:PlannedPeriod", "cbc:DurationMeasure")
         if isinstance(dm, dict) and dm.get("#text"):
             d = f"{dm['#text']} {UNITS.get(dm.get('@unitCode'), dm.get('@unitCode', ''))}".strip()
@@ -219,6 +236,8 @@ def _eforms(cn):
             f["criteres_dans_dce"] = True
     if len(lots) > 1:
         f["nb_lots"] = len(lots)
+        if any(d.get("titre") for d in detail):
+            f["lots_detail"] = detail[:40]
     tool = None
     for path, val in _walk(cn.get("cac:TenderingProcess") or {}):
         if path and path[-1] == "efbc:AccessToolName":
@@ -299,6 +318,18 @@ def from_ted(n):
         f["reference"] = _txt(lots[0])
     if isinstance(lots, list) and len(lots) > 1:
         f["nb_lots"] = len(lots)
+    titles = n.get("title-lot")
+    if isinstance(titles, dict):
+        titles = titles.get("fra") or titles.get("FRA") or titles.get("eng") or next(iter(titles.values()), [])
+    titles = [_txt(t) for t in _as_list(titles)]
+    vals = [_num(v) for v in _as_list(n.get("estimated-value-lot"))]
+    ids = [_txt(i) for i in _as_list(n.get("lot-identifier"))]
+    if len(titles) > 1:
+        detail = []
+        for i, t in enumerate(titles):
+            detail.append({"id": ids[i] if len(ids) == len(titles) else f"Lot {i + 1}", "titre": _clip(t, 200),
+                           "valeur": vals[i] if len(vals) == len(titles) else None})
+        f["lots_detail"] = detail[:40]
     pt = _pick(n.get("procedure-type"))
     if pt:
         f["procedure"] = PROC.get(pt, pt)
