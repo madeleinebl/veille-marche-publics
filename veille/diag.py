@@ -22,6 +22,15 @@ def run_if_requested(data_dir, store, cfg, session, log):
     req = d / "REQUEST"
     if not req.exists():
         return
+    if "ted-fields" in req.read_text(encoding="utf-8"):
+        # liste officielle des champs TED : renvoyée dans le message d'erreur d'un champ inconnu
+        r = session.post(cfg["ted"]["endpoint"], json={"query": "publication-number=1-2026",
+                         "fields": ["publication-number", "champ-inexistant"], "limit": 1}, timeout=60)
+        d.mkdir(parents=True, exist_ok=True)
+        (d / "ted_fields.txt").write_text(r.text, encoding="utf-8")
+        req.unlink()
+        log(f"Diagnostic : liste des champs TED enregistrée (HTTP {r.status_code})")
+        return
     log("Diagnostic : enregistrement d'avis bruts dans data/_samples/")
     open_fr = [n for n in store.notices if n.get("type") != "award" and n.get("country") == "FRA"
                and n.get("priority") in ("high", "medium")]
