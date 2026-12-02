@@ -427,3 +427,13 @@ def test_ted_lots_aligned():
     f = fichemod.from_ted({"title-lot": {"fra": ["Lot conseil juridique", "Lot audit"]},
                            "estimated-value-lot": [300000, 50000], "lot-identifier": ["LOT-0001", "LOT-0002"]})
     assert f["lots_detail"][0] == {"id": "LOT-0001", "titre": "Lot conseil juridique", "valeur": 300000}
+
+
+def test_ted_fiche_criteria_duration():
+    f = fichemod.from_ted({"award-criterion-name-lot": {"fra": ["Prix", "Valeur technique"]},
+                           "award-criterion-number-weight-lot": ["40", "60"],
+                           "duration-period-value-lot": ["48"], "duration-period-unit-lot": ["month"],
+                           "title-lot": {"fra": ["Lot A", "Lot B"]}, "identifier-lot": ["LOT-0001", "LOT-0002"],
+                           "estimated-value-lot": [100000, 250000]})
+    assert f["criteres"] == [{"nom": "Prix", "poids": "40"}, {"nom": "Valeur technique", "poids": "60"}]
+    assert f["duree"] == "48 mois" and f["lots_detail"][1] == {"id": "LOT-0002", "titre": "Lot B", "valeur": 250000}

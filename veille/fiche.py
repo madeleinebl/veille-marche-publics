@@ -323,13 +323,39 @@ def from_ted(n):
         titles = titles.get("fra") or titles.get("FRA") or titles.get("eng") or next(iter(titles.values()), [])
     titles = [_txt(t) for t in _as_list(titles)]
     vals = [_num(v) for v in _as_list(n.get("estimated-value-lot"))]
-    ids = [_txt(i) for i in _as_list(n.get("lot-identifier"))]
+    ids = [_txt(i) for i in _as_list(n.get("identifier-lot") or n.get("lot-identifier"))]
     if len(titles) > 1:
         detail = []
         for i, t in enumerate(titles):
             detail.append({"id": ids[i] if len(ids) == len(titles) else f"Lot {i + 1}", "titre": _clip(t, 200),
                            "valeur": vals[i] if len(vals) == len(titles) else None})
         f["lots_detail"] = detail[:40]
+    # critères d'attribution (noms + pondérations quand les listes concordent), durée, groupement, garanties
+    def _fr_list(v):
+        if isinstance(v, dict):
+            v = v.get("fra") or v.get("FRA") or v.get("eng") or next(iter(v.values()), [])
+        return [_txt(x) for x in _as_list(v) if _txt(x)]
+    names = _fr_list(n.get("award-criterion-name-lot"))
+    weights = [_txt(w) for w in _as_list(n.get("award-criterion-number-weight-lot"))]
+    if names:
+        crit, seen = [], set()
+        for i, nm in enumerate(names):
+            w = weights[i] if len(weights) == len(names) else None
+            key = (nm.lower(), w)
+            if key not in seen:
+                seen.add(key)
+                crit.append({"nom": _clip(nm, 200), "poids": w})
+        f["criteres"] = crit[:8]
+    dv, du = _as_list(n.get("duration-period-value-lot")), _as_list(n.get("duration-period-unit-lot"))
+    if dv:
+        unit = UNITS.get(_txt(du[0]).upper(), _txt(du[0]).lower()) if du else ""
+        f["duree"] = f"{_txt(dv[0])} {unit}".strip()
+    grp = _fr_list(n.get("tenderer-legal-form-description-lot"))
+    if grp:
+        f["groupement"] = _clip(grp[0], 300)
+    gar = _fr_list(n.get("guarantee-required-description-lot"))
+    if gar:
+        f["garanties"] = _clip(gar[0], 300)
     pt = _pick(n.get("procedure-type"))
     if pt:
         f["procedure"] = PROC.get(pt, pt)
