@@ -144,7 +144,9 @@ class Store:
         if rec.get("fiche"):
             from .fiche import merge
             dl = rec["fiche"].get("date_limite")
-            n["fiche"] = merge(n.get("fiche") or {}, rec["fiche"])
+            same = any(f"{x['source']}:{x['source_id']}" == rec["uid"] for x in n.get("sources", []))
+            # même avis revu à la source : la nouvelle extraction l'emporte ; autre source : on complète seulement
+            n["fiche"] = merge(rec["fiche"], n.get("fiche") or {}) if same else merge(n.get("fiche") or {}, rec["fiche"])
             if dl and rec.get("type") in ("call", "corr"):
                 n["fiche"]["date_limite"] = dl
         # lien vers le dossier de consultation : on garde le plus précis (documents > profil > dépôt)

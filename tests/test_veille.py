@@ -437,3 +437,11 @@ def test_ted_fiche_criteria_duration():
                            "estimated-value-lot": [100000, 250000]})
     assert f["criteres"] == [{"nom": "Prix", "poids": "40"}, {"nom": "Valeur technique", "poids": "60"}]
     assert f["duree"] == "48 mois" and f["lots_detail"][1] == {"id": "LOT-0002", "titre": "Lot B", "valeur": 250000}
+
+
+def test_fiche_refreshed_by_same_source():
+    st = Store([])
+    b, _ = _recs()
+    st.upsert(dict(b[0], fiche={"lots_detail": [{"id": "L1", "titre": "A", "valeur": None}]}), "R1")
+    st.upsert(dict(b[0], fiche={"lots_detail": [{"id": "L1", "titre": "A", "valeur": 5000}]}), "R2")
+    assert st.notices[0]["fiche"]["lots_detail"][0]["valeur"] == 5000
