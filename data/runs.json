@@ -2895,5 +2895,97 @@
   "status": "ok",
   "finished_at": "2026-12-02T15:45:10.828+00:00",
   "duration_s": 164.2
+ },
+ {
+  "run_id": "2026-12-02T15:46:13.576+00:00",
+  "started_at": "2026-12-02T15:46:13.576+00:00",
+  "mode": "collect",
+  "since": "2026-02-05",
+  "lookback_days": 300,
+  "sources": {
+   "BOAMP": {
+    "status": "ok",
+    "records": 1478,
+    "kept": 642,
+    "new": 300,
+    "updated": 8,
+    "merged": 70,
+    "corrigenda": 2,
+    "filtered_low_score": 836,
+    "errors": [],
+    "queries": 16,
+    "raw_rows": 2128,
+    "duration_s": 56.4
+   },
+   "TED": {
+    "status": "ok",
+    "records": 2052,
+    "kept": 1481,
+    "new": 425,
+    "updated": 9,
+    "merged": 411,
+    "corrigenda": 0,
+    "filtered_low_score": 571,
+    "errors": [],
+    "queries": 12,
+    "raw_rows": 3868,
+    "duration_s": 92.1
+   },
+   "Veille concurrentielle": {
+    "status": "ok",
+    "since": "2026-02-05",
+    "records": 27,
+    "new": 0,
+    "per_firm": {
+     "Jeantet": 0,
+     "Gide": 3,
+     "August Debouzy": 0,
+     "Bredin Prat": 1,
+     "Darrois Villey Maillot Brochier": 0,
+     "Clifford Chance": 5,
+     "Freshfields": 0,
+     "BDGS Associés": 0,
+     "CMS Francis Lefebvre": 5,
+     "A&O Shearman": 7,
+     "White & Case": 10,
+     "Watson Farley & Williams": 5,
+     "Dentons": 9,
+     "Norton Rose Fulbright": 4,
+     "Reed Smith": 4
+    },
+    "errors": [],
+    "history_firms": [],
+    "history_keys": [
+     "A&O Shearman|A&O Shearman|Allen & Overy|Allen Overy Shearman Sterling|Shearman & Sterling",
+     "August Debouzy|August Debouzy|Debouzy",
+     "BDGS Associés|BDGS Associes|BDGS Associés",
+     "Bredin Prat|Bredin Prat",
+     "CMS Francis Lefebvre|CMS Francis Lefebvre",
+     "Clifford Chance|Clifford Chance",
+     "Darrois Villey Maillot Brochier|Darrois|Darrois Villey",
+     "Dentons|Dentons",
+     "Freshfields|Freshfields",
+     "Gide|Gide Loyrette|Gide Loyrette Nouel",
+     "Jeantet|Jeantet",
+     "Norton Rose Fulbright|Norton Rose|Norton Rose Fulbright",
+     "Reed Smith|Reed Smith",
+     "Watson Farley & Williams|Watson Farley",
+     "White & Case|White & Case"
+    ],
+    "duration_s": 126.7
+   },
+   "Saisie manuelle": {
+    "status": "ok",
+    "records": 22
+   }
+  },
+  "totals": {
+   "notices": 2080,
+   "new": 725,
+   "high": 20
+  },
+  "status": "ok",
+  "finished_at": "2026-12-02T15:51:39.850+00:00",
+  "duration_s": 326.3
  }
 ]
