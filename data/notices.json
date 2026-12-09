@@ -1,5 +1,253 @@
 [
  {
+  "id": "TED:856876-2026",
+  "origin": "auto",
+  "src": "TED",
+  "url": "https://ted.europa.eu/fr/notice/-/detail/856876-2026",
+  "title": "Irlande – Services de conseil juridique – SC 11/23 - Legal Services Framework",
+  "buyer": "Bord na Móna PLC",
+  "country": "IRL",
+  "pub": "2026-12-09",
+  "dl": null,
+  "type": "award",
+  "type_label": "can-standard",
+  "cpv": [
+   "79111000",
+   "79110000",
+   "79140000",
+   "79130000",
+   "79100000",
+   "79112000"
+  ],
+  "value": 10000000.0,
+  "description": "Expressions of interest are invited from suitably qualified Applicants interested in being considered for the provision of legal services. The Contracting Entity intends to establish a multi supplier Framework Agreement for the provision of: • Lot 1 – Employment/Pensions • Lot 2 – Litigation General • Lot 3 – Planning, Environmental, Energy and Infrastructure • Lot 4 – Real Estate Property • Lot 5 –General • Lot 6 – Banking and Finance • Lot 7 – Mergers, Acquisitions and Partnerships The Framework Agreement period will be for four years with the possibility to extend annually for up to 8 years at the Contracting Entity’s discretion and subject always to the satisfactory performance of the framework members. Admission to the Framework Agreement does not guarantee the award of any contract to the member and use of the Framework will be strictly at the Contracting Entity’s discretion. While it is intended to use the Framework for the procurement of requirements falling within its scope during its lifetime, the Contracting Entity reserves the right to conduct a separate competition for the procurement of any requirement. In this event no advantage or disadvantage will be conferred upon the framework member(s). Those invited to submit a tender will be evaluated on the basis of the award criteria to be outlined in the tender documentation with the top two ranked tenderers for Lot 1, the top three ranked tenderers for Lot 2, the top six ranked tenderers for Lot 3, the top five ranked tenderers for Lot 4, the top four ranked tenderers for Lot 4, the top two ranked tenderers for Lot 6 and the top four ranked tenderers for Lot 7 being offered a place on the Framework for those specific Lots. Thereafter, as contracts arise tenders will be awarded primarily using the cascade mechanism described in the information memorandum, with the use of mini tenders being employed in certain circumstances. Please note this process is complete.",
+  "lots": "Employment/Pensions / Litigation General / Planning, Environmental and Infrastructure / Real Estate Property / General / Banking and Finance / Mergers, Acquisitions and Partnerships — Expressions of interest are invited from suitably qualified Applicants interested in being considered for the provision of legal services. The Contracting Entity intends to establish a multi supplier Framework Agreement for the provision of: • Lot 1 – Employment/Pensions • Lot 2 – Litigation General • Lot 3 – Planning, Environmental, Energy and Infrastructure • Lot 4 – Real Estate Property • Lot 5 – General • Lot 6 – Banking and Finance • Lot 7 – Mergers, Acquisitions and Partnerships The Framework Agreement period will be for four years with the possibility to extend annually for up to 8 years at the Contracting Entity’s discretion and subject always to the satisfactory performance of the framework members. Admission to the Framework Agreement does not guarantee the award of any contract to the member and use of the Framework will be strictly at the Contracting Entity’s discretion. While it is intended to use the Framework for the procurement of requirements falling within its scope during its lifetime, the Contracting Entity reserves the right to conduct a separate competition for the procurement of any requirement. In this event no advantage or disadvantage will be conferred upon the framework member(s). Those invited to submit a tender will be evaluated on the basis of the award criteria to be outlined in the tender documentation with the top two (2) ranked tenderers for Lot 1, the top three (3) ranked tenderers for Lot 2, the top six (6) ranked tenderers for Lot 3, the top four (4) ranked tenderers for Lot 4, the top four (4) ranked tenderers for Lot 5 the top two (2) ranked tenderers for Lot 6 and the top four (4) ranked tenderers for Lot 7 being offered a place on the Framework for those specific Lots. Please note this process is now complete. / Expressions of interest are invit",
+  "procedure_id": "3e46f2da-3574-4794-afc0-972eec1cc8e3",
+  "uuids": [
+   "3e46f2da-3574-4794-afc0-972eec1cc8e3"
+  ],
+  "family": "TED / JOUE",
+  "procedure_label": null,
+  "dce_url": null,
+  "dce_kind": null,
+  "fiche": {
+   "nb_lots": 7,
+   "lots_detail": [
+    {
+     "id": "LOT-0001",
+     "titre": "Employment/Pensions",
+     "valeur": 10000000.0
+    },
+    {
+     "id": "LOT-0002",
+     "titre": "Litigation General",
+     "valeur": 10000000.0
+    },
+    {
+     "id": "LOT-0003",
+     "titre": "Planning, Environmental and Infrastructure",
+     "valeur": 100000000.0
+    },
+    {
+     "id": "LOT-0004",
+     "titre": "Real Estate Property",
+     "valeur": 10000000.0
+    },
+    {
+     "id": "LOT-0005",
+     "titre": "General",
+     "valeur": 10000000.0
+    },
+    {
+     "id": "LOT-0006",
+     "titre": "Banking and Finance",
+     "valeur": 10000000.0
+    },
+    {
+     "id": "LOT-0007",
+     "titre": "Mergers, Acquisitions and Partnerships",
+     "valeur": 100000000.0
+    }
+   ],
+   "duree": "8 an(s)",
+   "procedure": "Procédure avec négociation",
+   "avis_pdf": "https://ted.europa.eu/fr/notice/856876-2026/pdf"
+  },
+  "sources": [
+   {
+    "source": "TED",
+    "source_id": "856876-2026",
+    "url": "https://ted.europa.eu/fr/notice/-/detail/856876-2026",
+    "pub": "2026-12-09",
+    "type": "award",
+    "type_label": "can-standard",
+    "family": "TED / JOUE",
+    "fetched_at": "2026-12-09T07:31:54+00:00"
+   }
+  ],
+  "corrigenda": [],
+  "first_seen": "2026-12-09T07:31:42.657+00:00",
+  "last_seen": "2026-12-09T07:31:42.657+00:00",
+  "last_changed": "2026-12-09T07:31:42.657+00:00",
+  "changes": [],
+  "matched_queries": [
+   "CPV juridiques",
+   "conseil juridique",
+   "legal services",
+   "legal advisory"
+  ],
+  "score": 62,
+  "priority": "medium",
+  "practices": [
+   "Finance & Bancaire",
+   "Project Finance & Infrastructure",
+   "Energie, Nucleaire & Renouvelables",
+   "Construction & Immobilier"
+  ],
+  "matched": [
+   "conseil juridique",
+   "legal services",
+   "banking",
+   "guarantee",
+   "infrastructure",
+   "energy",
+   "real estate"
+  ],
+  "why": "Mission juridique/conseil (CPV 79111000 + « conseil juridique ») · domaine(s) : Finance & Bancaire, Project Finance & Infrastructure, Energie, Nucleaire & Renouvelables · avis d'attribution (veille concurrentielle) · droit étranger (acheteur hors de France) : priorité plafonnée à moyenne.",
+  "breakdown": [
+   {
+    "label": "CPV juridique 79111000",
+    "points": 25
+   },
+   {
+    "label": "Mission juridique : conseil juridique, legal services",
+    "points": 20
+   },
+   {
+    "label": "Plafond signal juridique",
+    "points": -15
+   },
+   {
+    "label": "Finance & Bancaire : banking, guarantee",
+    "points": 14
+   },
+   {
+    "label": "Project Finance & Infrastructure : infrastructure",
+    "points": 8
+   },
+   {
+    "label": "Energie, Nucleaire & Renouvelables : energy",
+    "points": 6
+   },
+   {
+    "label": "Construction & Immobilier : real estate",
+    "points": 6
+   },
+   {
+    "label": "Valeur ≥ 1 000 000 €",
+    "points": 8
+   },
+   {
+    "label": "Type d'avis (award)",
+    "points": -10
+   }
+  ],
+  "has_legal_signal": true,
+  "french_law": false,
+  "lot_count": 10
+ },
+ {
+  "id": "TED:855204-2026",
+  "origin": "auto",
+  "src": "TED",
+  "url": "https://ted.europa.eu/fr/notice/-/detail/855204-2026",
+  "title": "Pologne – Services juridiques – Provision of legal services and related consultancy for design and construction, rental, acquisition, maintenance and real estate law",
+  "buyer": "European Border and Coast Guard Agency (FRONTEX)",
+  "country": "POL",
+  "pub": "2026-12-09",
+  "dl": "2027-01-22",
+  "type": "call",
+  "type_label": "cn-standard",
+  "cpv": [
+   "79100000"
+  ],
+  "value": 1800000.0,
+  "description": "The tender is addressed to law firms specialised and experienced in the area of construction, rental, and real estate. Frontex requires the provision of legal services and related consultancy services in particular on: • Polish law (including Polish Civil Code) applicable to design and construction, rental, acquisition, maintenance and real estate law and related matters falling within the scope of this FWC, incl. the GCC, • the EU Financial Regulation governing the Frontex procurements procedures, and • EU law related to real estate, design, construction and maintenance.",
+  "lots": "Provision of legal services and related consultancy for design and construction, rental, acquisition, maintenance and real estate law — The tender is addressed to law firms specialised and experienced in the area of construction, rental, and real estate. Frontex requires the provision of legal services and related consultancy services in particular on: • Polish law (including Polish Civil Code) applicable to design and construction, rental, acquisition, maintenance and real estate law and related matters falling within the scope of this FWC, incl. the GCC, • the EU Financial Regulation governing the Frontex procurements procedures, and • EU law related to real estate, design, construction and maintenance.",
+  "procedure_id": "50e10df9-c96a-467c-9fe1-fa042dd139af",
+  "uuids": [
+   "50e10df9-c96a-467c-9fe1-fa042dd139af"
+  ],
+  "family": "TED / JOUE",
+  "procedure_label": null,
+  "dce_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/50e10df9-c96a-467c-9fe1-fa042dd139af-CN?#anchorDocuments",
+  "dce_kind": "documents",
+  "fiche": {
+   "reference": "FRONTEX/2026/OP/0065",
+   "duree": "48 mois",
+   "procedure": "Procédure ouverte",
+   "avis_pdf": "https://ted.europa.eu/fr/notice/855204-2026/pdf"
+  },
+  "sources": [
+   {
+    "source": "TED",
+    "source_id": "855204-2026",
+    "url": "https://ted.europa.eu/fr/notice/-/detail/855204-2026",
+    "pub": "2026-12-09",
+    "type": "call",
+    "type_label": "cn-standard",
+    "family": "TED / JOUE",
+    "fetched_at": "2026-12-09T07:31:54+00:00"
+   }
+  ],
+  "corrigenda": [],
+  "first_seen": "2026-12-09T07:31:42.657+00:00",
+  "last_seen": "2026-12-09T07:31:42.657+00:00",
+  "last_changed": "2026-12-09T07:31:42.657+00:00",
+  "changes": [],
+  "matched_queries": [
+   "legal services"
+  ],
+  "score": 40,
+  "priority": "medium",
+  "practices": [
+   "Construction & Immobilier",
+   "Corporate / M&A"
+  ],
+  "matched": [
+   "services juridiques",
+   "legal services",
+   "construction",
+   "real estate",
+   "acquisition"
+  ],
+  "why": "Mission juridique/conseil (« services juridiques ») · domaine(s) : Construction & Immobilier, Corporate / M&A · pénalisé : maintenance · droit étranger (acheteur hors de France) : priorité plafonnée à moyenne.",
+  "breakdown": [
+   {
+    "label": "Mission juridique : services juridiques, legal services",
+    "points": 20
+   },
+   {
+    "label": "Construction & Immobilier : construction, real estate",
+    "points": 10
+   },
+   {
+    "label": "Corporate / M&A : acquisition",
+    "points": 8
+   },
+   {
+    "label": "Valeur ≥ 1 000 000 €",
+    "points": 8
+   },
+   {
+    "label": "Hors cible : maintenance",
+    "points": -6
+   }
+  ],
+  "has_legal_signal": true,
+  "french_law": false
+ },
+ {
   "id": "TED:849667-2026",
   "origin": "auto",
   "src": "TED",
@@ -70,12 +318,12 @@
     "type": "call",
     "type_label": "cn-social",
     "family": "TED / JOUE",
-    "fetched_at": "2026-12-08T13:45:52+00:00"
+    "fetched_at": "2026-12-09T07:31:54+00:00"
    }
   ],
   "corrigenda": [],
   "first_seen": "2026-12-07T07:17:52.376+00:00",
-  "last_seen": "2026-12-08T13:45:42.874+00:00",
+  "last_seen": "2026-12-09T07:31:42.657+00:00",
   "last_changed": "2026-12-07T07:17:52.376+00:00",
   "changes": [],
   "matched_queries": [
@@ -157,12 +405,12 @@
     "type": "call",
     "type_label": "cn-standard",
     "family": "TED / JOUE",
-    "fetched_at": "2026-12-08T13:45:52+00:00"
+    "fetched_at": "2026-12-09T07:31:54+00:00"
    }
   ],
   "corrigenda": [],
   "first_seen": "2026-12-07T07:17:52.376+00:00",
-  "last_seen": "2026-12-08T13:45:42.874+00:00",
+  "last_seen": "2026-12-09T07:31:42.657+00:00",
   "last_changed": "2026-12-07T07:17:52.376+00:00",
   "changes": [],
   "matched_queries": [
@@ -240,12 +488,12 @@
     "type": "call",
     "type_label": "cn-standard",
     "family": "TED / JOUE",
-    "fetched_at": "2026-12-08T13:45:52+00:00"
+    "fetched_at": "2026-12-09T07:31:54+00:00"
    }
   ],
   "corrigenda": [],
   "first_seen": "2026-12-07T07:17:52.376+00:00",
-  "last_seen": "2026-12-08T13:45:42.874+00:00",
+  "last_seen": "2026-12-09T07:31:42.657+00:00",
   "last_changed": "2026-12-07T07:17:52.376+00:00",
   "changes": [],
   "matched_queries": [
@@ -320,12 +568,12 @@
     "type": "call",
     "type_label": "cn-standard",
     "family": "TED / JOUE",
-    "fetched_at": "2026-12-08T13:45:52+00:00"
+    "fetched_at": "2026-12-09T07:31:54+00:00"
    }
   ],
   "corrigenda": [],
   "first_seen": "2026-12-04T06:59:49.629+00:00",
-  "last_seen": "2026-12-08T13:45:42.874+00:00",
+  "last_seen": "2026-12-09T07:31:42.657+00:00",
   "last_changed": "2026-12-04T06:59:49.629+00:00",
   "changes": [],
   "matched_queries": [
@@ -402,12 +650,12 @@
     "type": "prior",
     "type_label": "pin-rtl",
     "family": "TED / JOUE",
-    "fetched_at": "2026-12-08T13:45:52+00:00"
+    "fetched_at": "2026-12-09T07:31:54+00:00"
    }
   ],
   "corrigenda": [],
   "first_seen": "2026-12-04T06:59:49.629+00:00",
-  "last_seen": "2026-12-08T13:45:42.874+00:00",
+  "last_seen": "2026-12-09T07:31:42.657+00:00",
   "last_changed": "2026-12-04T06:59:49.629+00:00",
   "changes": [],
   "matched_queries": [
@@ -488,12 +736,12 @@
     "type": "call",
     "type_label": "cn-standard",
     "family": "TED / JOUE",
-    "fetched_at": "2026-12-08T13:45:52+00:00"
+    "fetched_at": "2026-12-09T07:31:54+00:00"
    }
   ],
   "corrigenda": [],
   "first_seen": "2026-12-04T06:59:49.629+00:00",
-  "last_seen": "2026-12-08T13:45:42.874+00:00",
+  "last_seen": "2026-12-09T07:31:42.657+00:00",
   "last_changed": "2026-12-04T06:59:49.629+00:00",
   "changes": [],
   "matched_queries": [
@@ -564,12 +812,12 @@
     "type": "call",
     "type_label": "cn-social",
     "family": "TED / JOUE",
-    "fetched_at": "2026-12-08T13:45:52+00:00"
+    "fetched_at": "2026-12-09T07:31:54+00:00"
    }
   ],
   "corrigenda": [],
   "first_seen": "2026-12-04T06:59:49.629+00:00",
-  "last_seen": "2026-12-08T13:45:42.874+00:00",
+  "last_seen": "2026-12-09T07:31:42.657+00:00",
   "last_changed": "2026-12-04T06:59:49.629+00:00",
   "changes": [],
   "matched_queries": [
@@ -672,12 +920,12 @@
     "type": "call",
     "type_label": "Avis de marché",
     "family": "Marchés européens",
-    "fetched_at": "2026-12-08T13:45:42+00:00"
+    "fetched_at": "2026-12-09T07:31:42+00:00"
    }
   ],
   "corrigenda": [],
   "first_seen": "2026-12-04T06:59:49.629+00:00",
-  "last_seen": "2026-12-08T13:45:42.874+00:00",
+  "last_seen": "2026-12-09T07:31:42.657+00:00",
   "last_changed": "2026-12-04T06:59:49.629+00:00",
   "changes": [],
   "matched_queries": [
@@ -762,7 +1010,7 @@
     "type": "call",
     "type_label": "Avis de marché",
     "family": "Marchés européens",
-    "fetched_at": "2026-12-08T13:45:42+00:00"
+    "fetched_at": "2026-12-09T07:31:42+00:00"
    },
    {
     "source": "TED",
@@ -772,12 +1020,12 @@
     "type": "call",
     "type_label": "cn-social",
     "family": "TED / JOUE",
-    "fetched_at": "2026-12-08T13:45:52+00:00"
+    "fetched_at": "2026-12-09T07:31:54+00:00"
    }
   ],
   "corrigenda": [],
   "first_seen": "2026-12-04T06:59:49.629+00:00",
-  "last_seen": "2026-12-08T13:45:42.874+00:00",
+  "last_seen": "2026-12-09T07:31:42.657+00:00",
   "last_changed": "2026-12-04T06:59:49.629+00:00",
   "changes": [],
   "matched_queries": [
@@ -867,12 +1115,12 @@
     "type": "call",
     "type_label": "cn-standard",
     "family": "TED / JOUE",
-    "fetched_at": "2026-12-08T13:45:52+00:00"
+    "fetched_at": "2026-12-09T07:31:54+00:00"
    }
   ],
   "corrigenda": [],
   "first_seen": "2026-12-03T08:10:25.077+00:00",
-  "last_seen": "2026-12-08T13:45:42.874+00:00",
+  "last_seen": "2026-12-09T07:31:42.657+00:00",
   "last_changed": "2026-12-03T08:10:25.077+00:00",
   "changes": [],
   "matched_queries": [
@@ -947,12 +1195,12 @@
     "type": "call",
     "type_label": "Avis de marché",
     "family": "Marchés entre 90 k€ et seuils européens",
-    "fetched_at": "2026-12-08T13:45:42+00:00"
+    "fetched_at": "2026-12-09T07:31:42+00:00"
    }
   ],
   "corrigenda": [],
   "first_seen": "2026-12-04T06:59:49.629+00:00",
-  "last_seen": "2026-12-08T13:45:42.874+00:00",
+  "last_seen": "2026-12-09T07:31:42.657+00:00",
   "last_changed": "2026-12-04T06:59:49.629+00:00",
   "changes": [],
   "matched_queries": [
@@ -1025,12 +1273,12 @@
     "type": "call",
     "type_label": "Avis de marché",
     "family": "Marchés entre 90 k€ et seuils européens",
-    "fetched_at": "2026-12-08T13:45:42+00:00"
+    "fetched_at": "2026-12-09T07:31:42+00:00"
    }
   ],
   "corrigenda": [],
   "first_seen": "2026-12-03T14:49:15.343+00:00",
-  "last_seen": "2026-12-08T13:45:42.874+00:00",
+  "last_seen": "2026-12-09T07:31:42.657+00:00",
   "last_changed": "2026-12-03T14:49:15.343+00:00",
   "changes": [],
   "matched_queries": [
@@ -1132,12 +1380,12 @@
     "type": "call",
     "type_label": "Avis de marché",
     "family": "Marchés européens",
-    "fetched_at": "2026-12-08T13:45:42+00:00"
+    "fetched_at": "2026-12-09T07:31:42+00:00"
    }
   ],
   "corrigenda": [],
   "first_seen": "2026-12-03T08:10:25.077+00:00",
-  "last_seen": "2026-12-08T13:45:42.874+00:00",
+  "last_seen": "2026-12-09T07:31:42.657+00:00",
   "last_changed": "2026-12-03T08:10:25.077+00:00",
   "changes": [],
   "matched_queries": [
@@ -1203,12 +1451,12 @@
     "type": "award",
     "type_label": "veat",
     "family": "TED / JOUE",
-    "fetched_at": "2026-12-08T13:45:52+00:00"
+    "fetched_at": "2026-12-09T07:31:54+00:00"
    }
   ],
   "corrigenda": [],
   "first_seen": "2026-12-02T08:05:40.296+00:00",
-  "last_seen": "2026-12-08T13:45:42.874+00:00",
+  "last_seen": "2026-12-09T07:31:42.657+00:00",
   "last_changed": "2026-12-02T08:05:40.296+00:00",
   "changes": [],
   "matched_queries": [
@@ -1278,12 +1526,12 @@
     "type": "call",
     "type_label": "cn-standard",
     "family": "TED / JOUE",
-    "fetched_at": "2026-12-08T13:45:52+00:00"
+    "fetched_at": "2026-12-09T07:31:54+00:00"
    }
   ],
   "corrigenda": [],
   "first_seen": "2026-12-02T08:05:40.296+00:00",
-  "last_seen": "2026-12-08T13:45:42.874+00:00",
+  "last_seen": "2026-12-09T07:31:42.657+00:00",
   "last_changed": "2026-12-02T08:05:40.296+00:00",
   "changes": [],
   "matched_queries": [
@@ -1354,12 +1602,12 @@
     "type": "award",
     "type_label": "can-standard",
     "family": "TED / JOUE",
-    "fetched_at": "2026-12-08T13:45:52+00:00"
+    "fetched_at": "2026-12-09T07:31:54+00:00"
    }
   ],
   "corrigenda": [],
   "first_seen": "2026-12-02T08:05:40.296+00:00",
-  "last_seen": "2026-12-08T13:45:42.874+00:00",
+  "last_seen": "2026-12-09T07:31:42.657+00:00",
   "last_changed": "2026-12-02T08:05:40.296+00:00",
   "changes": [],
   "matched_queries": [
@@ -1444,12 +1692,12 @@
     "type": "call",
     "type_label": "cn-standard",
     "family": "TED / JOUE",
-    "fetched_at": "2026-12-08T13:45:52+00:00"
+    "fetched_at": "2026-12-09T07:31:54+00:00"
    }
   ],
   "corrigenda": [],
   "first_seen": "2026-12-01T08:11:08.920+00:00",
-  "last_seen": "2026-12-08T13:45:42.874+00:00",
+  "last_seen": "2026-12-09T07:31:42.657+00:00",
   "last_changed": "2026-12-01T08:11:08.920+00:00",
   "changes": [],
   "matched_queries": [
@@ -1622,12 +1870,12 @@
     "type": "call",
     "type_label": "cn-standard",
     "family": "TED / JOUE",
-    "fetched_at": "2026-12-08T13:45:52+00:00"
+    "fetched_at": "2026-12-09T07:31:54+00:00"
    }
   ],
   "corrigenda": [],
   "first_seen": "2026-12-01T08:11:08.920+00:00",
-  "last_seen": "2026-12-08T13:45:42.874+00:00",
+  "last_seen": "2026-12-09T07:31:42.657+00:00",
   "last_changed": "2026-12-01T08:11:08.920+00:00",
   "changes": [],
   "matched_queries": [
@@ -1719,12 +1967,12 @@
     "type": "call",
     "type_label": "cn-standard",
     "family": "TED / JOUE",
-    "fetched_at": "2026-12-08T13:45:52+00:00"
+    "fetched_at": "2026-12-09T07:31:54+00:00"
    }
   ],
   "corrigenda": [],
   "first_seen": "2026-12-01T08:11:08.920+00:00",
-  "last_seen": "2026-12-08T13:45:42.874+00:00",
+  "last_seen": "2026-12-09T07:31:42.657+00:00",
   "last_changed": "2026-12-01T08:11:08.920+00:00",
   "changes": [],
   "matched_queries": [
@@ -1822,12 +2070,12 @@
     "type": "call",
     "type_label": "Avis de marché",
     "family": "Marchés <90 k€ (MAPA)",
-    "fetched_at": "2026-12-08T13:45:42+00:00"
+    "fetched_at": "2026-12-09T07:31:42+00:00"
    }
   ],
   "corrigenda": [],
   "first_seen": "2026-12-02T08:05:40.296+00:00",
-  "last_seen": "2026-12-08T13:45:42.874+00:00",
+  "last_seen": "2026-12-09T07:31:42.657+00:00",
   "last_changed": "2026-12-02T08:05:40.296+00:00",
   "changes": [],
   "matched_queries": [
@@ -1963,7 +2211,7 @@
     "type": "award",
     "type_label": "Résultat de marché",
     "family": "Marchés européens",
-    "fetched_at": "2026-12-08T13:45:42+00:00"
+    "fetched_at": "2026-12-09T07:31:42+00:00"
    },
    {
     "source": "TED",
@@ -1973,7 +2221,7 @@
     "type": "award",
     "type_label": "can-standard",
     "family": "TED / JOUE",
-    "fetched_at": "2026-12-08T13:45:52+00:00"
+    "fetched_at": "2026-12-09T07:31:54+00:00"
    },
    {
     "source": "BOAMP",
@@ -1998,7 +2246,7 @@
   ],
   "corrigenda": [],
   "first_seen": "2026-12-01T08:11:08.920+00:00",
-  "last_seen": "2026-12-08T13:45:42.874+00:00",
+  "last_seen": "2026-12-09T07:31:42.657+00:00",
   "last_changed": "2026-12-01T08:11:08.920+00:00",
   "changes": [],
   "matched_queries": [
@@ -2098,12 +2346,12 @@
     "type": "call",
     "type_label": "cn-standard",
     "family": "TED / JOUE",
-    "fetched_at": "2026-12-08T13:45:52+00:00"
+    "fetched_at": "2026-12-09T07:31:54+00:00"
    }
   ],
   "corrigenda": [],
   "first_seen": "2026-11-30T07:14:51.976+00:00",
-  "last_seen": "2026-12-08T13:45:42.874+00:00",
+  "last_seen": "2026-12-09T07:31:42.657+00:00",
   "last_changed": "2026-11-30T07:14:51.976+00:00",
   "changes": [],
   "matched_queries": [
@@ -2227,12 +2475,12 @@
     "type": "award",
     "type_label": "can-standard",
     "family": "TED / JOUE",
-    "fetched_at": "2026-12-08T13:45:52+00:00"
+    "fetched_at": "2026-12-09T07:31:54+00:00"
    }
   ],
   "corrigenda": [],
   "first_seen": "2026-11-30T07:14:51.976+00:00",
-  "last_seen": "2026-12-08T13:45:42.874+00:00",
+  "last_seen": "2026-12-09T07:31:42.657+00:00",
   "last_changed": "2026-11-30T07:14:51.976+00:00",
   "changes": [],
   "matched_queries": [
@@ -2319,7 +2567,7 @@
     "type": "award",
     "type_label": "can-social",
     "family": "TED / JOUE",
-    "fetched_at": "2026-12-08T13:45:52+00:00"
+    "fetched_at": "2026-12-09T07:31:54+00:00"
    },
    {
     "source": "TED",
@@ -2334,7 +2582,7 @@
   ],
   "corrigenda": [],
   "first_seen": "2026-11-30T07:14:51.976+00:00",
-  "last_seen": "2026-12-08T13:45:42.874+00:00",
+  "last_seen": "2026-12-09T07:31:42.657+00:00",
   "last_changed": "2026-11-30T07:14:51.976+00:00",
   "changes": [],
   "matched_queries": [
@@ -2432,12 +2680,12 @@
     "type": "call",
     "type_label": "cn-standard",
     "family": "TED / JOUE",
-    "fetched_at": "2026-12-08T13:45:52+00:00"
+    "fetched_at": "2026-12-09T07:31:54+00:00"
    }
   ],
   "corrigenda": [],
   "first_seen": "2026-11-30T07:14:51.976+00:00",
-  "last_seen": "2026-12-08T13:45:42.874+00:00",
+  "last_seen": "2026-12-09T07:31:42.657+00:00",
   "last_changed": "2026-11-30T07:14:51.976+00:00",
   "changes": [],
   "matched_queries": [
@@ -2509,7 +2757,7 @@
     "type": "call",
     "type_label": "Avis de marché",
     "family": "Marchés entre 90 k€ et seuils européens",
-    "fetched_at": "2026-12-08T13:45:42+00:00"
+    "fetched_at": "2026-12-09T07:31:42+00:00"
    }
   ],
   "corrigenda": [
@@ -2521,13 +2769,13 @@
     "type": "corr",
     "type_label": "Rectificatif",
     "family": "Marchés entre 90 k€ et seuils européens",
-    "fetched_at": "2026-12-08T13:45:42+00:00",
+    "fetched_at": "2026-12-09T07:31:42+00:00",
     "title": "Assistance juridique, financière et administrative à la compétence transport et mobilité de Saint-Louis Agglomération",
     "dl": null
    }
   ],
   "first_seen": "2026-12-01T08:11:08.920+00:00",
-  "last_seen": "2026-12-08T13:45:42.874+00:00",
+  "last_seen": "2026-12-09T07:31:42.657+00:00",
   "last_changed": "2026-12-08T07:01:29.590+00:00",
   "changes": [],
   "matched_queries": [
@@ -2613,12 +2861,12 @@
     "type": "call",
     "type_label": "Avis de marché",
     "family": "Marchés entre 90 k€ et seuils européens",
-    "fetched_at": "2026-12-08T13:45:42+00:00"
+    "fetched_at": "2026-12-09T07:31:42+00:00"
    }
   ],
   "corrigenda": [],
   "first_seen": "2026-12-01T08:11:08.920+00:00",
-  "last_seen": "2026-12-08T13:45:42.874+00:00",
+  "last_seen": "2026-12-09T07:31:42.657+00:00",
   "last_changed": "2026-12-01T08:11:08.920+00:00",
   "changes": [],
   "matched_queries": [
@@ -2691,12 +2939,12 @@
     "type": "call",
     "type_label": "Avis de marché",
     "family": "Marchés <90 k€ (MAPA)",
-    "fetched_at": "2026-12-08T13:45:42+00:00"
+    "fetched_at": "2026-12-09T07:31:42+00:00"
    }
   ],
   "corrigenda": [],
   "first_seen": "2026-11-30T13:50:29.018+00:00",
-  "last_seen": "2026-12-08T13:45:42.874+00:00",
+  "last_seen": "2026-12-09T07:31:42.657+00:00",
   "last_changed": "2026-11-30T13:50:29.018+00:00",
   "changes": [],
   "matched_queries": [
@@ -2864,7 +3112,7 @@
     "type": "award",
     "type_label": "Résultat de marché",
     "family": "Marchés européens",
-    "fetched_at": "2026-12-08T13:45:42+00:00"
+    "fetched_at": "2026-12-09T07:31:42+00:00"
    },
    {
     "source": "TED",
@@ -2874,7 +3122,7 @@
     "type": "award",
     "type_label": "can-standard",
     "family": "TED / JOUE",
-    "fetched_at": "2026-12-08T13:45:52+00:00"
+    "fetched_at": "2026-12-09T07:31:54+00:00"
    },
    {
     "source": "BOAMP",
@@ -2899,7 +3147,7 @@
   ],
   "corrigenda": [],
   "first_seen": "2026-11-30T07:14:51.976+00:00",
-  "last_seen": "2026-12-08T13:45:42.874+00:00",
+  "last_seen": "2026-12-09T07:31:42.657+00:00",
   "last_changed": "2026-11-30T07:14:51.976+00:00",
   "changes": [],
   "matched_queries": [
@@ -3116,12 +3364,12 @@
     "type": "call",
     "type_label": "Avis de marché",
     "family": "Marchés européens",
-    "fetched_at": "2026-12-08T13:45:42+00:00"
+    "fetched_at": "2026-12-09T07:31:42+00:00"
    }
   ],
   "corrigenda": [],
   "first_seen": "2026-11-30T07:14:51.976+00:00",
-  "last_seen": "2026-12-08T13:45:42.874+00:00",
+  "last_seen": "2026-12-09T07:31:42.657+00:00",
   "last_changed": "2026-11-30T07:14:51.976+00:00",
   "changes": [],
   "matched_queries": [
@@ -3227,12 +3475,12 @@
     "type": "call",
     "type_label": "Avis de marché",
     "family": "Marchés européens",
-    "fetched_at": "2026-12-08T13:45:42+00:00"
+    "fetched_at": "2026-12-09T07:31:42+00:00"
    }
   ],
   "corrigenda": [],
   "first_seen": "2026-11-30T07:14:51.976+00:00",
-  "last_seen": "2026-12-08T13:45:42.874+00:00",
+  "last_seen": "2026-12-09T07:31:42.657+00:00",
   "last_changed": "2026-11-30T07:14:51.976+00:00",
   "changes": [],
   "matched_queries": [
@@ -3841,7 +4089,7 @@
     "type": "award",
     "type_label": "can-social",
     "family": "TED / JOUE",
-    "fetched_at": "2026-12-08T13:45:52+00:00"
+    "fetched_at": "2026-12-09T07:31:54+00:00"
    },
    {
     "source": "TED",
@@ -3851,7 +4099,7 @@
     "type": "award",
     "type_label": "can-social",
     "family": "TED / JOUE",
-    "fetched_at": "2026-12-08T13:45:52+00:00"
+    "fetched_at": "2026-12-09T07:31:54+00:00"
    },
    {
     "source": "TED",
@@ -3886,7 +4134,7 @@
   ],
   "corrigenda": [],
   "first_seen": "2026-11-27T07:00:21.101+00:00",
-  "last_seen": "2026-12-08T13:45:42.874+00:00",
+  "last_seen": "2026-12-09T07:31:42.657+00:00",
   "last_changed": "2026-11-27T07:00:21.101+00:00",
   "changes": [],
   "matched_queries": [
@@ -4752,7 +5000,7 @@
     "type": "call",
     "type_label": "Avis de marché",
     "family": "Marchés européens",
-    "fetched_at": "2026-12-08T13:45:42+00:00"
+    "fetched_at": "2026-12-09T07:31:42+00:00"
    },
    {
     "source": "TED",
@@ -4762,12 +5010,12 @@
     "type": "call",
     "type_label": "cn-standard",
     "family": "TED / JOUE",
-    "fetched_at": "2026-12-08T13:45:52+00:00"
+    "fetched_at": "2026-12-09T07:31:54+00:00"
    }
   ],
   "corrigenda": [],
   "first_seen": "2026-11-26T06:59:02.197+00:00",
-  "last_seen": "2026-12-08T13:45:42.874+00:00",
+  "last_seen": "2026-12-09T07:31:42.657+00:00",
   "last_changed": "2026-11-26T06:59:02.197+00:00",
   "changes": [],
   "matched_queries": [
@@ -16544,12 +16792,12 @@
     "type": "call",
     "type_label": "cn-standard",
     "family": "TED / JOUE",
-    "fetched_at": "2026-12-08T13:45:52+00:00"
+    "fetched_at": "2026-12-09T07:31:54+00:00"
    }
   ],
   "corrigenda": [],
   "first_seen": "2026-11-20T10:15:58.451+00:00",
-  "last_seen": "2026-12-08T13:45:42.874+00:00",
+  "last_seen": "2026-12-09T07:31:42.657+00:00",
   "last_changed": "2026-11-20T10:15:58.451+00:00",
   "changes": [],
   "matched_queries": [
@@ -17725,7 +17973,7 @@
     "type": "call",
     "type_label": "cn-standard",
     "family": "TED / JOUE",
-    "fetched_at": "2026-12-08T13:45:52+00:00"
+    "fetched_at": "2026-12-09T07:31:54+00:00"
    },
    {
     "source": "TED",
@@ -17760,7 +18008,7 @@
   ],
   "corrigenda": [],
   "first_seen": "2026-11-20T10:15:58.451+00:00",
-  "last_seen": "2026-12-08T13:45:42.874+00:00",
+  "last_seen": "2026-12-09T07:31:42.657+00:00",
   "last_changed": "2026-11-20T10:15:58.451+00:00",
   "changes": [],
   "matched_queries": [
@@ -19150,12 +19398,12 @@
     "type": "call",
     "type_label": "cn-social",
     "family": "TED / JOUE",
-    "fetched_at": "2026-12-08T13:45:52+00:00"
+    "fetched_at": "2026-12-09T07:31:54+00:00"
    }
   ],
   "corrigenda": [],
   "first_seen": "2026-11-20T10:15:58.451+00:00",
-  "last_seen": "2026-12-08T13:45:42.874+00:00",
+  "last_seen": "2026-12-09T07:31:42.657+00:00",
   "last_changed": "2026-11-20T10:15:58.451+00:00",
   "changes": [],
   "matched_queries": [
@@ -19510,13 +19758,13 @@
     "type": "corr",
     "type_label": "Rectificatif",
     "family": "Marchés entre 90 k€ et seuils européens",
-    "fetched_at": "2026-12-08T13:45:42+00:00",
+    "fetched_at": "2026-12-09T07:31:42+00:00",
     "title": "Accord-cadre relatif à des prestations d'assistance et de conseils juridiques pour Sytral Mobilités :\nLot 1 : Conseil et accompagnement dans le domaine de la commande publiqu",
     "dl": null
    }
   ],
   "first_seen": "2026-11-20T10:15:58.451+00:00",
-  "last_seen": "2026-12-08T13:45:42.874+00:00",
+  "last_seen": "2026-12-09T07:31:42.657+00:00",
   "last_changed": "2026-12-08T07:01:29.590+00:00",
   "changes": [],
   "matched_queries": [
@@ -34466,7 +34714,7 @@
   ],
   "corrigenda": [],
   "first_seen": "2026-11-19T11:00:31.599+00:00",
-  "last_seen": "2026-12-08T13:45:42.874+00:00",
+  "last_seen": "2026-12-09T07:31:42.657+00:00",
   "last_changed": "2026-11-20T10:15:58.451+00:00",
   "changes": [
    {
@@ -38105,7 +38353,7 @@
     "type": "award",
     "type_label": "can-modif",
     "family": "TED / JOUE",
-    "fetched_at": "2026-12-08T13:45:52+00:00"
+    "fetched_at": "2026-12-09T07:31:54+00:00"
    },
    {
     "source": "TED",
@@ -38150,7 +38398,7 @@
   ],
   "corrigenda": [],
   "first_seen": "2026-11-20T10:15:58.451+00:00",
-  "last_seen": "2026-12-08T13:45:42.874+00:00",
+  "last_seen": "2026-12-09T07:31:42.657+00:00",
   "last_changed": "2026-11-20T10:15:58.451+00:00",
   "changes": [],
   "matched_queries": [
@@ -42165,7 +42413,7 @@
     "type": "call",
     "type_label": "cn-standard",
     "family": "TED / JOUE",
-    "fetched_at": "2026-12-08T13:45:52+00:00"
+    "fetched_at": "2026-12-09T07:31:54+00:00"
    },
    {
     "source": "TED",
@@ -42200,7 +42448,7 @@
   ],
   "corrigenda": [],
   "first_seen": "2026-11-20T10:15:58.451+00:00",
-  "last_seen": "2026-12-08T13:45:42.874+00:00",
+  "last_seen": "2026-12-09T07:31:42.657+00:00",
   "last_changed": "2026-11-20T10:15:58.451+00:00",
   "changes": [],
   "matched_queries": [
@@ -44848,12 +45096,12 @@
     "type": "call",
     "type_label": "cn-standard",
     "family": "TED / JOUE",
-    "fetched_at": "2026-12-08T13:45:52+00:00"
+    "fetched_at": "2026-12-09T07:31:54+00:00"
    }
   ],
   "corrigenda": [],
   "first_seen": "2026-11-20T10:15:58.451+00:00",
-  "last_seen": "2026-12-08T13:45:42.874+00:00",
+  "last_seen": "2026-12-09T07:31:42.657+00:00",
   "last_changed": "2026-11-20T10:15:58.451+00:00",
   "changes": [],
   "matched_queries": [
@@ -46264,12 +46512,12 @@
     "type": "call",
     "type_label": "Avis de marché",
     "family": "Marchés européens",
-    "fetched_at": "2026-12-08T13:45:42+00:00"
+    "fetched_at": "2026-12-09T07:31:42+00:00"
    }
   ],
   "corrigenda": [],
   "first_seen": "2026-11-20T10:15:58.451+00:00",
-  "last_seen": "2026-12-08T13:45:42.874+00:00",
+  "last_seen": "2026-12-09T07:31:42.657+00:00",
   "last_changed": "2026-11-20T10:15:58.451+00:00",
   "changes": [],
   "matched_queries": [
@@ -68227,12 +68475,12 @@
     "type": "award",
     "type_label": "can-standard",
     "family": "TED / JOUE",
-    "fetched_at": "2026-12-08T13:45:52+00:00"
+    "fetched_at": "2026-12-09T07:31:54+00:00"
    }
   ],
   "corrigenda": [],
   "first_seen": "2026-11-20T10:15:58.451+00:00",
-  "last_seen": "2026-12-08T13:45:42.874+00:00",
+  "last_seen": "2026-12-09T07:31:42.657+00:00",
   "last_changed": "2026-11-20T10:15:58.451+00:00",
   "changes": [],
   "matched_queries": [
@@ -87867,11 +88115,21 @@
     "type_label": "can-standard",
     "family": "TED / JOUE",
     "fetched_at": "2026-12-02T15:47:09+00:00"
+   },
+   {
+    "source": "TED",
+    "source_id": "855137-2026",
+    "url": "https://ted.europa.eu/fr/notice/-/detail/855137-2026",
+    "pub": "2026-12-09",
+    "type": "award",
+    "type_label": "can-standard",
+    "family": "TED / JOUE",
+    "fetched_at": "2026-12-09T07:32:21+00:00"
    }
   ],
   "corrigenda": [],
   "first_seen": "2026-11-20T10:15:58.451+00:00",
-  "last_seen": "2026-12-02T15:46:13.576+00:00",
+  "last_seen": "2026-12-09T07:31:42.657+00:00",
   "last_changed": "2026-11-20T10:15:58.451+00:00",
   "changes": [],
   "matched_queries": [
@@ -87927,7 +88185,7 @@
    "Dentons": "mentionné"
   },
   "fiche": {
-   "reference": "Rámcové dohody o poskytování právních služeb: části A",
+   "reference": "Rámcové dohody o poskytování právních služeb: části B",
    "criteres": [
     {
      "nom": "Nabídková cena",
@@ -87936,7 +88194,7 @@
    ],
    "duree": "4 an(s)",
    "procedure": "Procédure ouverte",
-   "avis_pdf": "https://ted.europa.eu/fr/notice/423318-2026/pdf"
+   "avis_pdf": "https://ted.europa.eu/fr/notice/855137-2026/pdf"
   }
  },
  {
@@ -94328,7 +94586,7 @@
   ],
   "corrigenda": [],
   "first_seen": "2026-11-19T11:00:31.599+00:00",
-  "last_seen": "2026-12-08T13:45:42.874+00:00",
+  "last_seen": "2026-12-09T07:31:42.657+00:00",
   "last_changed": "2026-12-02T09:38:45.679+00:00",
   "changes": [
    {
@@ -104354,12 +104612,12 @@
     "type": "award",
     "type_label": "can-standard",
     "family": "TED / JOUE",
-    "fetched_at": "2026-12-08T13:45:52+00:00"
+    "fetched_at": "2026-12-09T07:31:54+00:00"
    }
   ],
   "corrigenda": [],
   "first_seen": "2026-12-02T09:38:45.679+00:00",
-  "last_seen": "2026-12-08T13:45:42.874+00:00",
+  "last_seen": "2026-12-09T07:31:42.657+00:00",
   "last_changed": "2026-12-03T08:10:25.077+00:00",
   "changes": [],
   "matched_queries": [
@@ -106282,7 +106540,7 @@
   ],
   "corrigenda": [],
   "first_seen": "2026-11-19T11:00:31.599+00:00",
-  "last_seen": "2026-12-08T13:45:42.874+00:00",
+  "last_seen": "2026-12-09T07:31:42.657+00:00",
   "last_changed": "2026-12-02T09:38:45.679+00:00",
   "changes": [
    {
@@ -113580,12 +113838,12 @@
     "type": "award",
     "type_label": "can-standard",
     "family": "TED / JOUE",
-    "fetched_at": "2026-12-08T13:45:52+00:00"
+    "fetched_at": "2026-12-09T07:31:54+00:00"
    }
   ],
   "corrigenda": [],
   "first_seen": "2026-12-02T15:46:13.576+00:00",
-  "last_seen": "2026-12-08T13:45:42.874+00:00",
+  "last_seen": "2026-12-09T07:31:42.657+00:00",
   "last_changed": "2026-12-03T08:10:25.077+00:00",
   "changes": [],
   "matched_queries": [
@@ -123475,13 +123733,14 @@
   "cpv": [
    "79111000"
   ],
-  "value": null,
+  "value": 45000.0,
   "description": "Avenue-Web Systèmes F505B875-F617-4EF4-C0F5E0F161B08CF3 Département de la Savoie Tribunal administratif de Grenoble F505B8BA-D43C-F350-69F3F1B0AFF19B6B F505B8DD-B4EF-068C-0D876E894EB54D2F 4ef41c39-c38e-4901-988a-c8a63f257387 epo-procurement-document Missions de conseil et d'expertise juridique spécialisée sur les activités en pleine nature L'accord-cadre sera exécuté par l'émission de bons de commande.\nLes prestations sont réglées par des prix unitaires et forfaitaires.\nLe territoire savoyard abrite de nombreux sites de pratique de sports de nature. La sécurisation juridique de ces espaces de pratique est un préalable incontournable pour garantir la pérennité de ces activités et envisager leur valorisation.\nLe Département, dans le cadre de sa compétence liée aux activités de pleine nature, joue un rôle de conseil et d'accompagnement des territoires dans leurs projets de développement et de gestion des pratiques outdoor. Il est ainsi régulièrement confronté aux questions juridiques liées à ces espaces, sites et itinéraires de pratique et apporte des conseils et préconisations personnalisées à ses partenaires et aux collectivités.\nLa présente mission vise ainsi à doter le Département d'une expertise juridique spécialisée sur les sports de nature pour l'accompagner dans la mise en oeuvre de ses politiques et compétences en matière de randonnée et d'activités de pleine nature Les modalités de dépôts des plis électronique sont indiquées dans le règlement de la consultation.\nLa date de démarrage du marché est donnée à titre indicative. L'exécution du marché ne débutera qu'à réception de la notification",
   "lots": "permission / not-allowed / eu-funded / no-eu-funds / requirement-stage / linguistic-status / selection-criteria-source / epo-procurement-document / reserved-procurement / einvoicing / ecatalog-submission / esignature-submission / reserved-execution / conditions / performance / L'exécution des prestations débute à compter de la date de notification du contrat.\nAucune clause de garantie financière prévue.\nAucune avance prévue.\nLes prix sont révisables.\nLe paiement des prestations se fera dans le respect du délai global de paiement applicable à l'acheteur.\nRessources propres du Département / number-weight / award-criterion-type / Valeur technique et environnementale / Prix des prestations / organization / AW Solutions / esubmission / framework-agreement / dps-usage",
   "procedure_id": "8478caab-ceac-4a4d-94a6-0d4c12b17a0f",
   "uuids": [
    "4ef41c39-c38e-4901-988a-c8a63f257387",
-   "8478caab-ceac-4a4d-94a6-0d4c12b17a0f"
+   "8478caab-ceac-4a4d-94a6-0d4c12b17a0f",
+   "db42d48e-8ad9-40a4-bdc2-bc205bf33c2a"
   ],
   "family": "Marchés européens",
   "procedure_label": "Procédure Ouverte",
@@ -123491,9 +123750,8 @@
    "reference": "26AP01",
    "duree": "48 mois",
    "procedure": "Procédure ouverte",
-   "avis_pdf": "https://ted.europa.eu/fr/notice/444047-2026/pdf",
+   "avis_pdf": "https://ted.europa.eu/fr/notice/856626-2026/pdf",
    "objet": "L'accord-cadre sera exécuté par l'émission de bons de commande. Les prestations sont réglées par des prix unitaires et forfaitaires. Le territoire savoyard abrite de nombreux sites de pratique de sports de nature. La sécurisation juridique de ces espaces de pratique est un préalable incontournable pour garantir la pérennité de ces activités et envisager leur valorisation. Le Département, dans le cadre de sa compétence liée aux activités de pleine nature, joue un rôle de conseil et d'accompagnement des territoires dans leurs projets de développement et de gestion des pratiques outdoor. Il est ainsi régulièrement confronté aux questions juridiques liées à ces espaces, sites et itinéraires de…",
-   "date_limite": "2026-07-27 à 12:00",
    "criteres": [
     {
      "nom": "Valeur technique et environnementale",
@@ -123504,6 +123762,7 @@
      "poids": null
     }
    ],
+   "date_limite": "2026-07-27 à 12:00",
    "conditions_dans_dce": true,
    "outil": "AW Solutions"
   },
@@ -123527,12 +123786,32 @@
     "type_label": "cn-standard",
     "family": "TED / JOUE",
     "fetched_at": "2026-12-02T15:47:09+00:00"
+   },
+   {
+    "source": "BOAMP",
+    "source_id": "26-118253",
+    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-118253",
+    "pub": "2026-12-09",
+    "type": "award",
+    "type_label": "Résultat de marché",
+    "family": "Marchés européens",
+    "fetched_at": "2026-12-09T07:31:42+00:00"
+   },
+   {
+    "source": "TED",
+    "source_id": "856626-2026",
+    "url": "https://ted.europa.eu/fr/notice/-/detail/856626-2026",
+    "pub": "2026-12-09",
+    "type": "award",
+    "type_label": "can-standard",
+    "family": "TED / JOUE",
+    "fetched_at": "2026-12-09T07:31:54+00:00"
    }
   ],
   "corrigenda": [],
   "first_seen": "2026-12-02T15:46:13.576+00:00",
-  "last_seen": "2026-12-02T15:46:13.576+00:00",
-  "last_changed": "2026-12-02T15:46:13.576+00:00",
+  "last_seen": "2026-12-09T07:31:42.657+00:00",
+  "last_changed": "2026-12-09T07:31:42.657+00:00",
   "changes": [],
   "matched_queries": [
    "conseil juridique",
@@ -123570,7 +123849,8 @@
   ],
   "has_legal_signal": true,
   "french_law": true,
-  "lot_count": 25
+  "lot_count": 25,
+  "award_published": "2026-12-09"
  },
  {
   "id": "TED:441077-2026",
@@ -127422,7 +127702,7 @@
   ],
   "corrigenda": [],
   "first_seen": "2026-11-19T11:00:31.599+00:00",
-  "last_seen": "2026-12-08T13:45:42.874+00:00",
+  "last_seen": "2026-12-09T07:31:42.657+00:00",
   "last_changed": "2026-12-02T15:46:13.576+00:00",
   "changes": [
    {
@@ -128122,12 +128402,12 @@
     "type": "award",
     "type_label": "can-standard",
     "family": "TED / JOUE",
-    "fetched_at": "2026-12-08T13:45:52+00:00"
+    "fetched_at": "2026-12-09T07:31:54+00:00"
    }
   ],
   "corrigenda": [],
   "first_seen": "2026-12-02T15:46:13.576+00:00",
-  "last_seen": "2026-12-08T13:45:42.874+00:00",
+  "last_seen": "2026-12-09T07:31:42.657+00:00",
   "last_changed": "2026-12-07T07:17:52.376+00:00",
   "changes": [],
   "matched_queries": [
@@ -129268,7 +129548,7 @@
   ],
   "corrigenda": [],
   "first_seen": "2026-11-19T11:00:31.599+00:00",
-  "last_seen": "2026-12-08T13:45:42.874+00:00",
+  "last_seen": "2026-12-09T07:31:42.657+00:00",
   "last_changed": "2026-12-02T15:46:13.576+00:00",
   "changes": [
    {
@@ -130970,7 +131250,7 @@
   ],
   "corrigenda": [],
   "first_seen": "2026-11-19T11:00:31.599+00:00",
-  "last_seen": "2026-12-08T13:45:42.874+00:00",
+  "last_seen": "2026-12-09T07:31:42.657+00:00",
   "last_changed": "2026-12-02T15:46:13.576+00:00",
   "changes": [
    {
@@ -131591,12 +131871,12 @@
     "type": "award",
     "type_label": "can-social",
     "family": "TED / JOUE",
-    "fetched_at": "2026-12-08T13:45:52+00:00"
+    "fetched_at": "2026-12-09T07:31:54+00:00"
    }
   ],
   "corrigenda": [],
   "first_seen": "2026-12-02T15:46:13.576+00:00",
-  "last_seen": "2026-12-08T13:45:42.874+00:00",
+  "last_seen": "2026-12-09T07:31:42.657+00:00",
   "last_changed": "2026-12-04T06:59:49.629+00:00",
   "changes": [],
   "matched_queries": [
@@ -142113,7 +142393,7 @@
   ],
   "corrigenda": [],
   "first_seen": "2026-11-19T11:00:31.599+00:00",
-  "last_seen": "2026-12-08T13:45:42.874+00:00",
+  "last_seen": "2026-12-09T07:31:42.657+00:00",
   "last_changed": "2026-12-02T15:46:13.576+00:00",
   "changes": [
    {
@@ -144892,7 +145172,7 @@
   ],
   "corrigenda": [],
   "first_seen": "2026-11-19T11:00:31.599+00:00",
-  "last_seen": "2026-12-08T13:45:42.874+00:00",
+  "last_seen": "2026-12-09T07:31:42.657+00:00",
   "last_changed": "2026-12-02T15:46:13.576+00:00",
   "changes": [
    {
@@ -145255,7 +145535,7 @@
   ],
   "corrigenda": [],
   "first_seen": "2026-11-19T11:00:31.599+00:00",
-  "last_seen": "2026-12-08T13:45:42.874+00:00",
+  "last_seen": "2026-12-09T07:31:42.657+00:00",
   "last_changed": "2026-12-02T15:46:13.576+00:00",
   "changes": [
    {
@@ -145785,7 +146065,7 @@
   ],
   "corrigenda": [],
   "first_seen": "2026-11-19T11:00:31.599+00:00",
-  "last_seen": "2026-12-08T13:45:42.874+00:00",
+  "last_seen": "2026-12-09T07:31:42.657+00:00",
   "last_changed": "2026-12-02T15:46:13.576+00:00",
   "changes": [
    {
@@ -147611,7 +147891,7 @@
   ],
   "corrigenda": [],
   "first_seen": "2026-11-19T11:00:31.599+00:00",
-  "last_seen": "2026-12-08T13:45:42.874+00:00",
+  "last_seen": "2026-12-09T07:31:42.657+00:00",
   "last_changed": "2026-12-02T15:46:13.576+00:00",
   "changes": [
    {
@@ -149989,7 +150269,7 @@
   ],
   "corrigenda": [],
   "first_seen": "2026-11-19T11:00:31.599+00:00",
-  "last_seen": "2026-12-08T13:45:42.874+00:00",
+  "last_seen": "2026-12-09T07:31:42.657+00:00",
   "last_changed": "2026-12-02T15:46:13.576+00:00",
   "changes": [
    {
@@ -151216,7 +151496,7 @@
   ],
   "corrigenda": [],
   "first_seen": "2026-11-19T11:00:31.599+00:00",
-  "last_seen": "2026-12-08T13:45:42.874+00:00",
+  "last_seen": "2026-12-09T07:31:42.657+00:00",
   "last_changed": "2026-12-02T15:46:13.576+00:00",
   "changes": [
    {
@@ -155393,7 +155673,7 @@
   ],
   "corrigenda": [],
   "first_seen": "2026-11-19T11:00:31.599+00:00",
-  "last_seen": "2026-12-08T13:45:42.874+00:00",
+  "last_seen": "2026-12-09T07:31:42.657+00:00",
   "last_changed": "2026-12-02T15:46:13.576+00:00",
   "changes": [
    {
@@ -155913,7 +156193,7 @@
   ],
   "corrigenda": [],
   "first_seen": "2026-11-19T11:00:31.599+00:00",
-  "last_seen": "2026-12-08T13:45:42.874+00:00",
+  "last_seen": "2026-12-09T07:31:42.657+00:00",
   "last_changed": "2026-12-02T15:46:13.576+00:00",
   "changes": [
    {
@@ -170204,7 +170484,7 @@
   ],
   "corrigenda": [],
   "first_seen": "2026-11-19T11:00:31.599+00:00",
-  "last_seen": "2026-12-08T13:45:42.874+00:00",
+  "last_seen": "2026-12-09T07:31:42.657+00:00",
   "last_changed": "2026-12-02T15:46:13.576+00:00",
   "changes": [
    {
@@ -175243,7 +175523,7 @@
   ],
   "corrigenda": [],
   "first_seen": "2026-11-19T11:00:31.599+00:00",
-  "last_seen": "2026-12-08T13:45:42.874+00:00",
+  "last_seen": "2026-12-09T07:31:42.657+00:00",
   "last_changed": "2026-12-02T15:46:13.576+00:00",
   "changes": [
    {
@@ -175618,7 +175898,7 @@
   ],
   "corrigenda": [],
   "first_seen": "2026-11-19T11:00:31.599+00:00",
-  "last_seen": "2026-12-08T13:45:42.874+00:00",
+  "last_seen": "2026-12-09T07:31:42.657+00:00",
   "last_changed": "2026-12-02T15:46:13.576+00:00",
   "changes": [
    {
@@ -177544,12 +177824,12 @@
     "type": "award",
     "type_label": "can-social",
     "family": "TED / JOUE",
-    "fetched_at": "2026-12-08T13:45:52+00:00"
+    "fetched_at": "2026-12-09T07:31:54+00:00"
    }
   ],
   "corrigenda": [],
   "first_seen": "2026-12-02T15:46:13.576+00:00",
-  "last_seen": "2026-12-08T13:45:42.874+00:00",
+  "last_seen": "2026-12-09T07:31:42.657+00:00",
   "last_changed": "2026-12-07T07:17:52.376+00:00",
   "changes": [],
   "matched_queries": [
@@ -178322,12 +178602,12 @@
     "type": "award",
     "type_label": "can-standard",
     "family": "TED / JOUE",
-    "fetched_at": "2026-12-08T13:45:52+00:00"
+    "fetched_at": "2026-12-09T07:31:54+00:00"
    }
   ],
   "corrigenda": [],
   "first_seen": "2026-12-02T15:46:13.576+00:00",
-  "last_seen": "2026-12-08T13:45:42.874+00:00",
+  "last_seen": "2026-12-09T07:31:42.657+00:00",
   "last_changed": "2026-12-07T07:17:52.376+00:00",
   "changes": [],
   "matched_queries": [
@@ -180476,7 +180756,7 @@
   ],
   "corrigenda": [],
   "first_seen": "2026-11-19T11:00:31.599+00:00",
-  "last_seen": "2026-12-08T13:45:42.874+00:00",
+  "last_seen": "2026-12-09T07:31:42.657+00:00",
   "last_changed": "2026-12-02T15:46:13.576+00:00",
   "changes": [
    {
@@ -181672,7 +181952,7 @@
   ],
   "corrigenda": [],
   "first_seen": "2026-11-19T11:00:31.599+00:00",
-  "last_seen": "2026-12-08T13:45:42.874+00:00",
+  "last_seen": "2026-12-09T07:31:42.657+00:00",
   "last_changed": "2026-12-02T15:46:13.576+00:00",
   "changes": [
    {
@@ -182413,7 +182693,7 @@
   ],
   "corrigenda": [],
   "first_seen": "2026-11-19T11:00:31.599+00:00",
-  "last_seen": "2026-12-08T13:45:42.874+00:00",
+  "last_seen": "2026-12-09T07:31:42.657+00:00",
   "last_changed": "2026-11-19T11:00:31.599+00:00",
   "changes": [],
   "matched_queries": [
@@ -182483,7 +182763,7 @@
   ],
   "corrigenda": [],
   "first_seen": "2026-11-19T11:00:31.599+00:00",
-  "last_seen": "2026-12-08T13:45:42.874+00:00",
+  "last_seen": "2026-12-09T07:31:42.657+00:00",
   "last_changed": "2026-11-19T11:00:31.599+00:00",
   "changes": [],
   "matched_queries": [
